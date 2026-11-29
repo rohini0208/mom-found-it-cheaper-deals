@@ -1,33 +1,653 @@
 {
+"https://slickdeals.net/f/20432760-meatmeet-wireless-meat-thermometer-wifi-bluetooth-2-probes-6-sensors-per-probe-49-99?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0H7WZQWVX",
+"ok": false,
+"why": "price card $49.99 vs Amazon $78.99"
+},
+"https://slickdeals.net/f/20432742-meatmeet-wireless-meat-thermometer-bluetooth-6-sensor-1-f-accuracy-w-magnetic-mounting-an-ipx8-ultra-thin-probe-14-99?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0GYDCV3DM",
+"ok": false,
+"why": "price card $14.99 vs Amazon $28.49"
+},
+"https://slickdeals.net/f/20432733-meatmeet-0-5-sec-instant-read-meat-thermometer-digital-0-5-accuracy-w-180-auto-rotating-led-7-99?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0FWK3SGDQ",
+"ok": false,
+"why": "price card $7.99 vs Amazon $17.76"
+},
+"https://slickdeals.net/f/20428770-159-37-43mm-citizen-men-s-eco-drive-weekender-avion-field-watch-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
+"asin": "B0B9177YKG",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://slickdeals.net/f/20432493-24-88-yakuza-0-director-s-cut-nintendo-switch-2-game-key-card-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2": {
+"asin": "B0F65ZBSXY",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20432097-exercise-bike-0-100-resistance-silent-belt-drive-300-lbs-weight-capacity-119-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0HSTJF2VS",
+"ok": false,
+"why": "price card $119.99 vs Amazon $151.99"
+},
+"https://hip2save.com/deals/intelligent-design-comforter-set/": {
+"asin": "B0F7R9HSL7",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20417853-39-bosch-gll50-20-self-leveling-cross-line-laser-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
+"asin": "B0CKJXX4XR",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://hip2save.com/deals/lego-christmas-table-decoration/": {
+"asin": "B0DRW88QG9",
+"ok": true,
+"why": "ok"
+},
+"https://hip2save.com/deals/how-the-grinch-stole-christmas/": {
+"asin": "0593434382",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://hip2save.com/deals/mccormick-finishing-sugars/": {
+"asin": "B0FHSHXY46",
+"ok": false,
+"why": "price card $2 vs Amazon $3.52"
+},
+"https://hip2save.com/deals/stainless-steel-cutting-board/": {
+"asin": "B0GYNY8Y7F",
+"ok": false,
+"why": "name mismatch (0.4)"
+},
+"https://hip2save.com/deals/jack-links-mrbeast/": {
+"asin": "B0DP3F6QM8",
+"ok": false,
+"why": "price card $6 vs Amazon $11.30"
+},
+"https://hip2save.com/deals/color-wow-dream-coat-spray/": {
+"asin": "B07DCJ91HQ",
+"ok": true,
+"why": "ok"
+},
+"https://hip2save.com/deals/murdle-book/": {
+"asin": "B0CJCHFGTH",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://hip2save.com/deals/artistro-paint-pens/": {
+"asin": "B0G7NKPKCZ",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20431137-amazon-scotts-whirl-hand-powered-spreader-up-to-1-500-sq-ft-18-98?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0DV9W259K",
+"ok": true,
+"why": "ok"
+},
+"https://hip2save.com/deals/scott-toilet-paper/": {
+"asin": "B0DJWKTVSW",
+"ok": false,
+"why": "price card $11 vs Amazon $14.29"
+},
+"https://hip2save.com/deals/blackstone-griddle-cover/": {
+"asin": "B008RHG45S",
+"ok": true,
+"why": "ok"
+},
+"https://hip2save.com/deals/kitsch-hair-perfume/": {
+"asin": "B0DXWK9X6P",
+"ok": false,
+"why": "price card $10.49 vs Amazon $14.99"
+},
+"https://hip2save.com/deals/artika-sewing-kit/": {
+"asin": "B015KM765Y",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20430648-234-57-dewalt-20v-max-brushless-high-torque-impact-wrench-w-1-2-hog-ring-bare-tool-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0CF3ZC3SV",
+"ok": false,
+"why": "price card $234.57 vs Amazon $270.25"
+},
+"https://slickdeals.net/f/20430645-979-99-55-lg-c6-oled-evo-ai-4k-smart-webos-tv-2026-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0GRKGQ8HH",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20430630-1497-99-98-tcl-qm6k-4k-144hz-mini-led-google-smart-tv-2025-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0DSR9N3M2",
+"ok": true,
+"why": "ok"
+},
+"https://hip2save.com/deals/miss-mouths-stain-treater/": {
+"asin": "B07QQ3M74T",
+"ok": false,
+"why": "price card $11 vs Amazon $15.98"
+},
+"https://hip2save.com/deals/skinny-pop-popcorn/": {
+"asin": "B0GYVDHSSZ",
+"ok": false,
+"why": "price card $2.91 vs Amazon $3.64"
+},
+"https://hip2save.com/deals/amazon-gift-card-snow-globe/": {
+"asin": "B007VCVCHK",
+"ok": false,
+"why": "name mismatch (0.4)"
+},
+"https://slickdeals.net/f/20428863-29-99-castlevania-belmont-s-curse-nintendo-switch-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
+"asin": "B0GMNVWQDV",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://slickdeals.net/f/20427513-8-it-takes-two-pcdd-origin-digital-game-code-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
+"asin": "B08YKFCZNC",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20430249-wallet-for-men-rfid-blocking-wallet-for-10-12-cards-slim-minimalist-wallet-11-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0GYDLM5TV",
+"ok": false,
+"why": "price card $11.99 vs Amazon $21.99"
+},
+"https://hip2save.com/deals/oeak-jelly-bra/": {
+"asin": "B0DQQBWZYB",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://slickdeals.net/f/20395206-140w-wegear-4-port-gan-usb-c-charger-w-foldable-plug-2-colors-22-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
+"asin": "B0GV2BFJ99",
+"ok": false,
+"why": "price card $22 vs Amazon $37.99"
+},
+"https://slickdeals.net/f/20430165-eureka-upright-vacuum-cleaners-for-home-flexreach-plus-neu652-119-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0FG82VTXC",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20430156-eureka-flexreach-vacuum-cleaners-for-home-lift-away-neu651pl-109-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0FBGNQSK3",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20430144-eureka-e2-2-6l-upright-vacuum-cleaners-for-home-powerspeed-anti-tangle-89-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0H33D4CF1",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20429025-19-99-silent-hill-2-ps5-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
+"asin": "B0CMC3C3Z9",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://slickdeals.net/f/20336820-eufy-security-solocam-e42-4k-solar-camera-1-cam-100-4-cam-w-homebase-3-430-free-s-h?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
+"asin": "B0FP2FKZ5Z",
+"ok": false,
+"why": "price card $430, vs Amazon $99.99"
+},
+"https://slickdeals.net/f/20429760-17-74-6-pack-plants-for-pets-easy-to-grow-houseplants-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B09K9GW3BH",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://hip2save.com/deals/amazon-womens-sweaters/": {
+"asin": "B0F847CZSS",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://hip2save.com/deals/medicube-starter-kit/": {
+"asin": "B0H1C2BCYM",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://hip2save.com/deals/mrs-meyers-hand-soap/": {
+"asin": "B00T7PA482",
+"ok": false,
+"why": "price card $2.97 vs Amazon $5.29"
+},
+"https://hip2save.com/deals/touchscreen-gloves/": {
+"asin": "B0D9FJL79M",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://hip2save.com/deals/amazon-rhinestone-bedazzling-kit/": {
+"asin": "B0GKFTJXGL",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://hip2save.com/deals/claw-clips/": {
+"asin": "B0G78XZD78",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://hip2save.com/deals/amazon-old-spice-deodorant/": {
+"asin": "B08NYHVJ5N",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://hip2save.com/deals/amazon-initial-jewelry-box/": {
+"asin": "B0C32S76VH",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://hip2save.com/deals/sol-de-janeiro-sets/": {
+"asin": "B0DS6L2L3D",
+"ok": false,
+"why": "name mismatch (0.3)"
+},
+"https://hip2save.com/deals/laneige-lip-sleeping-mask/": {
+"asin": "B07XXPHQZK",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20429190-bocce-s-bakery-caleb-william-s-chicago-bears-qb-hot-dog-bites-dog-treats-pb-bacon-6-oz-oven-baked-wheat-free-dog-cookies-other-players-avail-real-limited-ingredients-7?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0H3QR151H",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://hip2save.com/deals/amazon-cyber-monday/": {
+"asin": "BT00LN946S",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://hip2save.com/deals/fresh-step-cat-litter/": {
+"asin": "B0HF687WBF",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://hip2save.com/deals/engraving-pen/": {
+"asin": "B0GXZTP81N",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://hip2save.com/deals/oath-clear-protein/": {
+"asin": "B0GJ6X4TQ4",
+"ok": false,
+"why": "price card $20 vs Amazon $17.74"
+},
+"https://hip2save.com/deals/flashlight-gloves/": {
+"asin": "B08CC36KCM",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://slickdeals.net/f/20428773-9-77-grogu-hallmark-ornament-star-wars-the-mandalorian-and-grogu-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0G4XJBHJC",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20428770-159-37-43mm-citizen-men-s-eco-drive-weekender-avion-field-watch-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0B9177YKG",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://slickdeals.net/f/20428764-12-15-12-pk-15-oz-realemon-100-lemon-juice-at-amazon-1-01-each?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B00BHIRO7G",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20428761-nature-s-trove-l-theanine-200mg-120-vegetarian-capsules-8-48?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B01D1YQBOK",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://slickdeals.net/f/20428749-11-44-s-s-q-old-spice-antiperspirant-body-spray-for-men-swagger-scent-4-3-oz-pack-of-3-amz?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0CCFTT8KF",
+"ok": false,
+"why": "price card $11.44 vs Amazon $18.91"
+},
+"https://slickdeals.net/f/20428743-19-amazon-reload-recycled-golf-balls-24-pack-of-nike-golf-balls?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0017PRSW0",
+"ok": false,
+"why": "price card $19 vs Amazon $29.99"
+},
+"https://slickdeals.net/f/20428707-7-50-oxo-good-grips-silicone-reusable-bag-stand-up-snack-12-oz-lagoon-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0CP6CP872",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://slickdeals.net/f/20428647-new-5-98-metallica-beyond-magnetic-audio-cd-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B00ETPLQC8",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://slickdeals.net/f/20428635-new-22-50-bureau-of-investigation-investigations-in-arkham-elsewhere-board-game-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "2370990392",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://slickdeals.net/f/20428632-new-10-99-mikasa-holiday-treats-large-covered-box-square-glass-red-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0093ZYFHC",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://slickdeals.net/f/20428614-25-13-40oz-thermos-icon-series-insulated-stainless-steel-beverage-bottle-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0CW77F1FY",
+"ok": true,
+"why": "ok"
+},
+"https://hip2save.com/deals/salt-stone/": {
+"asin": "B08WYXNVQ7",
+"ok": true,
+"why": "ok"
+},
+"https://hip2save.com/deals/bloom-pop/": {
+"asin": "B0FJKN2F76",
+"ok": true,
+"why": "ok"
+},
+"https://hip2save.com/deals/vibelite-telescoping-led-flashlight/": {
+"asin": "B01HHRDXWK",
+"ok": false,
+"why": "price card $8.99 vs Amazon $18.99"
+},
+"https://hip2save.com/deals/amazon-womens-snow-boots/": {
+"asin": "B0D8DK9K8G",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://hip2save.com/deals/womens-slip-shorts/": {
+"asin": "B092VKX799",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://slickdeals.net/f/20428176-razer-deathadder-essential-gaming-mouse-6400-dpi-optical-sensor-mercury-white-13-79?utm_source=rss&utm_content=ht&utm_medium=RSS2": {
+"asin": "B094Q1GJSD",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20428044-toothbrush-philips-sonicare-9900-prestige-5-brush-head-230-senseiq?utm_source=rss&utm_content=ht&utm_medium=RSS2": {
+"asin": "B0F5BSVSVB",
+"ok": true,
+"why": "ok"
+},
+"https://hip2save.com/deals/amazon-doormats/": {
+"asin": "B0B8N1HXNX",
+"ok": false,
+"why": "price card $9.51 vs Amazon $13.79"
+},
+"https://slickdeals.net/f/20426535-19-99-disney-afternoon-collection-nintendo-switch-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
+"asin": "B0GKHFVYYX",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20426967-14-rachael-ray-cook-create-oven-safe-nonstick-aluminum-frying-pan-25?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
+"asin": "B0CH45852J",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://hip2save.com/deals/grinch-gain/": {
+"asin": "B0HBZGRPDD",
+"ok": false,
+"why": "name mismatch (0.4)"
+},
+"https://hip2save.com/deals/discounted-gift-cards-amazon/": {
+"asin": "B0FLY4WXBK",
+"ok": false,
+"why": "price missing"
+},
+"https://hip2save.com/deals/bedsure-blanket-hoodie/": {
+"asin": "B0D1QT6KWD",
+"ok": false,
+"why": "name mismatch (0.4)"
+},
+"https://slickdeals.net/f/20427426-59-79-baby-delight-lightweight-swerve-stroller-grey-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0F1Z2YW1X",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://hip2save.com/deals/as-fairy-bra/": {
+"asin": "B0F48TFLXC",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://hip2save.com/deals/amazon-touchland/": {
+"asin": "B09YSV95P9",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20427273-32-49-amazon-hoshanho-kitchen-knife-in-japanese-high-carbon-steel-professional-high-class-chef-s-knife-8-inch?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B09Y91CSXD",
+"ok": true,
+"why": "ok"
+},
+"https://hip2save.com/deals/initial-canvas-tote/": {
+"asin": "B0CL73Z3WC",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://hip2save.com/deals/whynter-ice-cream-maker/": {
+"asin": "B00N63J432",
+"ok": false,
+"why": "name mismatch (0.4)"
+},
+"https://slickdeals.net/f/20427153-furhaven-jumbo-xl-orthopedic-l-shaped-chaise-dog-bed-w-removable-cover-20?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0759JPRKY",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://hip2save.com/deals/tonys-chocolonely/": {
+"asin": "B0DJ1F194J",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20426667-1136-99-samsung-55-inch-class-s90h-series-oled-4k-smart-tv-2026-model-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0GPYDMBYX",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://hip2save.com/deals/boulder-canyon-kettle-chips/": {
+"asin": "B0DMFPW3V7",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20426073-quinear-air-compression-leg-massager-with-heat-for-circulation-home-use-fsa-hsa-4-zone-chambers-68?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B09MYS6VGS",
+"ok": false,
+"why": "price card $68 vs Amazon $131.91"
+},
+"https://slickdeals.net/f/20426067-eureka-rapidclean-pro-lightweight-cordless-stick-vacuum-3-power-modes-led-headlights-nec285gr-89-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0D86SCPH3",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20425821-99-256-pc-craftsman-sae-metric-mechanics-tool-set-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0D5TTKNZD",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://slickdeals.net/f/20425767-1098-65-lg-c5-oled-evo-ai-4k-uhd-tv-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0DYQM4BDB",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20424630-35-count-sharpie-fine-ultra-fine-point-permanent-markers-holiday-gift-set-12-34-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
+"asin": "B0H6D37PFW",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20402715-sns-4-77-or-4-27-6-boxes-2-oz-lipton-recipe-secrets-onion-soup-and-dip-mix-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
+"asin": "B07SZDWJ7G",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20416512-sns-5-64-or-5-05-45-oz-arm-hammer-odor-blasters-laundry-scent-booster-fresh-burst-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
+"asin": "B0DK6DFWRQ",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20425692-sennheiser-momentum-4-wireless-over-ear-headphones-w-anc-60-hr-battery-black-173-84-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0B6GHW1SX",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20425680-77-lg-c6h-oled-evo-4k-smart-tv-w-120hz-refresh-rate-a11-ai-processor-1799-99-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0GS3TBTH3",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20425677-logitech-g-rs50-11-8nm-direct-drive-trueforce-racing-wheel-system-for-pc-382-49-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0H8BP4HV4",
+"ok": false,
+"why": "price card $382.49 vs Amazon $449.99"
+},
+"https://slickdeals.net/f/20424036-3-pk-qally-polarized-sports-uv400-protection-sunglasses-various-from-7-70?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
+"asin": "B0FFGS4BKQ",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://slickdeals.net/f/20425635-2-piece-ekouaer-satin-short-sleeve-pajamas-set-various-colors-sizes-9-99?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0G42DLFR6",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://slickdeals.net/f/20425629-6-ft-national-tree-company-unlit-dunhill-fir-artificial-christmas-tree-65-15?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B00S1116J4",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20425626-8-inch-squishmallows-peanuts-baseball-snoopy-plush-7-19?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0DXGXPSZ2",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20425620-kiko-milano-smart-fusion-lipstick-various-colors-4-80?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0DJPDY29V",
+"ok": true,
+"why": "ok"
+},
 "https://slickdeals.net/f/20425617-renogy-p2-3000w-pure-sine-wave-inverter-12v-dc-to-120v-ac-for-rv-truck-home-314-99?utm_source=rss&utm_content=&utm_medium=RSS2": {
 "asin": "B096MKPQ1M",
 "ok": true,
 "why": "ok"
+},
+"https://slickdeals.net/f/20425608-prime-members-renogy-100ah-lifepo4-lithium-battery-12v-mini-size-100a-bms-rv-boat-203-99?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0DJP772YP",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20425605-renogy-12-volt-100ah-deep-cycle-agm-battery-lead-acid-solar-battery-159-99?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B075RFXHYK",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20425596-65-lg-oled-evo-ai-c6-120hz-4k-smart-tv-65c6-2026-100-amazon-credit-1399-99-amazon?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0GRK5D3RW",
+"ok": false,
+"why": "price card $100 vs Amazon $1,278.00"
 },
 "https://slickdeals.net/f/20425593-evalit-air-purifier-for-home-pet-up-to-2200ft-pre-filter-washable-44-99?utm_source=rss&utm_content=&utm_medium=RSS2": {
 "asin": "B0GWPVXJXR",
 "ok": false,
 "why": "price card $44.99 vs Amazon $69.99"
 },
+"https://slickdeals.net/f/20425590-provirtec-pet-air-purifier-for-home-with-h13-hepa-4-washable-pre-filters-1500-sq-ft-69-99?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0GKP3QXQB",
+"ok": false,
+"why": "price card $69.99 vs Amazon $94.99"
+},
+"https://slickdeals.net/f/20423376-prime-rsebly-touchscreen-waterproof-winter-gloves-w-fleece-lining-black-from-6-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
+"asin": "B0D9FJT1SZ",
+"ok": false,
+"why": "no Amazon title read"
+},
 "https://slickdeals.net/f/20415558-prime-members-autown-tire-pressure-gauge-ansi-certified-75-psi-large-glow-dial-6-99?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
 "asin": "B0HH9GHKN4",
 "ok": false,
 "why": "price card $7 vs Amazon $9.99"
+},
+"https://slickdeals.net/f/20415270-mega-man-star-force-legacy-collection-nintendo-switch-25-free-shipping-w-prime-or-on-orders-over-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
+"asin": "B0G88JLN1K",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20422977-ferrero-collection-assorted-chocolate-candy-gift-box-48-ct-18-2-oz-16-94?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
+"asin": "B07W6TR96W",
+"ok": false,
+"why": "price card $16.95 vs Amazon $32.91"
+},
+"https://slickdeals.net/f/20423622-hellmann-s-real-mayonnaise-classic-15-oz-2-65-with-s-s-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
+"asin": "B000UUNWFU",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20396538-prime-members-10-oz-vitamin-bounty-multi-collagen-complex-5-types-of-collagen-vitamin-c-hyaluronic-acid-probiotics-16-20-w-s-s-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
+"asin": "B0DZK51KCP",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20414055-34-80-powerbuilt-9-slide-hammer-locking-pliers-set-2-lb-puller-with-quick-release-coupler-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
+"asin": "B08QR9G2MD",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20414619-technivorm-moccamaster-59691-kb-40-oz-10-cup-coffee-brewer-w-glass-carafe-226-96-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
+"asin": "B004JIQQK2",
+"ok": true,
+"why": "ok"
 },
 "https://slickdeals.net/f/20425332-lefant-robot-vacuum-and-mop-combo-self-emptying-23-000pa-120-day-m5-pro-259-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
 "asin": "B0G4RK6QZX",
 "ok": false,
 "why": "price card $259.99 vs Amazon $399.99"
 },
+"https://slickdeals.net/f/20425326-kenneth-cole-reaction-lawstin-oxford-shoes-various-sizes-26-97?utm_source=rss&utm_content=ht&utm_medium=RSS2": {
+"asin": "B0GC184CGX",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://slickdeals.net/f/20425272-levi-s-boys-nylon-cargo-shorts-various-sizes-5-40?utm_source=rss&utm_content=ht&utm_medium=RSS2": {
+"asin": "B0FDX8WZLW",
+"ok": false,
+"why": "no Amazon title read"
+},
 "https://slickdeals.net/f/20412771-469-99-samsung-37-odyssey-g7-4k-uhd-165hz-1ms-curved-gaming-monitor-g75f-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
 "asin": "B0FJYNKQ5T",
 "ok": false,
 "why": "no Amazon title read"
 },
+"https://slickdeals.net/f/20414760-4-pack-ernie-ball-regular-slinky-nickel-wound-electric-guitar-strings-10-46-gauge-19-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
+"asin": "B09WZ8PVZH",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20424963-prime-14-count-muchcute-black-micro-fineliner-drawing-pen-set-w-0-15mm-3-0mm-brush-tips-8-49-0-61-each-free-shipping?utm_source=rss&utm_content=ht&utm_medium=RSS2": {
+"asin": "B0BNDN87NX",
+"ok": false,
+"why": "name mismatch (0.4)"
+},
+"https://slickdeals.net/f/20424675-b-toys-outdoor-games-galore-20-piece-kids-racing-game-set-5-27-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0C4C7F8KS",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20424648-prime-members-provirtec-mistfree-evaporative-humidifier-for-baby-bedroom-easy-clean-3-age-modes-bpa-free-16db-54-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0FV39V2FT",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20424411-prime-judrdo-disposable-toilet-brush-kit-with-36-refills-storage-caddy-12-87-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0G3X55H54",
+"ok": false,
+"why": "price card $12.87 vs Amazon $18.39"
+},
+"https://slickdeals.net/f/20424408-47-sweetbin-4-way-pop-up-cat-tunnels-w-mouse-play-ball-14-53-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B093PVQYRZ",
+"ok": true,
+"why": "ok"
+},
 "https://hip2save.com/deals/beekeepers-naturals-cough-syrup/": {
 "asin": "B0GRGQX3QK",
 "ok": false,
 "why": "price card $6 vs Amazon $6.99"
+},
+"https://slickdeals.net/f/20424363-diteryy-magnetic-dry-erase-calendar-planner-board-set-for-fridge-w-markers-5-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0CZKPZ2N5",
+"ok": false,
+"why": "price card $5.99 vs Amazon $9.99"
+},
+"https://slickdeals.net/f/20424306-katisun-13-piece-rainbow-titanium-kitchen-knife-set-with-6-blade-guards-14-99-free-shipping-w-prime?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0CKXV1PWW",
+"ok": false,
+"why": "price card $14.99 vs Amazon $18.99"
 },
 "https://slickdeals.net/f/20424279-mythinglogic-3-tier-foldable-rolling-kitchen-island-cart-with-solid-oak-top-142-49-prime?utm_source=rss&utm_content=def&utm_medium=RSS2": {
 "asin": "B0FN728VT2",
@@ -38,6 +658,16 @@
 "asin": "B000NA0HP0",
 "ok": false,
 "why": "name mismatch (0.3)"
+},
+"https://slickdeals.net/f/20424231-2-02-oz-purito-sun-day-adventure-sunscreen-spf-50-9-89-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0H4TLVRBG",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20424189-levoit-vortexiq-pro-cordless-vacuum-neosight-dust-detection-anti-tangle-triplestrike-brush-5-stage-hepa-filter-60-min-upgrade-149-99-and-fs-with-amazon-prime?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0GX948D7R",
+"ok": true,
+"why": "ok"
 },
 "https://slickdeals.net/f/20424153-sylvox-15-6-under-cabinet-smart-tv-360-rotation-90-flip-down-screen-269?utm_source=rss&utm_content=def&utm_medium=RSS2": {
 "asin": "B0BK1L1Z9G",
@@ -54,20 +684,50 @@
 "ok": false,
 "why": "price card $9.99 vs Amazon $19.59"
 },
+"https://slickdeals.net/f/20424087-lorryte-43-100-led-warm-white-globe-string-lights-w-remote-timer-11-89-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2": {
+"asin": "B0F12QZJJ1",
+"ok": false,
+"why": "price card $11.89 vs Amazon $16.99"
+},
 "https://slickdeals.net/f/20424057-amazon-smart-watch-for-men-women-1-88-hd-screen-120-sports-modes-black-9-09?utm_source=rss&utm_content=def&utm_medium=RSS2": {
 "asin": "B0H4R16TG1",
 "ok": false,
 "why": "price card $9.09 vs Amazon $14.99"
+},
+"https://slickdeals.net/f/20423988-55-000-count-hrlbrc-3mm-flatback-resin-rhinestone-bedazzler-kit-w-32-colors-3-b7000-glue-4-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0GD7CCJ2T",
+"ok": false,
+"why": "price card $4.99 vs Amazon $9.99"
 },
 "https://hip2save.com/deals/cs-celersport-socks/": {
 "asin": "B07G996FY9",
 "ok": false,
 "why": "no Amazon title read"
 },
+"https://slickdeals.net/f/20423808-189-99-dewalt-20v-max-xr-3-8-1-2-cordless-brushless-ratchet-bare-tool-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B00EQ53HG4",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20423658-prime-hamourd-kids-rc-robot-toy-w-remote-control-led-eyes-dance-music-various-11-39-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0B9RK7J6Y",
+"ok": false,
+"why": "price card $11.39 vs Amazon $18.99"
+},
 "https://slickdeals.net/f/20423649-meowant-air-purifiers-for-home-pets-u-shaped-air-inlet-pet-air-purifier-45-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
 "asin": "B0GR8GBJFN",
 "ok": false,
 "why": "price card $45.99 vs Amazon $59.49"
+},
+"https://hip2save.com/deals/medicube/": {
+"asin": "B0DGPSZVW3",
+"ok": false,
+"why": "price card $7.68 vs Amazon $9.60"
+},
+"https://slickdeals.net/f/20423592-prime-tooge-long-handle-metal-pooper-scooper-w-rake-spade-xl-tray-18-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0CWLG8KZ6",
+"ok": true,
+"why": "ok"
 },
 "https://hip2save.com/deals/usb-c-charging-cables/": {
 "asin": "B0FBWB948Y",
@@ -84,6 +744,26 @@
 "ok": false,
 "why": "price card $35.99 vs Amazon $59.99"
 },
+"https://slickdeals.net/f/20423388-51mm-ray-ban-justin-rb4165-unisex-rectangular-sunglasses-rubber-brown-grey-light-grey-gradient-green-lenses-79-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0092O571M",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://slickdeals.net/f/20423379-16-oz-old-mother-hubbard-fall-favorite-p-nuttier-dog-treats-2-for-3-49-w-s-s-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=ht&utm_medium=RSS2": {
+"asin": "B004A1TOYS",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20423352-379-99-hp-omnibook-3-14-inch-oled-laptop-14-hz0188nr-snapdragon-x-8gb-256gb?utm_source=rss&utm_content=ht&utm_medium=RSS2": {
+"asin": "B0H3H8P3VJ",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20423328-prime-garkaly-7-3-ceramic-gingerbread-house-christmas-candy-cookie-jar-w-lid-11-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0HH5VLJN8",
+"ok": false,
+"why": "price card $11.99 vs Amazon $23.99"
+},
 "https://hip2save.com/deals/initial-ring/": {
 "asin": "B0CZDPVNXW",
 "ok": false,
@@ -97,17 +777,32 @@
 "https://hip2save.com/deals/glocusent-white-noise-machine/": {
 "asin": "B0HFLYF2H3",
 "ok": false,
-"why": "price card $4.99 vs Amazon $8.49"
+"why": "no Amazon title read"
 },
 "https://hip2save.com/deals/amazon-bow-necklace/": {
 "asin": "B0F5QDMBHM",
 "ok": false,
 "why": "no Amazon title read"
 },
+"https://slickdeals.net/f/20423160-2-in-1-dog-treat-dispensing-puzzle-ball-toy-w-base-13-19-w-promo-code-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0HCM44C62",
+"ok": false,
+"why": "price card $13.19 vs Amazon $21.99"
+},
 "https://hip2save.com/deals/amazon-our-place/": {
 "asin": "B0C6RZY11P",
 "ok": false,
 "why": "name mismatch (0.3)"
+},
+"https://slickdeals.net/f/20423046-select-accts-s-s-3-packs-of-24-72-swiffer-sweep-mop-wet-pads-refill-floor-cleaner-72ct-17?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B00HZ6WFZA",
+"ok": false,
+"why": "price card $17 vs Amazon $7.49"
+},
+"https://slickdeals.net/f/20423043-cuisinart-15-piece-forged-triple-rivet-block-knife-set-w-steak-knives-white-c77wtr-15p-46-78-reg-129-95-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B01ALYD1WI",
+"ok": false,
+"why": "price card $46.78 vs Amazon $77.97"
 },
 "https://hip2save.com/deals/shark-air-purifier/": {
 "asin": "B0DSGDGH42",
@@ -119,8 +814,18 @@
 "ok": true,
 "why": "ok"
 },
+"https://slickdeals.net/f/20422896-umay-indoor-magnetic-rowing-machine-w-dual-slide-rail-bluetooth-app-350-lb-capacity-125-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0HG53CSST",
+"ok": false,
+"why": "price card $125.99 vs Amazon $151.98"
+},
 "https://slickdeals.net/f/20422893-mythinglogic-3-tier-metal-rolling-printer-stand-with-pegboard-and-file-holder-with-adjustable-shelves-and-locking-wheels-36-09?utm_source=rss&utm_content=def&utm_medium=RSS2": {
 "asin": "B0GVDLRV1K",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20422881-tcl-s55h-2-1-sound-bar-with-wireless-subwoofer-for-smart-tv-99-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0D1JBBJ6S",
 "ok": true,
 "why": "ok"
 },
@@ -134,8 +839,48 @@
 "ok": true,
 "why": "ok"
 },
+"https://slickdeals.net/f/20422572-craftsman-25-high-visibility-tape-measure-7-98-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0CP67QWLY",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20422569-jet-16-x-40-evs-variable-speed-woodworking-lathe-reversible-wood-turning-machine-1-1-2-hp-115v-1ph-jwl-1640evs-2999?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B01CYS58VQ",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20422554-fluke-networks-liq-duo-kit-linkiq-duo-cable-wi-fi-and-network-tester-kit-3053-68?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0DMTSL6W7",
+"ok": true,
+"why": "ok"
+},
 "https://hip2save.com/deals/foxybae-hair-care/": {
 "asin": "B08HW3V7SD",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20422545-msi-raider-a16-hx-16-240hz-qhd-gaming-laptop-amd-ryzen-9-8940hx-nvidia-rtx-5080-32gb-ddr5-2tb-nvme-ssd-free-onimusha-code-3144-15?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0GVVR9SBN",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20422539-craftsman-v20-150w-power-inverter-w-type-a-type-c-ac-ports-49-free-shipping?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0BDSB553R",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20422527-45-count-emergen-c-vitamin-c-750mg-immune-support-gummies-mixed-fruit-5-50-w-s-s?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B06XBXZXV5",
+"ok": false,
+"why": "price card $5.50 vs Amazon $9.17"
+},
+"https://slickdeals.net/f/20422524-41-25-oz-mccormick-garlic-salt-5-97-0-1447-oz-w-s-s?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0055AGMNY",
+"ok": false,
+"why": "price card $5.97 vs Amazon $9.96"
+},
+"https://slickdeals.net/f/20422518-smeg-36-french-door-refrigerator-premium-stainless-steel-fridge-with-internal-ice-water-dispenser-technology-with-style-3199?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0F7NPDXDL",
 "ok": true,
 "why": "ok"
 },
@@ -144,20 +889,90 @@
 "ok": true,
 "why": "ok"
 },
+"https://slickdeals.net/f/20422506-fluke-networks-liq-duo-ie-kit-linkiq-duo-cable-wi-fi-and-network-tester-with-industrial-ethernet-adapter-kit-and-probe-3311-26?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0DMTSSSXM",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20422503-craftsman-spring-assisted-folding-pocket-knife-9-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B07RC8P4NT",
+"ok": false,
+"why": "no Amazon title read"
+},
+"https://slickdeals.net/f/20422482-epson-home-cinema-ls11000-4k-pro-uhd-laser-projector-with-hdr10-3-chip-3lcd-2-500-lumens-of-color-and-white-brightness-1-2-mill-1-dynamic-contrast-3499-99?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B09TS2M1ZS",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20422479-20-piece-craftsman-sae-mm-ball-end-hex-key-allen-wrench-set-17-99-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B08GHHF1YD",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20422476-ego-power-z6-zero-turn-electric-riding-lawn-mower-42-deck-zt4214l-4499?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B0FVJXFRK3",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20422455-sony-alpha-a6100-mirrorless-camera-black-photography-and-video-with-24mp-aps-c-sensor-4k-resolution-and-0-02s-autofocus-698?utm_source=rss&utm_content=&utm_medium=RSS2": {
+"asin": "B07X63W2KH",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20422410-shark-everymess-3-in-1-wet-dry-vac-stain-eliminator-4-tools-vx101-ultra-powerful-multi-surface-stainforce-technology-128-69?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0G2ZMG22K",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20422404-s-s-ac-17-64-first-aid-beauty-ultra-repair-cream-7-oz-fragrance-free?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0G4NPWB8L",
+"ok": false,
+"why": "price card $17.64 vs Amazon $25.20"
+},
+"https://slickdeals.net/f/20420529-599-apple-macbook-neo-laptop-13-2408x1506-a18-pro-chip-8gb-ram-256gb-ssd-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
+"asin": "B0GR6FHGXX",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20422389-solo-stove-pi-prime-propane-outdoor-pizza-oven-299-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0CG2MB8YB",
+"ok": true,
+"why": "ok"
+},
 "https://hip2save.com/deals/ancestry-dna-test/": {
 "asin": "B00TRLVKW0",
 "ok": false,
 "why": "name mismatch (0.4)"
+},
+"https://slickdeals.net/f/20422371-cuisinart-core-custom-4-cup-mini-chopper-food-processor-mch-4-36-95-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B09R94BHV2",
+"ok": true,
+"why": "ok"
 },
 "https://slickdeals.net/f/20422362-blueparrott-b550-xt-noise-canceling-bluetooth-trucker-headset-119-99-reg-239-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2": {
 "asin": "B07HZ2MSV5",
 "ok": true,
 "why": "ok"
 },
+"https://slickdeals.net/f/20422317-tcl-r3d-series-qled-full-hd-smart-roku-tv-40r3d-2026-32-inch-149-99-40-inch-169-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0H9NQ35G1",
+"ok": true,
+"why": "ok"
+},
+"https://slickdeals.net/f/20422314-lego-super-mario-party-at-toad-s-house-building-set-276-piece-23-89-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2": {
+"asin": "B0DRW6QMK7",
+"ok": false,
+"why": "no Amazon title read"
+},
 "https://hip2save.com/deals/fit-fresh-amazon/": {
 "asin": "B0GRJFV49G",
 "ok": false,
 "why": "no Amazon title read"
+},
+"https://slickdeals.net/f/20413275-950-piece-lego-icons-transformers-bumblebee-action-figure-building-kit-62-99-free-shipping?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
+"asin": "B0CV2KBSKP",
+"ok": true,
+"why": "ok"
 },
 "https://hip2save.com/deals/style-edit/": {
 "asin": "B0771S31WJ",
@@ -168,545 +983,5 @@
 "asin": "B003VY8WA2",
 "ok": false,
 "why": "no Amazon title read"
-},
-"https://slickdeals.net/f/20415456-21-88-26-pc-milwaukee-shockwave-drive-fasten-electric-tool-bit-set-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
-"asin": "B01GKRH49G",
-"ok": true,
-"why": "ok"
-},
-"https://hip2save.com/deals/amazon-womens-wide-leg-pants/": {
-"asin": "B0H2GW6VDW",
-"ok": false,
-"why": "no Amazon title read"
-},
-"https://slickdeals.net/f/20421972-blueair-signature-sp3i-air-purifier-up-to-2-390-sq-ft-gray-178-99-reg-299-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0GQGHB5W7",
-"ok": true,
-"why": "ok"
-},
-"https://hip2save.com/deals/color-stack-challenge-game/": {
-"asin": "B0FYJ7PWBY",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20421744-ecarke-cordless-fuel-transfer-pump-compatible-with-dewalt-20v-milwaukee-18v-with-3-8-gpm-and-auto-stop-sensor-33-99-ac?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0GXZVWZXD",
-"ok": false,
-"why": "price card $33.99 vs Amazon $39.99"
-},
-"https://hip2save.com/deals/beakey-makeup-brush-set/": {
-"asin": "B01F36JBDM",
-"ok": false,
-"why": "price card $4 vs Amazon $6.99"
-},
-"https://slickdeals.net/f/20421693-transformers-toys-heroic-optimus-prime-action-figure-timeless-large-scale-figure-changes-into-toy-truck-11-inch-amazon-exclusive-19-49?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B077YYP739",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20421633-prime-members-ufree-3-in-1-beard-trimmer-for-men-ipx6-waterproof-electric-razor-usb-c-charge-120-min-usage-8000-rpm-16-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0FCYBJK6T",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20421618-prime-members-ufree-5-in-1-curling-iron-with-flat-iron-ceramic-barrels-interchangeable-curling-wand-set-37-39?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0D78VM364",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20421606-ufree-beard-trimmer-for-men-waterproof-electric-razor-shaver-w-six-interchangeable-heads-28-48?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B08P4HHSZT",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20421585-prime-bucasa-24-pack-solar-candy-cane-lights-outdoor-christmas-decorations-with-10-modes-and-144-leds-29-99-ac?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0HBBHSHG1",
-"ok": false,
-"why": "price card $29.99 vs Amazon $65.99"
-},
-"https://slickdeals.net/f/20421579-prime-members-ufree-professional-beard-trimmer-for-men-electric-shaver-razor-7-replaceable-blades-32-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0BMKLJW22",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20421561-prime-members-ufree-3-in-1-bikini-trimmer-electric-razors-for-women-18-69?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0CHMK175V",
-"ok": true,
-"why": "ok"
-},
-"https://hip2save.com/deals/blue-buffalo-dog-treats/": {
-"asin": "B083254TP6",
-"ok": false,
-"why": "price missing"
-},
-"https://slickdeals.net/f/20421543-blackstone-1971-original-17-omnivore-tabletop-griddle-62-53-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0083GOYGO",
-"ok": false,
-"why": "price card $62.53 vs Amazon $157.23"
-},
-"https://hip2save.com/deals/lysol-all-purpose-cleaner/": {
-"asin": "B0G3CJ33QG",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20421390-evermerry-extra-large-reusable-christmas-gift-bags-for-bikes-2-pack-72-x-60-in-6-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0DFM4WPXT",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20421261-tcl-85-f7d-series-qled-4k-uhd-smart-fire-tv-2026-764-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0G4XDK75B",
-"ok": true,
-"why": "ok"
-},
-"https://hip2save.com/deals/shark-flexstyle/": {
-"asin": "B0DDYDWVD1",
-"ok": false,
-"why": "name mismatch (0.1)"
-},
-"https://hip2save.com/deals/fairlife-core-power/": {
-"asin": "B07LCZC2C2",
-"ok": false,
-"why": "price card $19 vs Amazon $41.88"
-},
-"https://slickdeals.net/f/20421084-15-99-mcfarlane-toys-gold-label-dc-retro-batmobile-the-joker-batman-66-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0CXZHHG11",
-"ok": false,
-"why": "no Amazon title read"
-},
-"https://slickdeals.net/f/20421081-100-ninja-bl770-kitchen-blender-system-w-72-oz-pitcher-8-cup-bowl-2x-16-oz-cups-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B00939I7EK",
-"ok": true,
-"why": "ok"
-},
-"https://hip2save.com/deals/celsius-drink/": {
-"asin": "B09X22BTZT",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20420853-samsung-65-class-the-frame-ls03f-4k-qled-smart-tv-black-friday-deal-897-96?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0DXMR856R",
-"ok": true,
-"why": "ok"
-},
-"https://hip2save.com/deals/dove-body-scrub/": {
-"asin": "B0DNTZTS1L",
-"ok": false,
-"why": "price card $5 vs Amazon $5.69"
-},
-"https://slickdeals.net/f/20420682-9-49-9-piece-bluey-dump-truck-construction-toy-set-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0DBXBKS5L",
-"ok": false,
-"why": "no Amazon title read"
-},
-"https://hip2save.com/deals/shark-power-detect/": {
-"asin": "B0D385VHYN",
-"ok": false,
-"why": "price missing"
-},
-"https://hip2save.com/deals/amazon-washable-runner-rug/": {
-"asin": "B0DYDLKYVC",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20420424-41-99-mcfarlane-toys-dc-direct-batman-classic-tv-series-cowl-replica-1-1-scale-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0D9R93GKP",
-"ok": false,
-"why": "price card $41.99 vs Amazon $83.18"
-},
-"https://hip2save.com/deals/stelle-clogs/": {
-"asin": "B0FCYNMD8S",
-"ok": false,
-"why": "no Amazon title read"
-},
-"https://hip2save.com/deals/book-cutting-board-set/": {
-"asin": "B0GJS578T4",
-"ok": true,
-"why": "ok"
-},
-"https://hip2save.com/deals/amazon-bodysuit/": {
-"asin": "B0HJRJS3B3",
-"ok": false,
-"why": "no Amazon title read"
-},
-"https://slickdeals.net/f/20420244-lightning-deal-74-99-insignia-40-class-f40-series-1080p-full-hd-direct-led-smart-fire-tv-voice-remote-with-alexa-free-live-tv-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0HH1BM4D5",
-"ok": false,
-"why": "no Amazon title read"
-},
-"https://hip2save.com/deals/amazon-colander/": {
-"asin": "B0C37Q7Q5Q",
-"ok": false,
-"why": "name mismatch (0.3)"
-},
-"https://hip2save.com/deals/amazon-waffle-knit-sweatshirt/": {
-"asin": "B0D6VWV558",
-"ok": false,
-"why": "no Amazon title read"
-},
-"https://hip2save.com/deals/amazon-belt-hanger/": {
-"asin": "B0CC98268T",
-"ok": true,
-"why": "ok"
-},
-"https://hip2save.com/deals/amazon-pill-organizer/": {
-"asin": "B0C3VJNML9",
-"ok": false,
-"why": "name mismatch (0.3)"
-},
-"https://hip2save.com/deals/codenames-board-game/": {
-"asin": "B0FJMQB63N",
-"ok": true,
-"why": "ok"
-},
-"https://hip2save.com/deals/beauty-by-earth-self-tanner/": {
-"asin": "B01BH36VDS",
-"ok": false,
-"why": "name mismatch (0.2)"
-},
-"https://hip2save.com/deals/sol-de-janeiro-sets/": {
-"asin": "B0DS6L2L3D",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20419806-an-elephant-piggie-biggie-volume-5-an-elephant-and-piggie-book-for-7-71?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "1368109020",
-"ok": false,
-"why": "no Amazon title read"
-},
-"https://hip2save.com/deals/glad-forceflex-trash-bags/": {
-"asin": "B07YD3G991",
-"ok": true,
-"why": "ok"
-},
-"https://hip2save.com/deals/medicube/": {
-"asin": "B0DGPSZVW3",
-"ok": false,
-"why": "price card $7.68 vs Amazon $9.60"
-},
-"https://slickdeals.net/f/20419518-44-99-pillow-pets-disney-stitch-30-jumbo-stuffed-animal-plush-toy-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0C6R5CY5S",
-"ok": false,
-"why": "no Amazon title read"
-},
-"https://slickdeals.net/f/20419419-vehhe-countertop-paper-towel-holder-with-weighted-base-with-damping-function-and-eva-non-slip-pad-12-34?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0F7H3J8NG",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20419341-tangkula-desktop-bookshelf-countertop-storage-hutch-with-5-shelves-and-3-tier-display-rack-54-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0C2KR6BVM",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20419056-lightning-deal-14-99-13-piece-astercook-stainless-steel-kitchen-knives-set-w-blade-guards-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0D9B96TBX",
-"ok": false,
-"why": "price card $14.99 vs Amazon $18.98"
-},
-"https://hip2save.com/deals/olipop/": {
-"asin": "B0GNCZJ2XP",
-"ok": false,
-"why": "price missing"
-},
-"https://slickdeals.net/f/20418987-247-21-dewalt-20v-max-brushless-high-torque-impact-wrench-w-1-2-hog-ring-bare-tool-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0CF3ZC3SV",
-"ok": true,
-"why": "ok"
-},
-"https://hip2save.com/deals/dawn-powerwash-dish-spray/": {
-"asin": "B0G59PBJPL",
-"ok": false,
-"why": "price card $10.66 vs Amazon $3.94"
-},
-"https://slickdeals.net/f/20418339-lg-83-inch-class-oled-ai-b6-4k-smart-tv-2026-2199-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0GRKCRCHG",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20418324-biteany-5-inch-memory-foam-mattress-topper-twin-119-99-reg-199-99-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0HFXN15XX",
-"ok": false,
-"why": "name mismatch (0.4)"
-},
-"https://slickdeals.net/f/20418246-adjustable-starlink-mount-for-standard-4-4x-gen-3-v3-19-w-code-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0HR4NX7GN",
-"ok": false,
-"why": "price card $19 vs Amazon $28.99"
-},
-"https://slickdeals.net/f/20418204-5-pack-solar-lollipop-christmas-pathway-lights-12-99-w-50-clip-coupon-free-shipping-w-prime-or-on-35?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0F1MQPTY2",
-"ok": false,
-"why": "price card $12.99 vs Amazon $25.99"
-},
-"https://slickdeals.net/f/20418192-10-pack-18-solar-c9-christmas-lights-29-99-w-code-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0HGF9HNHQ",
-"ok": false,
-"why": "price card $29.99 vs Amazon $42.74"
-},
-"https://slickdeals.net/f/20418156-goplus-toolbox-24-6-drawers-steel-tool-chest-with-top-tool-tray-automatic-lock-and-protective-liners-105?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0D56YXZFH",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20418120-goplus-6-ft-warm-white-225-led-pre-lit-pine-christmas-tree-with-pine-needles-and-8-light-modes-59-49?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0HHCTSYKV",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20418105-nanit-smart-baby-video-monitor-camera-wall-mount-1080p-wi-fi-camera-cc-199-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0FTSJQPWT",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20418063-gps-dog-tracker-collar-for-medium-dogs-11-55-lbs-19-99-w-code-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0HF47FHVH",
-"ok": false,
-"why": "price card $19.99 vs Amazon $49.99"
-},
-"https://hip2save.com/deals/lancome-mascara/": {
-"asin": "B08TPCHYLW",
-"ok": false,
-"why": "name mismatch (0.2)"
-},
-"https://hip2save.com/deals/laneige-lip-sleeping-mask/": {
-"asin": "B07XXPHQZK",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20417661-amazon-echo-show-11-newest-model-vibrant-full-hd-11-display-with-more-viewing-area-and-spatial-audio-designed-for-alexa-glacier-white-ymmv-114-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0DC96PPZK",
-"ok": false,
-"why": "price card $114.99 vs Amazon $154.99"
-},
-"https://slickdeals.net/f/20417592-it-cosmetics-cc-cream-illumination-with-spf-50-23-40?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B00VGTL8BY",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20417457-new-25-48-brio-world-mighty-red-action-locomotive-battery-operated-toy-train-for-wooden-track-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B00AOVSLOC",
-"ok": false,
-"why": "no Amazon title read"
-},
-"https://slickdeals.net/f/20417352-christmas-gifts-lighted-christmas-snowman-figurine-with-timer-9-9-in-resin-holiday-decor-16-49?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0H4VN4WQW",
-"ok": false,
-"why": "price card $16.49 vs Amazon $22.79"
-},
-"https://slickdeals.net/f/20417328-christmas-gifts-highland-cow-christmas-figurine-7-in-resin-farmhouse-tabletop-decor-10-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0H4VKYC39",
-"ok": false,
-"why": "price card $10.99 vs Amazon $16.71"
-},
-"https://slickdeals.net/f/20417295-christmas-gifts-owl-figurine-for-owl-lovers-red-scarf-7-8-in-resin-christmas-table-decor-13-19?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0GWMQLKZQ",
-"ok": false,
-"why": "price card $13.19 vs Amazon $23.99"
-},
-"https://slickdeals.net/f/20417265-christmas-gift-snowman-christmas-countdown-calendar-7-in-resin-figurine-for-table-decor-14-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0H4VCR4B7",
-"ok": false,
-"why": "price card $14.99 vs Amazon $20.51"
-},
-"https://slickdeals.net/f/20417223-christmas-gifts-light-up-snowman-figurine-with-timer-and-joy-sign-10-2-in-18-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0DC6HJMMP",
-"ok": false,
-"why": "price card $18.99 vs Amazon $25.25"
-},
-"https://slickdeals.net/f/20417202-christmas-highland-cow-decor-10-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0DYTCL2CX",
-"ok": false,
-"why": "price card $10.99 vs Amazon $16.71"
-},
-"https://hip2save.com/deals/amazon-top-sellers/": {
-"asin": "B0HGPVZRHS",
-"ok": false,
-"why": "no Amazon title read"
-},
-"https://slickdeals.net/f/20417172-christmas-gifts-christmas-owl-decor-12-64?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0HDNBCYML",
-"ok": false,
-"why": "price card $12.64 vs Amazon $15.63"
-},
-"https://slickdeals.net/f/20416986-amazon-cordless-shoulder-heating-pad-detachable-remote-5-heat-vibration-modes-32-76?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0HC2K3FRJ",
-"ok": false,
-"why": "price card $32.76 vs Amazon $53.71"
-},
-"https://hip2save.com/deals/mrs-meyers-hand-soap/": {
-"asin": "B00T7PA482",
-"ok": false,
-"why": "price card $10 vs Amazon $5.29"
-},
-"https://slickdeals.net/f/20416950-mucar-892bt-full-system-ai-bidirectional-scan-tool-free-lifetime-updates-obd2-scanner-ecu-coding-35-services-fca-autoauth-canfd-and-doip-439-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0DTK24XKB",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20416803-15-87-powerbuilt-1-2-inch-drive-impact-driver-set-extractor-tool-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B004QO9FK2",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20416692-68-31-powerbuilt-23-pc-master-a-c-clutch-removal-installation-tool-kit-647756-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B07YFF9GKP",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20416518-acer-vanity-mirror-with-lights-makeup-mirror-with-wireless-charging-speaker-49-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0HBPRKXMB",
-"ok": false,
-"why": "price card $49.99 vs Amazon $59.99"
-},
-"https://hip2save.com/deals/amazon-black-friday/": {
-"asin": "BT00LN946S",
-"ok": false,
-"why": "no Amazon title read"
-},
-"https://slickdeals.net/f/20416278-12-54-25-pc-wowbox-plastic-drawer-organizer-set-clear-at-amazon?utm_source=rss&utm_content=&utm_medium=RSS2": {
-"asin": "B0B1M6ML2J",
-"ok": false,
-"why": "no Amazon title read"
-},
-"https://hip2save.com/deals/poetry-for-neanderthals/": {
-"asin": "B089DTQDLR",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20416230-18-62-or-less-s-s-amazon-basics-2-ply-soft-toilet-paper-30-rolls-5-packs-of-6-350-sheets-per-roll-septic-safe-equivalent-to-185-regular-rolls?utm_source=rss&utm_content=&utm_medium=RSS2": {
-"asin": "B095CN96JS",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20416224-ubisin-4-pairs-8-pcs-concealed-soft-close-undermount-drawer-slides-18-inch-bogo-58-99-more?utm_source=rss&utm_content=&utm_medium=RSS2": {
-"asin": "B0GJCR3DGJ",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20416209-9-48-s-s-or-less-with-possible-15-off-q-glad-large-30-gallon-trash-bags-unscented-heavy-duty-garbage-bags-forceflex-with-drawstring-50-count-amz?utm_source=rss&utm_content=&utm_medium=RSS2": {
-"asin": "B00AQIULD2",
-"ok": true,
-"why": "ok"
-},
-"https://hip2save.com/deals/miss-mouths-stain-treater/": {
-"asin": "B07QQ3M74T",
-"ok": false,
-"why": "price card $11 vs Amazon $15.98"
-},
-"https://slickdeals.net/f/20416068-lg-65-oled-evo-ai-c6-4k-smart-tv-65c6-2026-model-1269-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0GRK5D3RW",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20415903-ipl-hair-removal-device-for-women-amp-men-hair-removal-with-999-999-flashes-3-in-1-function-long-lasting-results-painless-home-hair-remover-for-face-armpits-back-legs-arms?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0GTYBP73M",
-"ok": false,
-"why": "price missing"
-},
-"https://slickdeals.net/f/20415903-ipl-hair-removal-device-for-women-amp-men-hair-removal-with-999-999-flashes-3-in-1-function-long-lasting-results-painless-home-hair-remover-for-face-armpits-back-legs-arms-29-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0GTYBP73M",
-"ok": false,
-"why": "price card $29.99 vs Amazon $59.99"
-},
-"https://hip2save.com/deals/gleemoria-christmas-figurines-sets/": {
-"asin": "B0H9Y11MM4",
-"ok": false,
-"why": "name mismatch (0.2)"
-},
-"https://hip2save.com/deals/nanoleaf-light-therapy-face-mask/": {
-"asin": "B0DQSK8Y52",
-"ok": false,
-"why": "name mismatch (0.4)"
-},
-"https://slickdeals.net/f/20415588-prime-79-99-48-x-24-next-beauty-electric-standing-desk-w-memory-presets-dark-walnut-at-amazon?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0HFCZ4424",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20415555-4-pack-rgb-motion-sensor-under-cabinet-lights-31-89?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0GXBHZKJ6",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20415525-eureka-rapidclean-pro-250w-tangle-free-cordless-stick-vacuum-nec280tl-89-99?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0CTZSN718",
-"ok": false,
-"why": "no Amazon title read"
-},
-"https://hip2save.com/deals/amazon-jarlink-organizer/": {
-"asin": "B0C89STMFK",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20415495-169-99-cap-barbell-dumbbell-set-with-rack-150lbs-set-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2": {
-"asin": "B0C88CPH8S",
-"ok": false,
-"why": "no Amazon title read"
-},
-"https://hip2save.com/deals/sol-de-janeiro-perfume-mist/": {
-"asin": "B0GPFK5Z42",
-"ok": false,
-"why": "name mismatch (0.3)"
-},
-"https://slickdeals.net/f/20415468-goplus-4ft-fiber-optic-christmas-tree-with-colored-lights-125-branch-tips-28-98-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B0DCJQFN1T",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20415462-goplus-9ft-pre-lit-snow-flocked-christmas-tree-with-550-lights-146-46-free-shipping?utm_source=rss&utm_content=def&utm_medium=RSS2": {
-"asin": "B08H59SBWB",
-"ok": true,
-"why": "ok"
-},
-"https://hip2save.com/deals/babyvue-wireless-car-camera/": {
-"asin": "B0H9RWP9FM",
-"ok": true,
-"why": "ok"
-},
-"https://slickdeals.net/f/20415456-21-88-26-pc-milwaukee-shockwave-drive-fasten-electric-tool-bit-set-at-amazon?utm_source=rss&utm_content=ht&utm_medium=RSS2": {
-"asin": "B01GKRH49G",
-"ok": true,
-"why": "ok"
-},
-"https://hip2save.com/deals/bedelite-satin-pillowcase/": {
-"asin": "B087JJ3M15",
-"ok": false,
-"why": "name mismatch (0.1)"
-},
-"https://slickdeals.net/f/20413389-ac-100-100-google-play-gift-card-physical-10-amazon-promo-credit-at-amazon?utm_source=rss&utm_content=fp&utm_medium=RSS2": {
-"asin": "B0GTZQQSSF",
-"ok": true,
-"why": "ok"
-},
-"https://hip2save.com/deals/amazon-jarlink-mesh-pouches/": {
-"asin": "B07VBF4CYK",
-"ok": false,
-"why": "name mismatch (0.3)"
-},
-"https://hip2save.com/deals/oeak-jelly-bra/": {
-"asin": "B0DQQBWZYB",
-"ok": false,
-"why": "no Amazon title read"
-},
-"https://hip2save.com/deals/roborock/": {
-"asin": "B0HJCJCPGL",
-"ok": false,
-"why": "name mismatch (0.2)"
-},
-"https://hip2save.com/deals/amazon-silicone-scalp-massager/": {
-"asin": "B076Q6442Z",
-"ok": false,
-"why": "name mismatch (0.3)"
-},
-"https://slickdeals.net/f/20415231-airbnb-egift-card-and-or-physical-gift-card-100-get-10-amazon-gc?utm_source=rss&utm_content=ht&utm_medium=RSS2": {
-"asin": "B0FQMXSDKH",
-"ok": true,
-"why": "ok"
-},
-"https://hip2save.com/deals/discounted-gift-cards-amazon/": {
-"asin": "B0FLY4WXBK",
-"ok": false,
-"why": "name mismatch (0.3)"
 }
 }

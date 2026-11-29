@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:29+00:00",
+ "updated": "2026-11-29T15:18+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -66,15 +66,21 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "LEGO Botanicals Succulents 10309",
-   "link": "https://camelcamelcamel.com/product/B09Q4GWMZQ?active=price_amazon",
-   "asin": "B09Q4GWMZQ",
+   "title": "Breville BES500BSS Bambino Plus Espresso Machine, Brushed Stainless Steel",
+   "link": "https://camelcamelcamel.com/product/B07JVD78TT?active=price_amazon",
+   "asin": "B07JVD78TT",
    "rank": 4,
-   "label": "Best Price",
+   "label": "Good Deal",
    "words": [
-    "botanicals",
-    "lego",
-    "succulents"
+    "bambino",
+    "bes500bss",
+    "breville",
+    "brushed",
+    "espresso",
+    "machine",
+    "plus",
+    "stainless",
+    "steel"
    ]
   },
   {
@@ -128,10 +134,30 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "Amazon Kindle Paperwhite 16GB (2024 model) \u2013 7\" glare-free display and weeks of battery life \u2013 Black",
+   "link": "https://camelcamelcamel.com/product/B0CFPJYX7P?active=price_amazon",
+   "asin": "B0CFPJYX7P",
+   "rank": 8,
+   "label": "Good Deal",
+   "words": [
+    "16gb",
+    "battery",
+    "black",
+    "display",
+    "glare",
+    "kindle",
+    "life",
+    "model",
+    "paperwhite",
+    "weeks"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "AMD RYZEN 7 9800X3D 8-Core, 16-Thread Desktop Processor",
    "link": "https://camelcamelcamel.com/product/B0DKFMSMYK?active=price_amazon",
    "asin": "B0DKFMSMYK",
-   "rank": 8,
+   "rank": 9,
    "label": "Good Deal",
    "words": [
     "9800x3d",
@@ -147,7 +173,7 @@
    "title": "TCL 65 Inch QM6K Series QLED Mini LED 4K HDR Smart Google TV, 65QM6K, 144Hz",
    "link": "https://camelcamelcamel.com/product/B0DSRSTJ54?active=price_amazon",
    "asin": "B0DSRSTJ54",
-   "rank": 9,
+   "rank": 10,
    "label": "Best Price",
    "words": [
     "144hz",
@@ -166,7 +192,7 @@
    "title": "Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Black",
    "link": "https://camelcamelcamel.com/product/B0F3PQHWTZ?active=price_amazon",
    "asin": "B0F3PQHWTZ",
-   "rank": 10,
+   "rank": 11,
    "label": "Best Price",
    "words": [
     "1000xm6",
@@ -184,7 +210,7 @@
    "title": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation",
    "link": "https://camelcamelcamel.com/product/B0FQFB8FMG?active=price_amazon",
    "asin": "B0FQFB8FMG",
-   "rank": 11,
+   "rank": 12,
    "label": "Best Price",
    "words": [
     "active",
@@ -201,7 +227,7 @@
    "title": "Apple AirTag (2nd Generation): Tracker for Keychain, Wallet, and More; Locator with Sound; Simple One-Tap Setup with iPhone or iPad; Key Finder with up to 1.5X Precision Finding Range",
    "link": "https://camelcamelcamel.com/product/B0GJTFXNRX?active=price_amazon",
    "asin": "B0GJTFXNRX",
-   "rank": 12,
+   "rank": 13,
    "label": "Best Price",
    "words": [
     "airtag",
@@ -225,32 +251,34 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Hisense 65\" U7 Mini-LED ULED 4K UHD Best Premium Gaming HDR Smart Google TV (65U7SG, 2026 NEW) - Hi-QLED, Native 165Hz, VRR 330, HDR10+, Dolby Vision IQ\u00b7Atmos, IMAX Enhanced, Anti-Reflection, 2.1.2 Ch",
-   "link": "https://camelcamelcamel.com/product/B0GR9BLPJ8?active=price_amazon",
-   "asin": "B0GR9BLPJ8",
-   "rank": 13,
+   "title": "LG 65 inch Class OLED evo AI C6 4K Smart TV (65C6, 2026 Model)",
+   "link": "https://camelcamelcamel.com/product/B0GRK5D3RW?active=price_amazon",
+   "asin": "B0GRK5D3RW",
+   "rank": 14,
+   "label": "Good Deal",
+   "words": [
+    "65c6",
+    "class",
+    "inch",
+    "model",
+    "oled",
+    "smart"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Apple AirPods Max 2 Wireless Over-Ear Headphones \u2013 Midnight",
+   "link": "https://camelcamelcamel.com/product/B0GSS4SGZR?active=price_amazon",
+   "asin": "B0GSS4SGZR",
+   "rank": 15,
    "label": "Best Price",
    "words": [
-    "165hz",
-    "65u7sg",
-    "anti",
-    "atmos",
-    "best",
-    "dolby",
-    "enhanced",
-    "gaming",
-    "google",
-    "hdr10",
-    "hisense",
-    "imax",
-    "mini",
-    "native",
-    "premium",
-    "qled",
-    "reflection",
-    "smart",
-    "uled",
-    "vision"
+    "airpods",
+    "apple",
+    "headphones",
+    "midnight",
+    "over",
+    "wireless"
    ]
   },
   {
@@ -258,7 +286,7 @@
    "title": "LG 77-Inch OLED evo C6 4K Smart TV, Dolby Vision & Atmos",
    "link": "https://camelcamelcamel.com/product/B0GRK913T8?active=price_amazon",
    "asin": "B0GRK913T8",
-   "rank": 14,
+   "rank": 16,
    "label": "Best Price",
    "words": [
     "atmos",
@@ -274,8 +302,8 @@
    "title": "Samsung 77-Inch Class S90H Series, OLED, 4K, Smart TV, 2026 Model",
    "link": "https://camelcamelcamel.com/product/B0GPY2T4L2?active=price_amazon",
    "asin": "B0GPY2T4L2",
-   "rank": 15,
-   "label": "Good Deal",
+   "rank": 17,
+   "label": "Best Price",
    "words": [
     "class",
     "inch",
@@ -292,7 +320,7 @@
    "title": "SANDISK 1TB Extreme Portable SSD, Up to 2000MB/s Transfer Speeds-New Model",
    "link": "https://camelcamelcamel.com/product/B0GMWYYRQL?active=price_amazon",
    "asin": "B0GMWYYRQL",
-   "rank": 16,
+   "rank": 18,
    "label": "Best Price",
    "words": [
     "2000mb",
@@ -309,7 +337,7 @@
    "title": "Apple Watch Series 12 GPS 42mm Smartwatch",
    "link": "https://camelcamelcamel.com/product/B0HJ9ZXCSD?active=price_amazon",
    "asin": "B0HJ9ZXCSD",
-   "rank": 17,
+   "rank": 19,
    "label": "Best Price",
    "words": [
     "42mm",
@@ -324,111 +352,9 @@
    "title": "Nintendo Switch 2 + Mario Kart World Bundle (includes 3-month NSO Individual Membership)",
    "link": "https://camelcamelcamel.com/product/B0HGHB3V16?active=price_amazon",
    "asin": "B0HGHB3V16",
-   "rank": 18,
-   "label": "Best Price",
-   "words": [
-    "bundle",
-    "includes",
-    "individual",
-    "kart",
-    "mario",
-    "membership",
-    "month",
-    "nintendo",
-    "switch",
-    "world"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "Apple Watch SE 3 GPS 40mm Smartwatch",
-   "link": "https://camelcamelcamel.com/product/B0HJ9ZNRKT?active=price_amazon",
-   "asin": "B0HJ9ZNRKT",
-   "rank": 19,
-   "label": "Best Price",
-   "words": [
-    "40mm",
-    "apple",
-    "smartwatch",
-    "watch"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "H&R Block Tax Software Deluxe + State 2026 Win/Mac | Online Code",
-   "link": "https://camelcamelcamel.com/product/B0HGC2T54D?active=price_amazon",
-   "asin": "B0HGC2T54D",
    "rank": 20,
    "label": "Best Price",
    "words": [
-    "block",
-    "deluxe",
-    "online",
-    "software",
-    "state"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
-   "title": "PlayStation DualSense\u2122 Wireless Controller \u2013 Midnight Black - For PS5, PC, MAC & Mobile",
-   "link": "https://www.amazon.com/dp/B0FY6Y9WZT",
-   "asin": "B0FY6Y9WZT",
-   "rank": 1,
-   "words": [
-    "black",
-    "controller",
-    "dualsense",
-    "midnight",
-    "mobile",
-    "playstation",
-    "wireless"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
-   "title": "XBOX Wireless Gaming Controller | Carbon Black | Textured triggers and bumpers, Hybrid D-pad, XBOX Wireless, Bluetooth, ",
-   "link": "https://www.amazon.com/dp/B0F1HX3WXX",
-   "asin": "B0F1HX3WXX",
-   "rank": 2,
-   "words": [
-    "black",
-    "bluetooth",
-    "bumpers",
-    "carbon",
-    "controller",
-    "gaming",
-    "hybrid",
-    "textured",
-    "triggers",
-    "wireless",
-    "xbox"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
-   "title": "Roblox Digital Gift Card - 1,000 Robux [Includes Exclusive Virtual Item] [Digital Code]",
-   "link": "https://www.amazon.com/dp/B07RZ74VLR",
-   "asin": "B07RZ74VLR",
-   "rank": 3,
-   "words": [
-    "card",
-    "digital",
-    "exclusive",
-    "gift",
-    "includes",
-    "item",
-    "roblox",
-    "robux",
-    "virtual"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
-   "title": "Nintendo Switch 2 + Mario Kart World Bundle (includes 3-month NSO Individual Membership)",
-   "link": "https://www.amazon.com/dp/B0HGHB3V16",
-   "asin": "B0HGHB3V16",
-   "rank": 4,
-   "words": [
     "bundle",
     "includes",
     "individual",
@@ -439,160 +365,6 @@
     "nintendo",
     "switch",
     "world"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
-   "title": "$10 -PlayStation Store Gift Card [Digital Code]",
-   "link": "https://www.amazon.com/dp/B00GAC1D2G",
-   "asin": "B00GAC1D2G",
-   "rank": 5,
-   "words": [
-    "card",
-    "digital",
-    "gift",
-    "playstation",
-    "store"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
-   "title": "Grand Theft Auto VI - PlayStation 5 (Code in Box) | Code in Box - Playable 11/19/26, No physical disc in box",
-   "link": "https://www.amazon.com/dp/B0H6K928WL",
-   "asin": "B0H6K928WL",
-   "rank": 6,
-   "words": [
-    "auto",
-    "disc",
-    "grand",
-    "physical",
-    "playable",
-    "playstation",
-    "theft"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
-   "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Black 2.0 | Handle and Straw | 3-Position Lid | Cup Holder Compatible f",
-   "link": "https://www.amazon.com/dp/B0CP9Z1S51",
-   "asin": "B0CP9Z1S51",
-   "rank": 7,
-   "words": [
-    "black",
-    "compatible",
-    "flow",
-    "handle",
-    "holder",
-    "position",
-    "quencher",
-    "stanley",
-    "state",
-    "straw",
-    "tumbler"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
-   "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Shy Marshmallow",
-   "link": "https://www.amazon.com/dp/B085DV8T75",
-   "asin": "B085DV8T75",
-   "rank": 8,
-   "words": [
-    "bottle",
-    "freesip",
-    "marshmallow",
-    "owala",
-    "stainless",
-    "steel",
-    "water"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
-   "title": "HydroJug Traveler 32oz, Insulated Water Bottle with Handle, French Vanilla | Triple wall insulated, flip straw lid, leak",
-   "link": "https://www.amazon.com/dp/B0H2FQ5FV1",
-   "asin": "B0H2FQ5FV1",
-   "rank": 9,
-   "words": [
-    "32oz",
-    "bottle",
-    "flip",
-    "french",
-    "handle",
-    "hydrojug",
-    "insulated",
-    "leak",
-    "straw",
-    "traveler",
-    "triple",
-    "vanilla",
-    "wall",
-    "water"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
-   "title": "bella Fits-Anywhere\u2122 2-Slice Slim Toaster, Long Slot & Extra Wide, Oatmilk",
-   "link": "https://www.amazon.com/dp/B0CYJBB2JQ",
-   "asin": "B0CYJBB2JQ",
-   "rank": 10,
-   "words": [
-    "anywhere",
-    "bella",
-    "extra",
-    "fits",
-    "long",
-    "oatmilk",
-    "slice",
-    "slim",
-    "slot",
-    "toaster",
-    "wide"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
-   "title": "Instant Pot Duo 6 Qt 7-in-1 Electric Pressure Cooker, Stainless Steel | Slow cooks, makes rice and yogurt, steams, saut\u00e9",
-   "link": "https://www.amazon.com/dp/B00FLYWNYQ",
-   "asin": "B00FLYWNYQ",
-   "rank": 11,
-   "words": [
-    "cooker",
-    "cooks",
-    "electric",
-    "instant",
-    "makes",
-    "pressure",
-    "rice",
-    "saut",
-    "slow",
-    "stainless",
-    "steams",
-    "steel",
-    "yogurt"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
-   "title": "Alpha Grillers Meat Thermometer Digital, Stocking Stuffers Gifts for Men | 1-2 Second Ultra-Fast Response Time, Bright B",
-   "link": "https://www.amazon.com/dp/B00S93EQUK",
-   "asin": "B00S93EQUK",
-   "rank": 12,
-   "words": [
-    "alpha",
-    "bright",
-    "digital",
-    "fast",
-    "gifts",
-    "grillers",
-    "meat",
-    "response",
-    "second",
-    "stocking",
-    "stuffers",
-    "thermometer",
-    "time",
-    "ultra"
    ]
   },
   {
@@ -600,7 +372,7 @@
    "title": "Hanes Men's Hoodie - EcoSmart Fleece Hooded Sweatshirt for Men & Women - Midweight Fleece - Big & Tall Available",
    "link": "https://www.amazon.com/dp/B00JUM2VAQ",
    "asin": "B00JUM2VAQ",
-   "rank": 13,
+   "rank": 1,
    "words": [
     "available",
     "ecosmart",
@@ -615,26 +387,10 @@
   },
   {
    "source": "Amazon Best Sellers",
-   "title": "Hanes Men's Sweatshirt, EcoSmart Fleece Crewneck Sweatshirt, Big & Tall Available, 1 or 2-Pack",
-   "link": "https://www.amazon.com/dp/B01L8JJLLK",
-   "asin": "B01L8JJLLK",
-   "rank": 14,
-   "words": [
-    "available",
-    "crewneck",
-    "ecosmart",
-    "fleece",
-    "hanes",
-    "sweatshirt",
-    "tall"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
    "title": "HEYDUDE Men's Wally Amazon Exclusive Styles Slip On Loafer | Easy On Shoe | Breathable Textile Upper, Elastic Laces, Cus",
-   "link": "https://www.amazon.com/dp/B0GC7ZLVWL",
-   "asin": "B0GC7ZLVWL",
-   "rank": 15,
+   "link": "https://www.amazon.com/dp/B0F2KC136G",
+   "asin": "B0F2KC136G",
+   "rank": 2,
    "words": [
     "breathable",
     "easy",
@@ -653,10 +409,26 @@
   },
   {
    "source": "Amazon Best Sellers",
+   "title": "Hanes Men's Sweatshirt, EcoSmart Fleece Crewneck Sweatshirt, Big & Tall Available, 1 or 2-Pack",
+   "link": "https://www.amazon.com/dp/B01L8JJLLK",
+   "asin": "B01L8JJLLK",
+   "rank": 3,
+   "words": [
+    "available",
+    "crewneck",
+    "ecosmart",
+    "fleece",
+    "hanes",
+    "sweatshirt",
+    "tall"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
    "title": "Hanes Men's Zip-up Hoodie, Ecosmart Fleece Full-zip Hoodie for Men, Hooded Sweatshirt",
    "link": "https://www.amazon.com/dp/B00JUM4DKC",
    "asin": "B00JUM4DKC",
-   "rank": 16,
+   "rank": 4,
    "words": [
     "ecosmart",
     "fleece",
@@ -669,20 +441,20 @@
   },
   {
    "source": "Amazon Best Sellers",
-   "title": "Legendary Whitetails Mens Flannel Long Sleeve Button Down 100% Cotton Shirt",
-   "link": "https://www.amazon.com/dp/B01KTUMBOI",
-   "asin": "B01KTUMBOI",
-   "rank": 17,
+   "title": "Kendra Scott Elisa Pendant Necklace for Women, Fashion Jewelry, 14k Gold-Plated",
+   "link": "https://www.amazon.com/dp/B00RYURH8M",
+   "asin": "B00RYURH8M",
+   "rank": 5,
    "words": [
-    "button",
-    "cotton",
-    "down",
-    "flannel",
-    "legendary",
-    "long",
-    "shirt",
-    "sleeve",
-    "whitetails"
+    "elisa",
+    "fashion",
+    "gold",
+    "jewelry",
+    "kendra",
+    "necklace",
+    "pendant",
+    "plated",
+    "scott"
    ]
   },
   {
@@ -690,7 +462,7 @@
    "title": "Hanes Men's Underwear Boxer Briefs Pack, Cool & Breathable Cotton Moisture-wicking Underwear for Men, No Ride Up",
    "link": "https://www.amazon.com/dp/B086KSDTQ4",
    "asin": "B086KSDTQ4",
-   "rank": 18,
+   "rank": 6,
    "words": [
     "boxer",
     "breathable",
@@ -706,17 +478,219 @@
   },
   {
    "source": "Amazon Best Sellers",
-   "title": "blink plus plan with monthly auto-renewal",
-   "link": "https://www.amazon.com/dp/B08JHCVHTY",
-   "asin": "B08JHCVHTY",
-   "rank": 19,
+   "title": "PlayStation DualSense\u2122 Wireless Controller \u2013 Midnight Black - For PS5, PC, MAC & Mobile",
+   "link": "https://www.amazon.com/dp/B0FY6Y9WZT",
+   "asin": "B0FY6Y9WZT",
+   "rank": 7,
+   "words": [
+    "black",
+    "controller",
+    "dualsense",
+    "midnight",
+    "mobile",
+    "playstation",
+    "wireless"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
+   "title": "Nintendo Switch 2 + Mario Kart World Bundle (includes 3-month NSO Individual Membership)",
+   "link": "https://www.amazon.com/dp/B0HGHB3V16",
+   "asin": "B0HGHB3V16",
+   "rank": 8,
+   "words": [
+    "bundle",
+    "includes",
+    "individual",
+    "kart",
+    "mario",
+    "membership",
+    "month",
+    "nintendo",
+    "switch",
+    "world"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
+   "title": "XBOX Wireless Gaming Controller | Shock Blue | Textured triggers and bumpers, Hybrid D-pad, XBOX Wireless, Bluetooth, US",
+   "link": "https://www.amazon.com/dp/B0F1J12R6N",
+   "asin": "B0F1J12R6N",
+   "rank": 9,
+   "words": [
+    "blue",
+    "bluetooth",
+    "bumpers",
+    "controller",
+    "gaming",
+    "hybrid",
+    "shock",
+    "textured",
+    "triggers",
+    "wireless",
+    "xbox"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
+   "title": "Roblox Digital Gift Card - 1,000 Robux [Includes Exclusive Virtual Item] [Digital Code]",
+   "link": "https://www.amazon.com/dp/B07RZ74VLR",
+   "asin": "B07RZ74VLR",
+   "rank": 10,
+   "words": [
+    "card",
+    "digital",
+    "exclusive",
+    "gift",
+    "includes",
+    "item",
+    "roblox",
+    "robux",
+    "virtual"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
+   "title": "Nex Playground 12-Month Play Pass - [Digital Code]",
+   "link": "https://www.amazon.com/dp/B0DL7Y9NC1",
+   "asin": "B0DL7Y9NC1",
+   "rank": 11,
+   "words": [
+    "digital",
+    "month",
+    "pass",
+    "play",
+    "playground"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
+   "title": "Grand Theft Auto VI - PlayStation 5 (Code in Box) | Code in Box - Playable 11/19/26, No physical disc in box",
+   "link": "https://www.amazon.com/dp/B0H6K928WL",
+   "asin": "B0H6K928WL",
+   "rank": 12,
    "words": [
     "auto",
-    "blink",
-    "monthly",
-    "plan",
-    "plus",
-    "renewal"
+    "disc",
+    "grand",
+    "physical",
+    "playable",
+    "playstation",
+    "theft"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
+   "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Berry Pop | Ceramic-lined, triple wall insulated, flip straw",
+   "link": "https://www.amazon.com/dp/B0H4X1SBC7",
+   "asin": "B0H4X1SBC7",
+   "rank": 13,
+   "words": [
+    "40oz",
+    "berry",
+    "bottle",
+    "ceramic",
+    "flip",
+    "handle",
+    "hydrojug",
+    "insulated",
+    "lined",
+    "straw",
+    "traveler",
+    "triple",
+    "wall",
+    "water"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
+   "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Ash | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Tra",
+   "link": "https://www.amazon.com/dp/B0CJZW65R3",
+   "asin": "B0CJZW65R3",
+   "rank": 14,
+   "words": [
+    "compatible",
+    "flow",
+    "handle",
+    "holder",
+    "position",
+    "quencher",
+    "stanley",
+    "state",
+    "straw",
+    "tumbler"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
+   "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Shy Marshmallow",
+   "link": "https://www.amazon.com/dp/B085DV8T75",
+   "asin": "B085DV8T75",
+   "rank": 15,
+   "words": [
+    "bottle",
+    "freesip",
+    "marshmallow",
+    "owala",
+    "stainless",
+    "steel",
+    "water"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
+   "title": "bella Fits-Anywhere\u2122 2-Slice Slim Toaster, Long Slot & Extra Wide, Oatmilk",
+   "link": "https://www.amazon.com/dp/B0CYJBB2JQ",
+   "asin": "B0CYJBB2JQ",
+   "rank": 16,
+   "words": [
+    "anywhere",
+    "bella",
+    "extra",
+    "fits",
+    "long",
+    "oatmilk",
+    "slice",
+    "slim",
+    "slot",
+    "toaster",
+    "wide"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
+   "title": "KITCHENAID Ribbed Soft Silicone Oven Mitt 2-Pack Set, 7.5\"x13\", Milkshake Tan",
+   "link": "https://www.amazon.com/dp/B08J8GZXKZ",
+   "asin": "B08J8GZXKZ",
+   "rank": 17,
+   "words": [
+    "kitchenaid",
+    "milkshake",
+    "mitt",
+    "oven",
+    "ribbed",
+    "silicone",
+    "soft"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
+   "title": "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Fr",
+   "link": "https://www.amazon.com/dp/B0DF472VMZ",
+   "asin": "B0DF472VMZ",
+   "rank": 18,
+   "words": [
+    "coffee",
+    "iced",
+    "insulated",
+    "owala",
+    "reusable",
+    "slider",
+    "smoothsip",
+    "stainless",
+    "steel",
+    "travel",
+    "tumbler"
    ]
   },
   {
@@ -724,7 +698,7 @@
    "title": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation | Live Translation, Heart Rate Sensing, Hearing Aid ",
    "link": "https://www.amazon.com/dp/B0FQFB8FMG",
    "asin": "B0FQFB8FMG",
-   "rank": 20,
+   "rank": 19,
    "words": [
     "active",
     "airpods",
@@ -739,6 +713,21 @@
     "sensing",
     "translation",
     "wireless"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
+   "title": "blink plus plan with monthly auto-renewal",
+   "link": "https://www.amazon.com/dp/B08JHCVHTY",
+   "asin": "B08JHCVHTY",
+   "rank": 20,
+   "words": [
+    "auto",
+    "blink",
+    "monthly",
+    "plan",
+    "plus",
+    "renewal"
    ]
   },
   {
@@ -763,10 +752,33 @@
   },
   {
    "source": "Amazon Best Sellers",
+   "title": "Apple iPad 11-inch: A16 chip, 11-inch Model, Liquid Retina Display, 128GB, Wi-Fi 6, 12MP Front/12MP Back Camera, Touch I",
+   "link": "https://www.amazon.com/dp/B0DZ77D5HL",
+   "asin": "B0DZ77D5HL",
+   "rank": 22,
+   "words": [
+    "128gb",
+    "12mp",
+    "apple",
+    "back",
+    "camera",
+    "chip",
+    "display",
+    "front",
+    "inch",
+    "ipad",
+    "liquid",
+    "model",
+    "retina",
+    "touch"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
    "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Metallic Pink | Rich, Bass-Forward Sound Quality, Spatial Audio,",
    "link": "https://www.amazon.com/dp/B0FHLPS8ZF",
    "asin": "B0FHLPS8ZF",
-   "rank": 22,
+   "rank": 23,
    "words": [
     "audio",
     "bass",
@@ -787,43 +799,25 @@
   },
   {
    "source": "Amazon Best Sellers",
-   "title": "Apple iPad 11-inch: A16 chip, 11-inch Model, Liquid Retina Display, 128GB, Wi-Fi 6, 12MP Front/12MP Back Camera, Touch I",
-   "link": "https://www.amazon.com/dp/B0DZ75TN5F",
-   "asin": "B0DZ75TN5F",
-   "rank": 23,
-   "words": [
-    "128gb",
-    "12mp",
-    "apple",
-    "back",
-    "camera",
-    "chip",
-    "display",
-    "front",
-    "inch",
-    "ipad",
-    "liquid",
-    "model",
-    "retina",
-    "touch"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
-   "title": "Roku Streaming Stick HD with Voice Remote | Compact HD Streaming Device for TV with Roku Voice Remote & Long-Range Wi-Fi",
-   "link": "https://www.amazon.com/dp/B0DXXYS4BJ",
-   "asin": "B0DXXYS4BJ",
+   "title": "Apple Watch SE 3 GPS 40mm Smartwatch | Starlight Aluminum Case, Sand Sport Band - S/M. Fitness + Sleep + Cycle Tracking,",
+   "link": "https://www.amazon.com/dp/B0HJ9ZNRKT",
+   "asin": "B0HJ9ZNRKT",
    "rank": 24,
    "words": [
-    "compact",
-    "device",
-    "long",
-    "range",
-    "remote",
-    "roku",
-    "stick",
-    "streaming",
-    "voice"
+    "40mm",
+    "aluminum",
+    "apple",
+    "band",
+    "case",
+    "cycle",
+    "fitness",
+    "sand",
+    "sleep",
+    "smartwatch",
+    "sport",
+    "starlight",
+    "tracking",
+    "watch"
    ]
   },
   {
@@ -870,31 +864,10 @@
   },
   {
    "source": "Amazon Best Sellers",
-   "title": "medicube NAD EGF Firming Serum for Face & Body, Elasticity & Anti-Aging | NAD, EGF Peptide & Collagen - Wrinkle Appearan",
-   "link": "https://www.amazon.com/dp/B0GCC2JV65",
-   "asin": "B0GCC2JV65",
-   "rank": 27,
-   "words": [
-    "aging",
-    "anti",
-    "appearan",
-    "body",
-    "collagen",
-    "elasticity",
-    "face",
-    "firming",
-    "medicube",
-    "peptide",
-    "serum",
-    "wrinkle"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
    "title": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen, Plump & Hydrate | Overnight Face Mask for Glass Glow Skin - ",
    "link": "https://www.amazon.com/dp/B0DGTMR754",
    "asin": "B0DGTMR754",
-   "rank": 28,
+   "rank": 27,
    "words": [
     "collagen",
     "face",
@@ -910,6 +883,25 @@
     "plump",
     "salmon",
     "skin"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
+   "title": "LANEIGE Lip Sleeping Mask, Overnight Care for Dry, Flaky Lips, 0.7 oz/20 g | Clinically tested Korean Overnight Lip Mask",
+   "link": "https://www.amazon.com/dp/B07XXPHQZK",
+   "asin": "B07XXPHQZK",
+   "rank": 28,
+   "words": [
+    "care",
+    "clinically",
+    "flaky",
+    "korean",
+    "laneige",
+    "lips",
+    "mask",
+    "overnight",
+    "sleeping",
+    "tested"
    ]
   },
   {
@@ -935,22 +927,18 @@
   },
   {
    "source": "Amazon Best Sellers",
-   "title": "Illiyoon Ceramide Ato Concentrate Cream | Moisturizer for Dry & Sensitive Skin, 100hr Lasting Hydration, For Face & Body",
-   "link": "https://www.amazon.com/dp/B077RTL1HJ",
-   "asin": "B077RTL1HJ",
+   "title": "medicube Collagen Jelly Cream, Moisturizing Cream for Plump Skin, 1.69fl.oz | medicube Collagen Jelly Cream for Skin Bar",
+   "link": "https://www.amazon.com/dp/B0DGPSZVW3",
+   "asin": "B0DGPSZVW3",
    "rank": 30,
    "words": [
-    "100hr",
-    "body",
-    "ceramide",
-    "concentrate",
+    "69fl",
+    "collagen",
     "cream",
-    "face",
-    "hydration",
-    "illiyoon",
-    "lasting",
-    "moisturizer",
-    "sensitive",
+    "jelly",
+    "medicube",
+    "moisturizing",
+    "plump",
     "skin"
    ]
   },
@@ -995,10 +983,26 @@
   },
   {
    "source": "Amazon Best Sellers",
+   "title": "Energizer AA Batteries Alkaline Power, 32 Count Alkaline Double A Battery Pack",
+   "link": "https://www.amazon.com/dp/B09RTVD1GF",
+   "asin": "B09RTVD1GF",
+   "rank": 33,
+   "words": [
+    "alkaline",
+    "batteries",
+    "battery",
+    "count",
+    "double",
+    "energizer",
+    "power"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
    "title": "Scott ComfortPlus Toilet Paper, 12 Triple Rolls, 231 Sheets per Roll, Septic-Safe, 1-Ply Toilet Tissue",
    "link": "https://www.amazon.com/dp/B07BGLT25K",
    "asin": "B07BGLT25K",
-   "rank": 33,
+   "rank": 34,
    "words": [
     "comfortplus",
     "paper",
@@ -1015,18 +1019,21 @@
   },
   {
    "source": "Amazon Best Sellers",
-   "title": "Energizer AA and AAA Batteries, 48 Count, Combo Pack Contains 24 Max Double A and 24 Max Triple A Batteries",
-   "link": "https://www.amazon.com/dp/B087GMJXMC",
-   "asin": "B087GMJXMC",
-   "rank": 34,
+   "title": "Crest Teeth Whitening Strips, Crest 3D Whitestrips Professional Effects, Enamel Safe Teeth Whitening Kit, 22 Treatments ",
+   "link": "https://www.amazon.com/dp/B00AHAWWO0",
+   "asin": "B00AHAWWO0",
+   "rank": 35,
    "words": [
-    "batteries",
-    "combo",
-    "contains",
-    "count",
-    "double",
-    "energizer",
-    "triple"
+    "crest",
+    "effects",
+    "enamel",
+    "professional",
+    "safe",
+    "strips",
+    "teeth",
+    "treatments",
+    "whitening",
+    "whitestrips"
    ]
   },
   {
@@ -1034,7 +1041,7 @@
    "title": "Amazon Basics 2-Ply Soft Toilet Paper, 30 Rolls (5 Packs of 6), 350 Sheets per Roll, Septic Safe, Equivalent to 185 Regu",
    "link": "https://www.amazon.com/dp/B095CN96JS",
    "asin": "B095CN96JS",
-   "rank": 35,
+   "rank": 36,
    "words": [
     "basics",
     "equivalent",
@@ -1048,27 +1055,6 @@
     "sheets",
     "soft",
     "toilet"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
-   "title": "Charmin Ultra Soft Cushiony Touch Toilet Paper, 24 Family Mega = 123 Regular Rolls, White",
-   "link": "https://www.amazon.com/dp/B0798DVT68",
-   "asin": "B0798DVT68",
-   "rank": 36,
-   "words": [
-    "charmin",
-    "cushiony",
-    "family",
-    "mega",
-    "paper",
-    "regular",
-    "rolls",
-    "soft",
-    "toilet",
-    "touch",
-    "ultra",
-    "white"
    ]
   }
  ]
