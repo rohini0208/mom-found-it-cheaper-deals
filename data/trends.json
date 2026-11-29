@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:42+00:00",
+ "updated": "2026-11-29T07:29+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -128,30 +128,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Amazon Kindle Paperwhite 16GB (2024 model) \u2013 7\" glare-free display and weeks of battery life \u2013 Black",
-   "link": "https://camelcamelcamel.com/product/B0CFPJYX7P?active=price_amazon",
-   "asin": "B0CFPJYX7P",
-   "rank": 8,
-   "label": "Good Deal",
-   "words": [
-    "16gb",
-    "battery",
-    "black",
-    "display",
-    "glare",
-    "kindle",
-    "life",
-    "model",
-    "paperwhite",
-    "weeks"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "AMD RYZEN 7 9800X3D 8-Core, 16-Thread Desktop Processor",
    "link": "https://camelcamelcamel.com/product/B0DKFMSMYK?active=price_amazon",
    "asin": "B0DKFMSMYK",
-   "rank": 9,
+   "rank": 8,
    "label": "Good Deal",
    "words": [
     "9800x3d",
@@ -167,7 +147,7 @@
    "title": "TCL 65 Inch QM6K Series QLED Mini LED 4K HDR Smart Google TV, 65QM6K, 144Hz",
    "link": "https://camelcamelcamel.com/product/B0DSRSTJ54?active=price_amazon",
    "asin": "B0DSRSTJ54",
-   "rank": 10,
+   "rank": 9,
    "label": "Best Price",
    "words": [
     "144hz",
@@ -186,7 +166,7 @@
    "title": "Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Black",
    "link": "https://camelcamelcamel.com/product/B0F3PQHWTZ?active=price_amazon",
    "asin": "B0F3PQHWTZ",
-   "rank": 11,
+   "rank": 10,
    "label": "Best Price",
    "words": [
     "1000xm6",
@@ -204,7 +184,7 @@
    "title": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation",
    "link": "https://camelcamelcamel.com/product/B0FQFB8FMG?active=price_amazon",
    "asin": "B0FQFB8FMG",
-   "rank": 12,
+   "rank": 11,
    "label": "Best Price",
    "words": [
     "active",
@@ -221,7 +201,7 @@
    "title": "Apple AirTag (2nd Generation): Tracker for Keychain, Wallet, and More; Locator with Sound; Simple One-Tap Setup with iPhone or iPad; Key Finder with up to 1.5X Precision Finding Range",
    "link": "https://camelcamelcamel.com/product/B0GJTFXNRX?active=price_amazon",
    "asin": "B0GJTFXNRX",
-   "rank": 13,
+   "rank": 12,
    "label": "Best Price",
    "words": [
     "airtag",
@@ -248,7 +228,7 @@
    "title": "Hisense 65\" U7 Mini-LED ULED 4K UHD Best Premium Gaming HDR Smart Google TV (65U7SG, 2026 NEW) - Hi-QLED, Native 165Hz, VRR 330, HDR10+, Dolby Vision IQ\u00b7Atmos, IMAX Enhanced, Anti-Reflection, 2.1.2 Ch",
    "link": "https://camelcamelcamel.com/product/B0GR9BLPJ8?active=price_amazon",
    "asin": "B0GR9BLPJ8",
-   "rank": 14,
+   "rank": 13,
    "label": "Best Price",
    "words": [
     "165hz",
@@ -270,6 +250,22 @@
     "reflection",
     "smart",
     "uled",
+    "vision"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "LG 77-Inch OLED evo C6 4K Smart TV, Dolby Vision & Atmos",
+   "link": "https://camelcamelcamel.com/product/B0GRK913T8?active=price_amazon",
+   "asin": "B0GRK913T8",
+   "rank": 14,
+   "label": "Best Price",
+   "words": [
+    "atmos",
+    "dolby",
+    "inch",
+    "oled",
+    "smart",
     "vision"
    ]
   },
