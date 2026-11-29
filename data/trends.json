@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:18+00:00",
+ "updated": "2026-11-29T17:53+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -28,10 +28,28 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "Badia Lemon Pepper Seasoning, 24 oz \u2013 Zesty Citrus & Savory Blend",
+   "link": "https://camelcamelcamel.com/product/B003T040S6?active=price_amazon",
+   "asin": "B003T040S6",
+   "rank": 2,
+   "label": "Best Price",
+   "words": [
+    "badia",
+    "blend",
+    "citrus",
+    "lemon",
+    "pepper",
+    "savory",
+    "seasoning",
+    "zesty"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "NOCO Boost GB70 2000A UltraSafe Jump Starter, 12V Lithium Battery Booster",
    "link": "https://camelcamelcamel.com/product/B016UG6PWE?active=price_amazon",
    "asin": "B016UG6PWE",
-   "rank": 2,
+   "rank": 3,
    "label": "Best Price",
    "words": [
     "2000a",
@@ -51,7 +69,7 @@
    "title": "Breville BOV900BSS Smart Oven Air Fryer Pro, Brushed Stainless Steel",
    "link": "https://camelcamelcamel.com/product/B01N5UPTZS?active=price_amazon",
    "asin": "B01N5UPTZS",
-   "rank": 3,
+   "rank": 4,
    "label": "Best Price",
    "words": [
     "bov900bss",
@@ -69,7 +87,7 @@
    "title": "Breville BES500BSS Bambino Plus Espresso Machine, Brushed Stainless Steel",
    "link": "https://camelcamelcamel.com/product/B07JVD78TT?active=price_amazon",
    "asin": "B07JVD78TT",
-   "rank": 4,
+   "rank": 5,
    "label": "Good Deal",
    "words": [
     "bambino",
@@ -88,7 +106,7 @@
    "title": "Garmin v\u00edvoactive\u00ae 5, Health & Fitness GPS Smartwatch, 42mm, Black",
    "link": "https://camelcamelcamel.com/product/B0CG6NR413?active=price_amazon",
    "asin": "B0CG6NR413",
-   "rank": 5,
+   "rank": 6,
    "label": "Good Deal",
    "words": [
     "42mm",
@@ -105,31 +123,13 @@
    "title": "Ninja Air Fryer Pro, 5 Qt, 4-in-1, Grey, AF141",
    "link": "https://camelcamelcamel.com/product/B0CSZ7WBYW?active=price_amazon",
    "asin": "B0CSZ7WBYW",
-   "rank": 6,
+   "rank": 7,
    "label": "Best Price",
    "words": [
     "af141",
     "fryer",
     "grey",
     "ninja"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Matte Black",
-   "link": "https://camelcamelcamel.com/product/B0CZPLV566?active=price_amazon",
-   "asin": "B0CZPLV566",
-   "rank": 7,
-   "label": "Good Deal",
-   "words": [
-    "battery",
-    "beats",
-    "black",
-    "headphones",
-    "hours",
-    "life",
-    "matte",
-    "solo"
    ]
   },
   {
