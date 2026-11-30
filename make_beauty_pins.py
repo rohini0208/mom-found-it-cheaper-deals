@@ -98,11 +98,67 @@ def _b64(path, mime):
         return ""
 
 
-def _photo_uri(asin):
+def _photo_path(asin):
     p = ROOT / "photos" / f"{asin}.jpg"
-    if not p.exists():
-        return ""
-    return "data:image/jpeg;base64," + base64.b64encode(p.read_bytes()).decode()
+    return p if p.exists() else None
+
+
+# ---- editorial hero band: cut each product off its white Amazon background and compose a soft-shadowed flat-lay ----
+from PIL import Image, ImageDraw, ImageFilter      # noqa: E402
+import numpy as np                                 # noqa: E402
+
+HERO_W, HERO_H = 1000, 700
+# per-count placement: (height_px, x, y), item 0 = the hero (largest)
+_LAYOUT = {
+    3: [(430, 90, 150), (300, 560, 90), (300, 540, 380)],
+    4: [(430, 70, 150), (300, 560, 70), (300, 560, 360), (250, 380, 400)],
+}
+
+
+def _cutout(path, tol=20):
+    im = Image.open(path).convert("RGBA")
+    seed = im.copy()
+    for c in [(0, 0), (im.width - 1, 0), (0, im.height - 1), (im.width - 1, im.height - 1)]:
+        try:
+            ImageDraw.floodfill(seed, c, (0, 0, 0, 0), thresh=tol)   # clear only contiguous white bg; keeps white product parts
+        except Exception:
+            pass
+    a = np.asarray(seed)
+    mask = (a[:, :, 0] == 0) & (a[:, :, 1] == 0) & (a[:, :, 2] == 0) & (a[:, :, 3] == 0)
+    rgb = np.asarray(im.convert("RGB"))
+    out = Image.fromarray(np.dstack([rgb, np.where(mask, 0, 255).astype("uint8")]), "RGBA")
+    bb = out.getbbox()
+    return out.crop(bb) if bb else out
+
+
+def _shadow(png, blur=18, alpha=90, off=(10, 16)):
+    a = np.asarray(png)[:, :, 3]
+    sh = Image.new("RGBA", (png.width + 80, png.height + 80), (0, 0, 0, 0))
+    m = Image.fromarray((a // 255 * alpha).astype("uint8"))
+    sh.paste((40, 30, 25, 255), (40 + off[0], 40 + off[1]), m)
+    return sh.filter(ImageFilter.GaussianBlur(blur))
+
+
+def compose_hero(paths, cream="#f6ecdd"):
+    cr = tuple(int(cream.lstrip("#")[i:i + 2], 16) for i in (0, 2, 4))
+    bg = Image.new("RGBA", (HERO_W, HERO_H), cr + (255,))
+    d = ImageDraw.Draw(bg, "RGBA")
+    d.ellipse([-150, -250, 520, 380], fill=(252, 233, 224, 120))        # warm blooms for depth
+    d.ellipse([600, 380, 1200, 900], fill=(236, 228, 246, 110))
+    lay = _LAYOUT.get(len(paths), _LAYOUT[4])[:len(paths)]
+    cuts = []
+    for p, (h, x, y) in zip(paths, lay):
+        c = _cutout(p)
+        r = h / c.height
+        cuts.append((c.resize((max(1, int(c.width * r)), h)), (x, y)))
+    for png, (x, y) in cuts:
+        bg.alpha_composite(_shadow(png), (x - 40, y - 40))
+    for png, (x, y) in cuts:
+        bg.alpha_composite(png, (x, y))
+    import io
+    buf = io.BytesIO()
+    bg.convert("RGB").save(buf, "JPEG", quality=90)
+    return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode()
 
 
 FONT_INTER = _b64("fonts/Inter.ttf", "font/ttf")
@@ -121,9 +177,8 @@ body{{width:1000px;height:1500px;position:relative;overflow:hidden;font-family:M
 h1{{position:absolute;top:74px;left:54px;right:56px;font-family:MFPlay,serif;font-weight:900;font-size:72px;line-height:.95}}
 h1 em{{font-style:italic;color:#bd7d7d}}
 .sub{{position:absolute;top:262px;left:56px;right:150px;font-size:22px;font-weight:700;color:#7a6c63}}
-.band{{position:absolute;top:322px;left:40px;right:40px;height:690px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:20px}}
-.cellimg{{background:#fffdfa;border-radius:24px;display:flex;align-items:center;justify-content:center;overflow:hidden;box-shadow:0 10px 26px rgba(120,90,60,.14);border:1px solid #efe2d4}}
-.cellimg img{{max-width:86%;max-height:86%;object-fit:contain}}
+.band{{position:absolute;top:310px;left:0;right:0;height:700px}}
+.band img{{width:100%;height:100%;object-fit:cover;display:block}}
 .panel{{position:absolute;left:40px;right:40px;bottom:40px;background:#fffdfa;border-radius:28px;padding:22px 30px 18px;box-shadow:0 20px 44px rgba(120,90,60,.22);border:1px solid #efe2d4}}
 .ptitle{{font-weight:900;font-size:16px;letter-spacing:.14em;color:#b98a4e;margin-bottom:8px}}
 .row{{display:flex;align-items:center;gap:14px;padding:10px 0;border-top:1px solid #f0e7da}}
@@ -146,7 +201,7 @@ h1 em{{font-style:italic;color:#bd7d7d}}
 <div class="ad">#AD</div>
 <h1>{h1}</h1>
 <div class="sub">{sub}</div>
-<div class="band">{cells}</div>
+<div class="band"><img src="{hero}"></div>
 <div class="panel"><div class="ptitle">THE VERDICT · REAL AMAZON PRICES · {stamp}</div>{rows}
   <div class="bar">{mia}<div class="proof">✓ Checked on Amazon today<span>momfounditcheaper.com · we say skip when it's a skip</span></div><div class="btn">{cta}</div></div></div>
 <div class="disc">#ad · As an Amazon Associate I earn from qualifying purchases. Prices change — tap for today's.</div>
@@ -163,7 +218,7 @@ def build_items(spec):
     for it in spec.get("items", []):
         asin = it.get("asin", "")
         pr = price_for(asin)
-        photo = _photo_uri(asin)
+        photo = _photo_path(asin)
         if not pr or not photo:
             continue
         now, was = pr
@@ -178,9 +233,8 @@ def build_items(spec):
 
 
 def render(theme, spec, items):
-    cells = "".join(f'<div class="cellimg"><img src="{ph}"></div>' for ph, *_ in items[:4])
-    while cells.count("cellimg") < 4:                       # pad grid so no empty hole (shouldn't happen: MIN_ITEMS>=3)
-        cells += '<div class="cellimg"></div>'
+    cream = spec.get("cream", "#f6ecdd")
+    hero = compose_hero([ph for ph, *_ in items[:4]], cream)
     rows = []
     for i, (_ph, name, now, was, verdict, _a) in enumerate(items, 1):
         vc = "skip" if verdict == "SKIP" else "buy"
@@ -190,9 +244,9 @@ def render(theme, spec, items):
                     f'<div class="v {vc}">{verdict}</div></div>')
     mia = f'<img class="mia" src="{MIA}">' if MIA else '<div class="miafb">M</div>'
     stamp = checked_stamp([a for *_, a in items])
-    html = TPL.format(inter=FONT_INTER, play=FONT_PLAYFAIR, cream=spec.get("cream", "#f6ecdd"),
+    html = TPL.format(inter=FONT_INTER, play=FONT_PLAYFAIR, cream=cream,
                       kicker=_esc(spec.get("kicker", "VIRAL BEAUTY")), h1=spec.get("h1", theme.title()),
-                      sub=_esc(spec.get("sub", "")), cells=cells, rows="".join(rows),
+                      sub=_esc(spec.get("sub", "")), hero=hero, rows="".join(rows),
                       cta=_esc(spec.get("cta", "Full list → comments")), stamp=_esc(stamp), mia=mia)
     return html
 
