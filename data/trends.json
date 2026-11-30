@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:19+00:00",
+ "updated": "2026-11-30T12:44+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -28,28 +28,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Badia Lemon Pepper Seasoning, 24 oz \u2013 Zesty Citrus & Savory Blend",
-   "link": "https://camelcamelcamel.com/product/B003T040S6?active=price_amazon",
-   "asin": "B003T040S6",
-   "rank": 2,
-   "label": "Best Price",
-   "words": [
-    "badia",
-    "blend",
-    "citrus",
-    "lemon",
-    "pepper",
-    "savory",
-    "seasoning",
-    "zesty"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "NOCO Boost GB70 2000A UltraSafe Jump Starter, 12V Lithium Battery Booster",
    "link": "https://camelcamelcamel.com/product/B016UG6PWE?active=price_amazon",
    "asin": "B016UG6PWE",
-   "rank": 3,
+   "rank": 2,
    "label": "Best Price",
    "words": [
     "2000a",
@@ -69,7 +51,7 @@
    "title": "Breville BOV900BSS Smart Oven Air Fryer Pro, Brushed Stainless Steel",
    "link": "https://camelcamelcamel.com/product/B01N5UPTZS?active=price_amazon",
    "asin": "B01N5UPTZS",
-   "rank": 4,
+   "rank": 3,
    "label": "Best Price",
    "words": [
     "bov900bss",
@@ -87,7 +69,7 @@
    "title": "Breville BES500BSS Bambino Plus Espresso Machine, Brushed Stainless Steel",
    "link": "https://camelcamelcamel.com/product/B07JVD78TT?active=price_amazon",
    "asin": "B07JVD78TT",
-   "rank": 5,
+   "rank": 4,
    "label": "Good Deal",
    "words": [
     "bambino",
@@ -97,6 +79,24 @@
     "espresso",
     "machine",
     "plus",
+    "stainless",
+    "steel"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Breville BES450BSS Bambino Espresso Machine, Brushed Stainless Steel",
+   "link": "https://camelcamelcamel.com/product/B0B1JPPG2L?active=price_amazon",
+   "asin": "B0B1JPPG2L",
+   "rank": 5,
+   "label": "Best Price",
+   "words": [
+    "bambino",
+    "bes450bss",
+    "breville",
+    "brushed",
+    "espresso",
+    "machine",
     "stainless",
     "steel"
    ]
@@ -134,44 +134,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Matte Black",
-   "link": "https://camelcamelcamel.com/product/B0CZPLV566?active=price_amazon",
-   "asin": "B0CZPLV566",
-   "rank": 8,
-   "label": "Good Deal",
-   "words": [
-    "battery",
-    "beats",
-    "black",
-    "headphones",
-    "hours",
-    "life",
-    "matte",
-    "solo"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "AMD RYZEN 7 9800X3D 8-Core, 16-Thread Desktop Processor",
-   "link": "https://camelcamelcamel.com/product/B0DKFMSMYK?active=price_amazon",
-   "asin": "B0DKFMSMYK",
-   "rank": 9,
-   "label": "Good Deal",
-   "words": [
-    "9800x3d",
-    "core",
-    "desktop",
-    "processor",
-    "ryzen",
-    "thread"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "TCL 65 Inch QM6K Series QLED Mini LED 4K HDR Smart Google TV, 65QM6K, 144Hz",
    "link": "https://camelcamelcamel.com/product/B0DSRSTJ54?active=price_amazon",
    "asin": "B0DSRSTJ54",
-   "rank": 10,
+   "rank": 8,
    "label": "Best Price",
    "words": [
     "144hz",
@@ -190,7 +156,7 @@
    "title": "Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Black",
    "link": "https://camelcamelcamel.com/product/B0F3PQHWTZ?active=price_amazon",
    "asin": "B0F3PQHWTZ",
-   "rank": 11,
+   "rank": 9,
    "label": "Best Price",
    "words": [
     "1000xm6",
@@ -205,11 +171,28 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation",
+   "link": "https://camelcamelcamel.com/product/B0FQFB8FMG?active=price_amazon",
+   "asin": "B0FQFB8FMG",
+   "rank": 10,
+   "label": "Best Price",
+   "words": [
+    "active",
+    "airpods",
+    "apple",
+    "cancellation",
+    "earbuds",
+    "noise",
+    "wireless"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "Apple AirTag (2nd Generation): Tracker for Keychain, Wallet, and More; Locator with Sound; Simple One-Tap Setup with iPhone or iPad; Key Finder with up to 1.5X Precision Finding Range",
    "link": "https://camelcamelcamel.com/product/B0GJTFXNRX?active=price_amazon",
    "asin": "B0GJTFXNRX",
-   "rank": 12,
-   "label": "Best Price",
+   "rank": 11,
+   "label": "Good Deal",
    "words": [
     "airtag",
     "apple",
@@ -235,8 +218,8 @@
    "title": "LG 65 inch Class OLED evo AI C6 4K Smart TV (65C6, 2026 Model)",
    "link": "https://camelcamelcamel.com/product/B0GRK5D3RW?active=price_amazon",
    "asin": "B0GRK5D3RW",
-   "rank": 13,
-   "label": "Good Deal",
+   "rank": 12,
+   "label": "Best Price",
    "words": [
     "65c6",
     "class",
@@ -251,7 +234,7 @@
    "title": "Apple AirPods Max 2 Wireless Over-Ear Headphones \u2013 Midnight",
    "link": "https://camelcamelcamel.com/product/B0GSS4SGZR?active=price_amazon",
    "asin": "B0GSS4SGZR",
-   "rank": 14,
+   "rank": 13,
    "label": "Best Price",
    "words": [
     "airpods",
@@ -267,7 +250,7 @@
    "title": "Hisense 65\" U7 Mini-LED ULED 4K UHD Best Premium Gaming HDR Smart Google TV (65U7SG, 2026 NEW) - Hi-QLED, Native 165Hz, VRR 330, HDR10+, Dolby Vision IQ\u00b7Atmos, IMAX Enhanced, Anti-Reflection, 2.1.2 Ch",
    "link": "https://camelcamelcamel.com/product/B0GR9BLPJ8?active=price_amazon",
    "asin": "B0GR9BLPJ8",
-   "rank": 15,
+   "rank": 14,
    "label": "Best Price",
    "words": [
     "165hz",
@@ -297,7 +280,7 @@
    "title": "LG 77-Inch OLED evo C6 4K Smart TV, Dolby Vision & Atmos",
    "link": "https://camelcamelcamel.com/product/B0GRK913T8?active=price_amazon",
    "asin": "B0GRK913T8",
-   "rank": 16,
+   "rank": 15,
    "label": "Best Price",
    "words": [
     "atmos",
@@ -313,8 +296,8 @@
    "title": "Samsung 77-Inch Class S90H Series, OLED, 4K, Smart TV, 2026 Model",
    "link": "https://camelcamelcamel.com/product/B0GPY2T4L2?active=price_amazon",
    "asin": "B0GPY2T4L2",
-   "rank": 17,
-   "label": "Best Price",
+   "rank": 16,
+   "label": "Good Deal",
    "words": [
     "class",
     "inch",
@@ -331,7 +314,7 @@
    "title": "SANDISK 1TB Extreme Portable SSD, Up to 2000MB/s Transfer Speeds-New Model",
    "link": "https://camelcamelcamel.com/product/B0GMWYYRQL?active=price_amazon",
    "asin": "B0GMWYYRQL",
-   "rank": 18,
+   "rank": 17,
    "label": "Best Price",
    "words": [
     "2000mb",
@@ -345,11 +328,27 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "XBOX Series X | X25 Special Edition Gaming Console | 1TB SSD",
+   "link": "https://camelcamelcamel.com/product/B0HFM9NTC1?active=price_amazon",
+   "asin": "B0HFM9NTC1",
+   "rank": 18,
+   "label": "Best Price",
+   "words": [
+    "console",
+    "edition",
+    "gaming",
+    "series",
+    "special",
+    "xbox"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "Apple Watch Series 12 GPS 42mm Smartwatch",
    "link": "https://camelcamelcamel.com/product/B0HJ9ZXCSD?active=price_amazon",
    "asin": "B0HJ9ZXCSD",
    "rank": 19,
-   "label": "Best Price",
+   "label": "Good Deal",
    "words": [
     "42mm",
     "apple",
@@ -381,8 +380,8 @@
   {
    "source": "Amazon Best Sellers",
    "title": "Hanes Men's Hoodie - EcoSmart Fleece Hooded Sweatshirt for Men & Women - Midweight Fleece - Big & Tall Available",
-   "link": "https://www.amazon.com/dp/B00JUM2VAQ",
-   "asin": "B00JUM2VAQ",
+   "link": "https://www.amazon.com/dp/B00JUM3Y16",
+   "asin": "B00JUM3Y16",
    "rank": 1,
    "words": [
     "available",
@@ -452,10 +451,28 @@
   },
   {
    "source": "Amazon Best Sellers",
+   "title": "Legendary Whitetails Mens Flannel Long Sleeve Button Down 100% Cotton Shirt",
+   "link": "https://www.amazon.com/dp/B01KTUMBOI",
+   "asin": "B01KTUMBOI",
+   "rank": 5,
+   "words": [
+    "button",
+    "cotton",
+    "down",
+    "flannel",
+    "legendary",
+    "long",
+    "shirt",
+    "sleeve",
+    "whitetails"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
    "title": "Kendra Scott Elisa Pendant Necklace for Women, Fashion Jewelry, 14k Gold-Plated",
    "link": "https://www.amazon.com/dp/B00RYURH8M",
    "asin": "B00RYURH8M",
-   "rank": 5,
+   "rank": 6,
    "words": [
     "elisa",
     "fashion",
@@ -466,25 +483,6 @@
     "pendant",
     "plated",
     "scott"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
-   "title": "Hanes Men's Underwear Boxer Briefs Pack, Cool & Breathable Cotton Moisture-wicking Underwear for Men, No Ride Up",
-   "link": "https://www.amazon.com/dp/B086KSDTQ4",
-   "asin": "B086KSDTQ4",
-   "rank": 6,
-   "words": [
-    "boxer",
-    "breathable",
-    "briefs",
-    "cool",
-    "cotton",
-    "hanes",
-    "moisture",
-    "ride",
-    "underwear",
-    "wicking"
    ]
   },
   {
@@ -505,29 +503,10 @@
   },
   {
    "source": "Amazon Best Sellers",
-   "title": "Nintendo Switch 2 + Mario Kart World Bundle (includes 3-month NSO Individual Membership)",
-   "link": "https://www.amazon.com/dp/B0HGHB3V16",
-   "asin": "B0HGHB3V16",
-   "rank": 8,
-   "words": [
-    "bundle",
-    "includes",
-    "individual",
-    "kart",
-    "mario",
-    "membership",
-    "month",
-    "nintendo",
-    "switch",
-    "world"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
    "title": "XBOX Wireless Gaming Controller | Shock Blue | Textured triggers and bumpers, Hybrid D-pad, XBOX Wireless, Bluetooth, US",
    "link": "https://www.amazon.com/dp/B0F1J12R6N",
    "asin": "B0F1J12R6N",
-   "rank": 9,
+   "rank": 8,
    "words": [
     "blue",
     "bluetooth",
@@ -540,6 +519,25 @@
     "triggers",
     "wireless",
     "xbox"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
+   "title": "Nintendo Switch 2 + Mario Kart World Bundle (includes 3-month NSO Individual Membership)",
+   "link": "https://www.amazon.com/dp/B0HGHB3V16",
+   "asin": "B0HGHB3V16",
+   "rank": 9,
+   "words": [
+    "bundle",
+    "includes",
+    "individual",
+    "kart",
+    "mario",
+    "membership",
+    "month",
+    "nintendo",
+    "switch",
+    "world"
    ]
   },
   {
@@ -576,18 +574,16 @@
   },
   {
    "source": "Amazon Best Sellers",
-   "title": "Grand Theft Auto VI - PlayStation 5 (Code in Box) | Code in Box - Playable 11/19/26, No physical disc in box",
-   "link": "https://www.amazon.com/dp/B0H6K928WL",
-   "asin": "B0H6K928WL",
+   "title": "$10 -PlayStation Store Gift Card [Digital Code]",
+   "link": "https://www.amazon.com/dp/B00GAC1D2G",
+   "asin": "B00GAC1D2G",
    "rank": 12,
    "words": [
-    "auto",
-    "disc",
-    "grand",
-    "physical",
-    "playable",
+    "card",
+    "digital",
+    "gift",
     "playstation",
-    "theft"
+    "store"
    ]
   },
   {
@@ -786,10 +782,30 @@
   },
   {
    "source": "Amazon Best Sellers",
+   "title": "Amazon Echo Dot (5th gen), Vibrant sounding speaker, Great for bedrooms, dining rooms and offices, Designed for Alexa+, ",
+   "link": "https://www.amazon.com/dp/B09B8V1LZ3",
+   "asin": "B09B8V1LZ3",
+   "rank": 23,
+   "words": [
+    "alexa",
+    "bedrooms",
+    "designed",
+    "dining",
+    "echo",
+    "great",
+    "offices",
+    "rooms",
+    "sounding",
+    "speaker",
+    "vibrant"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
    "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Metallic Pink | Rich, Bass-Forward Sound Quality, Spatial Audio,",
    "link": "https://www.amazon.com/dp/B0FHLPS8ZF",
    "asin": "B0FHLPS8ZF",
-   "rank": 23,
+   "rank": 24,
    "words": [
     "audio",
     "bass",
@@ -806,29 +822,6 @@
     "solo",
     "sound",
     "spatial"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
-   "title": "Apple Watch SE 3 GPS 40mm Smartwatch | Starlight Aluminum Case, Sand Sport Band - S/M. Fitness + Sleep + Cycle Tracking,",
-   "link": "https://www.amazon.com/dp/B0HJ9ZNRKT",
-   "asin": "B0HJ9ZNRKT",
-   "rank": 24,
-   "words": [
-    "40mm",
-    "aluminum",
-    "apple",
-    "band",
-    "case",
-    "cycle",
-    "fitness",
-    "sand",
-    "sleep",
-    "smartwatch",
-    "sport",
-    "starlight",
-    "tracking",
-    "watch"
    ]
   },
   {
@@ -975,10 +968,26 @@
   },
   {
    "source": "Amazon Best Sellers",
+   "title": "Energizer AA Batteries Alkaline Power, 32 Count Alkaline Double A Battery Pack",
+   "link": "https://www.amazon.com/dp/B09RTVD1GF",
+   "asin": "B09RTVD1GF",
+   "rank": 32,
+   "words": [
+    "alkaline",
+    "batteries",
+    "battery",
+    "count",
+    "double",
+    "energizer",
+    "power"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
    "title": "Bounty Quick-Size Paper Towels, White, 8 Family Triple Rolls = 27 Regular Rolls",
    "link": "https://www.amazon.com/dp/B0DQYP1L95",
    "asin": "B0DQYP1L95",
-   "rank": 32,
+   "rank": 33,
    "words": [
     "bounty",
     "family",
@@ -990,22 +999,6 @@
     "towels",
     "triple",
     "white"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
-   "title": "Energizer AA Batteries Alkaline Power, 32 Count Alkaline Double A Battery Pack",
-   "link": "https://www.amazon.com/dp/B09RTVD1GF",
-   "asin": "B09RTVD1GF",
-   "rank": 33,
-   "words": [
-    "alkaline",
-    "batteries",
-    "battery",
-    "count",
-    "double",
-    "energizer",
-    "power"
    ]
   },
   {
@@ -1030,21 +1023,22 @@
   },
   {
    "source": "Amazon Best Sellers",
-   "title": "Crest Teeth Whitening Strips, Crest 3D Whitestrips Professional Effects, Enamel Safe Teeth Whitening Kit, 22 Treatments ",
-   "link": "https://www.amazon.com/dp/B00AHAWWO0",
-   "asin": "B00AHAWWO0",
+   "title": "Dawn Powerwash Spray, Dish Soap, Dishwashing Liquid, Fresh, 1 Starter Kit + 3 Refills, 4x16 Fl Oz",
+   "link": "https://www.amazon.com/dp/B07YD3KQ5S",
+   "asin": "B07YD3KQ5S",
    "rank": 35,
    "words": [
-    "crest",
-    "effects",
-    "enamel",
-    "professional",
-    "safe",
-    "strips",
-    "teeth",
-    "treatments",
-    "whitening",
-    "whitestrips"
+    "4x16",
+    "dawn",
+    "dish",
+    "dishwashing",
+    "fresh",
+    "liquid",
+    "powerwash",
+    "refills",
+    "soap",
+    "spray",
+    "starter"
    ]
   },
   {
