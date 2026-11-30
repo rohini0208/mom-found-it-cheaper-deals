@@ -207,23 +207,35 @@ def clean_name(alt):
     return re.sub(r"\s{2,}", " ", short).strip(" ,-")
 
 
+def _ellipsize(d, text, f, max_w):
+    if d.textlength(text, font=f) <= max_w:
+        return text
+    while text and d.textlength(text + "…", font=f) > max_w:
+        text = text[:-1]
+    return (text + "…") if text else text
+
+
 def tier_pin(key, label, items):
     img, y = base([label, "mom finds"], label)
     d = ImageDraw.Draw(img)
-    # 2x2 photo grid
+    # 2x2 photo grid: photo on top, real product name + price (now + struck was) in a bottom band of each cell
     gx, gy, cell, gap = 60, y + 24, 410, 28
     STAMP_ASINS[:] = [it[4] for it in items[:4]]
+    nf = font(B.FONT_TEXT, 26, "Black")
     for i, (src, alt, now, was, _a) in enumerate(items[:4]):
         x = gx + (i % 2) * (cell + gap)
         yy = gy + (i // 2) * (cell + gap)
         d.rounded_rectangle([x, yy, x + cell, yy + cell], radius=28, fill=(255, 255, 255))
+        band = 128                                          # bottom band reserved for name + price pill
         try:
-            ph = cell - 50 - (84 if now else 0)
+            ph = cell - 50 - band
             p = ImageOps.contain(Image.open(src).convert("RGB"), (cell - 50, ph))
             img.paste(p, (x + (cell - p.width) // 2, yy + 25 + (ph - p.height) // 2))
         except Exception:
             pass
-        price_pill(img, (x + 24, yy + cell - 92), now, "", 44)        # list price only on single-product pins (unreadable here)
+        nm = _ellipsize(d, clean_name(alt) or label, nf, cell - 48)
+        d.text((x + 24, yy + cell - band + 8), nm, font=nf, fill=B.INK)
+        price_pill(img, (x + 24, yy + cell - 72), now, was, 36)       # now price + Amazon list price struck through
     mia = _mia()
     if mia:
         mia = mia.resize((170, 170))
