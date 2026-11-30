@@ -108,11 +108,13 @@ from PIL import Image, ImageDraw, ImageFilter      # noqa: E402
 import numpy as np                                 # noqa: E402
 
 HERO_W, HERO_H = 1000, 700
-# per-count placement: (height_px, x, y), item 0 = the hero (largest)
+# per-count placement: (height_px, center_x, center_y, angle_deg). Staggered centers + varied size + slight
+# rotation => hand-placed flat-lay, not a grid. Boxes are kept apart (see compose_hero collision guard).
 _LAYOUT = {
-    3: [(430, 90, 150), (300, 560, 90), (300, 540, 380)],
-    4: [(430, 70, 150), (300, 560, 70), (300, 560, 360), (250, 380, 400)],
+    3: [(340, 250, 300, -5), (270, 720, 230, 5), (260, 640, 540, -4)],
+    4: [(330, 240, 250, -5), (260, 730, 200, 4), (250, 280, 560, 6), (225, 740, 540, -4)],
 }
+_GAP = 16                                              # min clear space between any two products (px)
 
 
 def _cutout(path, tol=20):
@@ -139,21 +141,34 @@ def _shadow(png, blur=18, alpha=90, off=(10, 16)):
     return sh.filter(ImageFilter.GaussianBlur(blur))
 
 
+def _boxes_overlap(a, b, gap):
+    return not (a[2] + gap <= b[0] or b[2] + gap <= a[0] or a[3] + gap <= b[1] or b[3] + gap <= a[1])
+
+
 def compose_hero(paths, cream="#f6ecdd"):
     cr = tuple(int(cream.lstrip("#")[i:i + 2], 16) for i in (0, 2, 4))
-    bg = Image.new("RGBA", (HERO_W, HERO_H), cr + (255,))
-    d = ImageDraw.Draw(bg, "RGBA")
-    d.ellipse([-150, -250, 520, 380], fill=(252, 233, 224, 120))        # warm blooms for depth
-    d.ellipse([600, 380, 1200, 900], fill=(236, 228, 246, 110))
+    surf = Image.new("RGBA", (HERO_W, HERO_H), cr + (255,))
+    d = ImageDraw.Draw(surf, "RGBA")
+    d.ellipse([-80, -200, 500, 360], fill=(252, 233, 224, 150))         # warm blooms for depth
+    d.ellipse([640, 360, 1180, 860], fill=(236, 228, 246, 130))
+    bg = surf.filter(ImageFilter.GaussianBlur(60))                      # blur so blooms read as soft light, not shapes
     lay = _LAYOUT.get(len(paths), _LAYOUT[4])[:len(paths)]
-    cuts = []
-    for p, (h, x, y) in zip(paths, lay):
-        c = _cutout(p)
-        r = h / c.height
-        cuts.append((c.resize((max(1, int(c.width * r)), h)), (x, y)))
-    for png, (x, y) in cuts:
+    placed, boxes = [], []
+    for p, (h, cx, cy, ang) in zip(paths, lay):
+        png = _cutout(p)
+        png = png.resize((max(1, int(png.width * h / png.height)), h))
+        png = png.rotate(ang, expand=True, resample=Image.BICUBIC)
+        x, y = cx - png.width // 2, cy - png.height // 2                # center on the target point
+        box = [x, y, x + png.width, y + png.height]
+        while any(_boxes_overlap(box, b, _GAP) for b in boxes) and png.width > 60:  # shrink if it would touch a neighbor
+            png = png.resize((int(png.width * .92), int(png.height * .92)))
+            x, y = cx - png.width // 2, cy - png.height // 2
+            box = [x, y, x + png.width, y + png.height]
+        boxes.append(box)
+        placed.append((png, (x, y)))
+    for png, (x, y) in placed:
         bg.alpha_composite(_shadow(png), (x - 40, y - 40))
-    for png, (x, y) in cuts:
+    for png, (x, y) in placed:
         bg.alpha_composite(png, (x, y))
     import io
     buf = io.BytesIO()
