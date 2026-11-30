@@ -167,7 +167,9 @@ def build_items(spec):
         if not pr or not photo:
             continue
         now, was = pr
-        name = clean_name(META.get(asin, {}).get("title")) or it.get("name") or ""
+        if not (_num(was) and _num(now) and _num(was) > _num(now)):
+            was = ""                                       # only strike a genuinely-higher list price; never show was <= now
+        name = it.get("name") or clean_name(META.get(asin, {}).get("title")) or ""
         if not name:
             continue
         verdict = "SKIP" if str(it.get("verdict", "BUY")).upper() == "SKIP" else "BUY"
@@ -182,8 +184,9 @@ def render(theme, spec, items):
     rows = []
     for i, (_ph, name, now, was, verdict, _a) in enumerate(items, 1):
         vc = "skip" if verdict == "SKIP" else "buy"
+        wsp = f'<span class="was">{_esc(was)}</span>' if was else ""
         rows.append(f'<div class="row"><div class="rank">{i}</div><div class="nm">{_esc(name)}</div>'
-                    f'<div class="prc"><span class="was">{_esc(was)}</span><span class="now">{_esc(now)}</span></div>'
+                    f'<div class="prc">{wsp}<span class="now">{_esc(now)}</span></div>'
                     f'<div class="v {vc}">{verdict}</div></div>')
     mia = f'<img class="mia" src="{MIA}">' if MIA else '<div class="miafb">M</div>'
     stamp = checked_stamp([a for *_, a in items])
