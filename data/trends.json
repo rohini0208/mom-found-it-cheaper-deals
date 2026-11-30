@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T12:44+00:00",
+ "updated": "2026-11-30T13:43+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -134,10 +134,26 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "AMD RYZEN 7 9800X3D 8-Core, 16-Thread Desktop Processor",
+   "link": "https://camelcamelcamel.com/product/B0DKFMSMYK?active=price_amazon",
+   "asin": "B0DKFMSMYK",
+   "rank": 8,
+   "label": "Good Deal",
+   "words": [
+    "9800x3d",
+    "core",
+    "desktop",
+    "processor",
+    "ryzen",
+    "thread"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "TCL 65 Inch QM6K Series QLED Mini LED 4K HDR Smart Google TV, 65QM6K, 144Hz",
    "link": "https://camelcamelcamel.com/product/B0DSRSTJ54?active=price_amazon",
    "asin": "B0DSRSTJ54",
-   "rank": 8,
+   "rank": 9,
    "label": "Best Price",
    "words": [
     "144hz",
@@ -156,7 +172,7 @@
    "title": "Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Black",
    "link": "https://camelcamelcamel.com/product/B0F3PQHWTZ?active=price_amazon",
    "asin": "B0F3PQHWTZ",
-   "rank": 9,
+   "rank": 10,
    "label": "Best Price",
    "words": [
     "1000xm6",
@@ -166,23 +182,6 @@
     "headphones",
     "noise",
     "sony",
-    "wireless"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation",
-   "link": "https://camelcamelcamel.com/product/B0FQFB8FMG?active=price_amazon",
-   "asin": "B0FQFB8FMG",
-   "rank": 10,
-   "label": "Best Price",
-   "words": [
-    "active",
-    "airpods",
-    "apple",
-    "cancellation",
-    "earbuds",
-    "noise",
     "wireless"
    ]
   },
