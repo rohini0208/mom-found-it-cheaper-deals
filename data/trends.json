@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:49+00:00",
+ "updated": "2026-12-01T11:12+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -12,22 +12,30 @@
  "signals": [
   {
    "source": "camelcamelcamel popular",
-   "title": "NOCO Boost GB70 2000A UltraSafe Jump Starter, 12V Lithium Battery Booster",
-   "link": "https://camelcamelcamel.com/product/B016UG6PWE?active=price_amazon",
-   "asin": "B016UG6PWE",
+   "title": "La Roche-Posay Cicaplast Balm B5, Healing Ointment and Soothing Therapeutic Multi Purpose Cream for Dry & Irritated Skin, Body and Hand Balm, Baby Safe, Fragrance Free",
+   "link": "https://camelcamelcamel.com/product/B0060OUV5Y?active=price_amazon",
+   "asin": "B0060OUV5Y",
    "rank": 1,
    "label": "Best Price",
    "words": [
-    "2000a",
-    "battery",
-    "boost",
-    "booster",
-    "gb70",
-    "jump",
-    "lithium",
-    "noco",
-    "starter",
-    "ultrasafe"
+    "baby",
+    "balm",
+    "body",
+    "cicaplast",
+    "cream",
+    "fragrance",
+    "hand",
+    "healing",
+    "irritated",
+    "multi",
+    "ointment",
+    "posay",
+    "purpose",
+    "roche",
+    "safe",
+    "skin",
+    "soothing",
+    "therapeutic"
    ]
   },
   {
@@ -69,23 +77,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "LEGO Botanicals Succulents 10309",
-   "link": "https://camelcamelcamel.com/product/B09Q4GWMZQ?active=price_amazon",
-   "asin": "B09Q4GWMZQ",
-   "rank": 4,
-   "label": "Best Price",
-   "words": [
-    "botanicals",
-    "lego",
-    "succulents"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Breville BES450BSS Bambino Espresso Machine, Brushed Stainless Steel",
    "link": "https://camelcamelcamel.com/product/B0B1JPPG2L?active=price_amazon",
    "asin": "B0B1JPPG2L",
-   "rank": 5,
+   "rank": 4,
    "label": "Best Price",
    "words": [
     "bambino",
@@ -96,6 +91,22 @@
     "machine",
     "stainless",
     "steel"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Sennheiser MOMENTUM 4 Wireless Headphones, ANC, 60 Hr Battery, Black",
+   "link": "https://camelcamelcamel.com/product/B0B6GHW1SX?active=price_amazon",
+   "asin": "B0B6GHW1SX",
+   "rank": 5,
+   "label": "Best Price",
+   "words": [
+    "battery",
+    "black",
+    "headphones",
+    "momentum",
+    "sennheiser",
+    "wireless"
    ]
   },
   {
@@ -131,10 +142,44 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Matte Black",
+   "link": "https://camelcamelcamel.com/product/B0CZPLV566?active=price_amazon",
+   "asin": "B0CZPLV566",
+   "rank": 8,
+   "label": "Good Deal",
+   "words": [
+    "battery",
+    "beats",
+    "black",
+    "headphones",
+    "hours",
+    "life",
+    "matte",
+    "solo"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Sonos Arc Ultra Soundbar with Dolby Atmos - Black",
+   "link": "https://camelcamelcamel.com/product/B0DFK28LBB?active=price_amazon",
+   "asin": "B0DFK28LBB",
+   "rank": 9,
+   "label": "Best Price",
+   "words": [
+    "atmos",
+    "black",
+    "dolby",
+    "sonos",
+    "soundbar",
+    "ultra"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "AMD RYZEN 7 9800X3D 8-Core, 16-Thread Desktop Processor",
    "link": "https://camelcamelcamel.com/product/B0DKFMSMYK?active=price_amazon",
    "asin": "B0DKFMSMYK",
-   "rank": 8,
+   "rank": 10,
    "label": "Good Deal",
    "words": [
     "9800x3d",
@@ -147,29 +192,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "TCL 65 Inch QM6K Series QLED Mini LED 4K HDR Smart Google TV, 65QM6K, 144Hz",
-   "link": "https://camelcamelcamel.com/product/B0DSRSTJ54?active=price_amazon",
-   "asin": "B0DSRSTJ54",
-   "rank": 9,
-   "label": "Best Price",
-   "words": [
-    "144hz",
-    "65qm6k",
-    "google",
-    "inch",
-    "mini",
-    "qled",
-    "qm6k",
-    "series",
-    "smart"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Black",
    "link": "https://camelcamelcamel.com/product/B0F3PQHWTZ?active=price_amazon",
    "asin": "B0F3PQHWTZ",
-   "rank": 10,
+   "rank": 11,
    "label": "Best Price",
    "words": [
     "1000xm6",
@@ -187,7 +213,7 @@
    "title": "LG 65 inch Class OLED evo AI C6 4K Smart TV (65C6, 2026 Model)",
    "link": "https://camelcamelcamel.com/product/B0GRK5D3RW?active=price_amazon",
    "asin": "B0GRK5D3RW",
-   "rank": 11,
+   "rank": 12,
    "label": "Best Price",
    "words": [
     "65c6",
@@ -196,22 +222,6 @@
     "model",
     "oled",
     "smart"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "Apple AirPods Max 2 Wireless Over-Ear Headphones \u2013 Midnight",
-   "link": "https://camelcamelcamel.com/product/B0GSS4SGZR?active=price_amazon",
-   "asin": "B0GSS4SGZR",
-   "rank": 12,
-   "label": "Best Price",
-   "words": [
-    "airpods",
-    "apple",
-    "headphones",
-    "midnight",
-    "over",
-    "wireless"
    ]
   },
   {
@@ -246,26 +256,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "LG 77-Inch OLED evo C6 4K Smart TV, Dolby Vision & Atmos",
-   "link": "https://camelcamelcamel.com/product/B0GRK913T8?active=price_amazon",
-   "asin": "B0GRK913T8",
-   "rank": 14,
-   "label": "Best Price",
-   "words": [
-    "atmos",
-    "dolby",
-    "inch",
-    "oled",
-    "smart",
-    "vision"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Samsung 77-Inch Class S90H Series, OLED, 4K, Smart TV, 2026 Model",
    "link": "https://camelcamelcamel.com/product/B0GPY2T4L2?active=price_amazon",
    "asin": "B0GPY2T4L2",
-   "rank": 15,
+   "rank": 14,
    "label": "Good Deal",
    "words": [
     "class",
@@ -283,7 +277,7 @@
    "title": "SANDISK 1TB Extreme Portable SSD, Up to 2000MB/s Transfer Speeds-New Model",
    "link": "https://camelcamelcamel.com/product/B0GMWYYRQL?active=price_amazon",
    "asin": "B0GMWYYRQL",
-   "rank": 16,
+   "rank": 15,
    "label": "Best Price",
    "words": [
     "2000mb",
@@ -300,7 +294,7 @@
    "title": "Google Fitbit Air - Screenless Activity Tracker, Obsidian",
    "link": "https://camelcamelcamel.com/product/B0GTMTZF3V?active=price_amazon",
    "asin": "B0GTMTZF3V",
-   "rank": 17,
+   "rank": 16,
    "label": "Good Deal",
    "words": [
     "activity",
@@ -309,6 +303,22 @@
     "obsidian",
     "screenless",
     "tracker"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "roborock 2026 New Qrevo 2 Pro Robot Vacuum and Mop, 20,000Pa Suction",
+   "link": "https://camelcamelcamel.com/product/B0GXF7ZQPY?active=price_amazon",
+   "asin": "B0GXF7ZQPY",
+   "rank": 17,
+   "label": "Best Price",
+   "words": [
+    "000pa",
+    "qrevo",
+    "roborock",
+    "robot",
+    "suction",
+    "vacuum"
    ]
   },
   {
@@ -329,25 +339,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Apple Watch Series 12 GPS 42mm Smartwatch",
-   "link": "https://camelcamelcamel.com/product/B0HJ9ZXCSD?active=price_amazon",
-   "asin": "B0HJ9ZXCSD",
-   "rank": 19,
-   "label": "Good Deal",
-   "words": [
-    "42mm",
-    "apple",
-    "series",
-    "smartwatch",
-    "watch"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Nintendo Switch 2 + Mario Kart World Bundle (includes 3-month NSO Individual Membership)",
    "link": "https://camelcamelcamel.com/product/B0HGHB3V16?active=price_amazon",
    "asin": "B0HGHB3V16",
-   "rank": 20,
+   "rank": 19,
    "label": "Best Price",
    "words": [
     "bundle",
@@ -360,6 +355,30 @@
     "nintendo",
     "switch",
     "world"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Amazon Fire TV Stick 4K (newest model), simple 4K streaming, new Fire TV Remote, all your apps in one place, free & live TV, find shows faster with Alexa+",
+   "link": "https://camelcamelcamel.com/product/B0G4XRP464?active=price_amazon",
+   "asin": "B0G4XRP464",
+   "rank": 20,
+   "label": "Best Price",
+   "words": [
+    "alexa",
+    "apps",
+    "faster",
+    "find",
+    "fire",
+    "live",
+    "model",
+    "newest",
+    "place",
+    "remote",
+    "shows",
+    "simple",
+    "stick",
+    "streaming"
    ]
   },
   {
