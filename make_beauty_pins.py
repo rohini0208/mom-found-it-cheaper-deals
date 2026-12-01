@@ -112,7 +112,7 @@ HERO_W, HERO_H = 1000, 700
 # rotation => hand-placed flat-lay, not a grid. Boxes are kept apart (see compose_hero collision guard).
 _LAYOUT = {
     3: [(400, 300, 400, -8), (250, 650, 220, 7), (230, 760, 480, -6)],
-    4: [(400, 330, 400, -8), (255, 650, 215, 7), (240, 775, 470, -6), (195, 500, 560, 11)],
+    4: [(390, 310, 390, -8), (250, 645, 210, 7), (330, 770, 480, -6), (190, 470, 560, 11)],
 }
 _GAP = 14                                              # min clear space between any two products (px)
 
