@@ -111,10 +111,10 @@ HERO_W, HERO_H = 1000, 700
 # per-count placement: (height_px, center_x, center_y, angle_deg). Staggered centers + varied size + slight
 # rotation => hand-placed flat-lay, not a grid. Boxes are kept apart (see compose_hero collision guard).
 _LAYOUT = {
-    3: [(340, 250, 300, -5), (270, 720, 230, 5), (260, 640, 540, -4)],
-    4: [(330, 240, 250, -5), (260, 730, 200, 4), (250, 280, 560, 6), (225, 740, 540, -4)],
+    3: [(400, 300, 400, -8), (250, 650, 220, 7), (230, 760, 480, -6)],
+    4: [(400, 330, 400, -8), (255, 650, 215, 7), (240, 775, 470, -6), (195, 500, 560, 11)],
 }
-_GAP = 16                                              # min clear space between any two products (px)
+_GAP = 14                                              # min clear space between any two products (px)
 
 
 def _cutout(path, tol=20):
