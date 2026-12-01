@@ -112,25 +112,64 @@ HERO_W, HERO_H = 1000, 700
 # rotation => hand-placed flat-lay, not a grid. Boxes are kept apart (see compose_hero collision guard).
 _LAYOUT = {
     3: [(400, 300, 400, -8), (250, 650, 220, 7), (230, 760, 480, -6)],
-    4: [(390, 310, 390, -8), (250, 645, 210, 7), (330, 770, 480, -6), (190, 470, 560, 11)],
+    4: [(380, 290, 410, -8), (300, 640, 210, 6), (470, 880, 440, -4), (185, 430, 590, 11)],
 }
 _GAP = 14                                              # min clear space between any two products (px)
 
 
-def _cutout(path, tol=20):
-    im = Image.open(path).convert("RGBA")
+def _floodfill_alpha(im, tol):
+    """Clear the contiguous near-white background from the 4 corners; keeps white product parts."""
     seed = im.copy()
     for c in [(0, 0), (im.width - 1, 0), (0, im.height - 1), (im.width - 1, im.height - 1)]:
         try:
-            ImageDraw.floodfill(seed, c, (0, 0, 0, 0), thresh=tol)   # clear only contiguous white bg; keeps white product parts
+            ImageDraw.floodfill(seed, c, (0, 0, 0, 0), thresh=tol)
         except Exception:
             pass
     a = np.asarray(seed)
-    mask = (a[:, :, 0] == 0) & (a[:, :, 1] == 0) & (a[:, :, 2] == 0) & (a[:, :, 3] == 0)
+    bg = (a[:, :, 0] == 0) & (a[:, :, 1] == 0) & (a[:, :, 2] == 0) & (a[:, :, 3] == 0)
+    return np.where(bg, 0, 255).astype("uint8")
+
+
+def _cutout(path, tol=20, crop=None, isolate=None):
+    """Isolate the product. Default: white-bg floodfill (perfect for plain pack shots). When `isolate` is
+    set (a photo with a prop behind the product, e.g. a plate or a smear), run GrabCut seeded by a centered
+    rect `isolate` wide (True -> 0.5) so only the centered product survives. Returns it cropped to its bbox."""
+    im = Image.open(path).convert("RGBA")
+    if crop:                                               # optional [l,t,r,b] fractions
+        l, t, r, b = crop
+        im = im.crop((int(l * im.width), int(t * im.height), int(r * im.width), int(b * im.height)))
     rgb = np.asarray(im.convert("RGB"))
-    out = Image.fromarray(np.dstack([rgb, np.where(mask, 0, 255).astype("uint8")]), "RGBA")
+    ff = _floodfill_alpha(im, tol)                         # white-bg removal + fallback mask
+    fg = ff
+    if isolate:
+        try:
+            import cv2
+            frac = 0.5 if isolate is True else float(isolate)
+            w, h = im.width, im.height
+            rx = int((0.5 - frac / 2) * w)
+            rect = (rx, int(0.02 * h), int(frac * w), int(0.96 * h))   # centered seed around the product
+            gmask = np.zeros((h, w), np.uint8)
+            cv2.grabCut(rgb, gmask, rect, np.zeros((1, 65), np.float64), np.zeros((1, 65), np.float64), 5, cv2.GC_INIT_WITH_RECT)
+            g = np.where((gmask == 1) | (gmask == 3), 255, 0).astype("uint8")
+            if (g > 0).sum() >= 0.02 * g.size:              # use it only if GrabCut kept a real object
+                fg = g & ff
+        except Exception:
+            fg = ff
+    out = Image.fromarray(np.dstack([rgb, fg]), "RGBA")
     bb = out.getbbox()
     return out.crop(bb) if bb else out
+
+
+def _core_height(png):
+    """Height of the actual product, ignoring a flat prop (plate/smear) that shares the cutout.
+    Columns dense with opaque pixels = the product body; a wide thin prop has low per-column density."""
+    a = np.asarray(png)[:, :, 3] > 0
+    col = a.sum(0)
+    if col.max() == 0:
+        return png.height
+    keep = col > 0.35 * col.max()
+    rows = np.where(a[:, keep].any(1))[0]
+    return int(rows.max() - rows.min() + 1) if rows.size else png.height
 
 
 def _shadow(png, blur=18, alpha=90, off=(10, 16)):
@@ -154,9 +193,12 @@ def compose_hero(paths, cream="#f6ecdd"):
     bg = surf.filter(ImageFilter.GaussianBlur(60))                      # blur so blooms read as soft light, not shapes
     lay = _LAYOUT.get(len(paths), _LAYOUT[4])[:len(paths)]
     placed, boxes = [], []
-    for p, (h, cx, cy, ang) in zip(paths, lay):
-        png = _cutout(p)
-        png = png.resize((max(1, int(png.width * h / png.height)), h))
+    for (p, opts), (h, cx, cy, ang) in zip(paths, lay):
+        png = _cutout(p, crop=opts.get("crop"), isolate=opts.get("isolate"))
+        core = _core_height(png)
+        scale = h / core                                   # size by the product core, not the full cutout (prop-safe)
+        scale = min(scale, (h * 1.7) / png.height)         # cap so a prop-heavy cutout can't blow past the band
+        png = png.resize((max(1, int(png.width * scale)), max(1, int(png.height * scale))))
         png = png.rotate(ang, expand=True, resample=Image.BICUBIC)
         x, y = cx - png.width // 2, cy - png.height // 2                # center on the target point
         box = [x, y, x + png.width, y + png.height]
@@ -243,22 +285,23 @@ def build_items(spec):
         if not name:
             continue
         verdict = "SKIP" if str(it.get("verdict", "BUY")).upper() == "SKIP" else "BUY"
-        out.append((photo, name, now, was, verdict, asin))
+        opts = {"crop": it.get("crop"), "isolate": it.get("isolate")}   # optional product-isolation hints
+        out.append((photo, name, now, was, verdict, asin, opts))
     return out
 
 
 def render(theme, spec, items):
     cream = spec.get("cream", "#f6ecdd")
-    hero = compose_hero([ph for ph, *_ in items[:4]], cream)
+    hero = compose_hero([(it[0], it[6]) for it in items[:4]], cream)
     rows = []
-    for i, (_ph, name, now, was, verdict, _a) in enumerate(items, 1):
+    for i, (_ph, name, now, was, verdict, _a, _c) in enumerate(items, 1):
         vc = "skip" if verdict == "SKIP" else "buy"
         wsp = f'<span class="was">{_esc(was)}</span>' if was else ""
         rows.append(f'<div class="row"><div class="rank">{i}</div><div class="nm">{_esc(name)}</div>'
                     f'<div class="prc">{wsp}<span class="now">{_esc(now)}</span></div>'
                     f'<div class="v {vc}">{verdict}</div></div>')
     mia = f'<img class="mia" src="{MIA}">' if MIA else '<div class="miafb">M</div>'
-    stamp = checked_stamp([a for *_, a in items])
+    stamp = checked_stamp([it[5] for it in items])
     html = TPL.format(inter=FONT_INTER, play=FONT_PLAYFAIR, cream=cream,
                       kicker=_esc(spec.get("kicker", "VIRAL BEAUTY")), h1=spec.get("h1", theme.title()),
                       sub=_esc(spec.get("sub", "")), hero=hero, rows="".join(rows),
@@ -296,7 +339,7 @@ def main():
             continue
         out_png = OUT / f"beauty_{theme}.png"
         _png(render(theme, spec, items), out_png)
-        stamp = checked_stamp([a for *_, a in items])
+        stamp = checked_stamp([it[5] for it in items])
         plain = re.sub("<[^>]+>", " ", spec.get("h1", theme)).strip()
         rows.append({"Title": f"{plain} — verified on Amazon {stamp.split(',')[0]}",
                      "Media URL": pub + out_png.name, "Pinterest board": BOARD, "Thumbnail": "",

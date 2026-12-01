@@ -8,8 +8,8 @@
     "_note": "EDITORIAL: set verdict BUY or SKIP yourself. A 'worth it?' pin lands harder with 1 honest SKIP. Prices/photos pull live by ASIN on the Lenovo run; items without a fresh (<36h) now+list price are dropped automatically. Order = rank shown on the pin. Swap any ASIN from _bench.",
     "items": [
       {"asin": "B0B2RM68G2", "verdict": "BUY", "name": "BIODANCE Bio-Collagen Mask"},
-      {"asin": "B0FWK57DL4", "verdict": "BUY", "name": "COSRX PDRN Exosome Mask"},
-      {"asin": "B0DKNP4TL6", "verdict": "BUY", "name": "medicube Salmon DNA Cream"},
+      {"asin": "B0FWK57DL4", "verdict": "BUY", "name": "COSRX PDRN Exosome Mask", "isolate": 0.5},
+      {"asin": "B0DKNP4TL6", "verdict": "BUY", "name": "medicube Salmon DNA Cream", "isolate": 0.46},
       {"asin": "B08H3JPH74", "verdict": "BUY", "name": "Maybelline Sky High Mascara"}
     ],
     "_bench": [
