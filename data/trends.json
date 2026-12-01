@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:43+00:00",
+ "updated": "2026-12-01T05:49+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -12,26 +12,10 @@
  "signals": [
   {
    "source": "camelcamelcamel popular",
-   "title": "Sennheiser HD 650 - Audiophile Hi-Res Open Back Dynamic Headphone",
-   "link": "https://camelcamelcamel.com/product/B00018MSNI?active=price_amazon",
-   "asin": "B00018MSNI",
-   "rank": 1,
-   "label": "Best Price",
-   "words": [
-    "audiophile",
-    "back",
-    "dynamic",
-    "headphone",
-    "open",
-    "sennheiser"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "NOCO Boost GB70 2000A UltraSafe Jump Starter, 12V Lithium Battery Booster",
    "link": "https://camelcamelcamel.com/product/B016UG6PWE?active=price_amazon",
    "asin": "B016UG6PWE",
-   "rank": 2,
+   "rank": 1,
    "label": "Best Price",
    "words": [
     "2000a",
@@ -51,7 +35,7 @@
    "title": "Breville BOV900BSS Smart Oven Air Fryer Pro, Brushed Stainless Steel",
    "link": "https://camelcamelcamel.com/product/B01N5UPTZS?active=price_amazon",
    "asin": "B01N5UPTZS",
-   "rank": 3,
+   "rank": 2,
    "label": "Best Price",
    "words": [
     "bov900bss",
@@ -69,7 +53,7 @@
    "title": "Breville BES500BSS Bambino Plus Espresso Machine, Brushed Stainless Steel",
    "link": "https://camelcamelcamel.com/product/B07JVD78TT?active=price_amazon",
    "asin": "B07JVD78TT",
-   "rank": 4,
+   "rank": 3,
    "label": "Good Deal",
    "words": [
     "bambino",
@@ -81,6 +65,19 @@
     "plus",
     "stainless",
     "steel"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "LEGO Botanicals Succulents 10309",
+   "link": "https://camelcamelcamel.com/product/B09Q4GWMZQ?active=price_amazon",
+   "asin": "B09Q4GWMZQ",
+   "rank": 4,
+   "label": "Best Price",
+   "words": [
+    "botanicals",
+    "lego",
+    "succulents"
    ]
   },
   {
@@ -187,37 +184,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Apple AirTag (2nd Generation): Tracker for Keychain, Wallet, and More; Locator with Sound; Simple One-Tap Setup with iPhone or iPad; Key Finder with up to 1.5X Precision Finding Range",
-   "link": "https://camelcamelcamel.com/product/B0GJTFXNRX?active=price_amazon",
-   "asin": "B0GJTFXNRX",
-   "rank": 11,
-   "label": "Good Deal",
-   "words": [
-    "airtag",
-    "apple",
-    "finder",
-    "finding",
-    "generation",
-    "ipad",
-    "iphone",
-    "keychain",
-    "locator",
-    "more",
-    "precision",
-    "range",
-    "setup",
-    "simple",
-    "sound",
-    "tracker",
-    "wallet"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "LG 65 inch Class OLED evo AI C6 4K Smart TV (65C6, 2026 Model)",
    "link": "https://camelcamelcamel.com/product/B0GRK5D3RW?active=price_amazon",
    "asin": "B0GRK5D3RW",
-   "rank": 12,
+   "rank": 11,
    "label": "Best Price",
    "words": [
     "65c6",
@@ -233,7 +203,7 @@
    "title": "Apple AirPods Max 2 Wireless Over-Ear Headphones \u2013 Midnight",
    "link": "https://camelcamelcamel.com/product/B0GSS4SGZR?active=price_amazon",
    "asin": "B0GSS4SGZR",
-   "rank": 13,
+   "rank": 12,
    "label": "Best Price",
    "words": [
     "airpods",
@@ -249,7 +219,7 @@
    "title": "Hisense 65\" U7 Mini-LED ULED 4K UHD Best Premium Gaming HDR Smart Google TV (65U7SG, 2026 NEW) - Hi-QLED, Native 165Hz, VRR 330, HDR10+, Dolby Vision IQ\u00b7Atmos, IMAX Enhanced, Anti-Reflection, 2.1.2 Ch",
    "link": "https://camelcamelcamel.com/product/B0GR9BLPJ8?active=price_amazon",
    "asin": "B0GR9BLPJ8",
-   "rank": 14,
+   "rank": 13,
    "label": "Best Price",
    "words": [
     "165hz",
@@ -279,7 +249,7 @@
    "title": "LG 77-Inch OLED evo C6 4K Smart TV, Dolby Vision & Atmos",
    "link": "https://camelcamelcamel.com/product/B0GRK913T8?active=price_amazon",
    "asin": "B0GRK913T8",
-   "rank": 15,
+   "rank": 14,
    "label": "Best Price",
    "words": [
     "atmos",
@@ -295,7 +265,7 @@
    "title": "Samsung 77-Inch Class S90H Series, OLED, 4K, Smart TV, 2026 Model",
    "link": "https://camelcamelcamel.com/product/B0GPY2T4L2?active=price_amazon",
    "asin": "B0GPY2T4L2",
-   "rank": 16,
+   "rank": 15,
    "label": "Good Deal",
    "words": [
     "class",
@@ -313,7 +283,7 @@
    "title": "SANDISK 1TB Extreme Portable SSD, Up to 2000MB/s Transfer Speeds-New Model",
    "link": "https://camelcamelcamel.com/product/B0GMWYYRQL?active=price_amazon",
    "asin": "B0GMWYYRQL",
-   "rank": 17,
+   "rank": 16,
    "label": "Best Price",
    "words": [
     "2000mb",
@@ -323,6 +293,22 @@
     "sandisk",
     "speeds",
     "transfer"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Google Fitbit Air - Screenless Activity Tracker, Obsidian",
+   "link": "https://camelcamelcamel.com/product/B0GTMTZF3V?active=price_amazon",
+   "asin": "B0GTMTZF3V",
+   "rank": 17,
+   "label": "Good Deal",
+   "words": [
+    "activity",
+    "fitbit",
+    "google",
+    "obsidian",
+    "screenless",
+    "tracker"
    ]
   },
   {
