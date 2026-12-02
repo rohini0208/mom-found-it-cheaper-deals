@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:12+00:00",
+ "updated": "2026-12-02T02:34+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -12,30 +12,21 @@
  "signals": [
   {
    "source": "camelcamelcamel popular",
-   "title": "La Roche-Posay Cicaplast Balm B5, Healing Ointment and Soothing Therapeutic Multi Purpose Cream for Dry & Irritated Skin, Body and Hand Balm, Baby Safe, Fragrance Free",
-   "link": "https://camelcamelcamel.com/product/B0060OUV5Y?active=price_amazon",
-   "asin": "B0060OUV5Y",
+   "title": "Google WiFi system, 3-Pack - Router Replacement for Whole Home Coverage (NLS-1304-25),White",
+   "link": "https://camelcamelcamel.com/product/B01MAW2294?active=price_amazon",
+   "asin": "B01MAW2294",
    "rank": 1,
-   "label": "Best Price",
+   "label": "Good Deal",
    "words": [
-    "baby",
-    "balm",
-    "body",
-    "cicaplast",
-    "cream",
-    "fragrance",
-    "hand",
-    "healing",
-    "irritated",
-    "multi",
-    "ointment",
-    "posay",
-    "purpose",
-    "roche",
-    "safe",
-    "skin",
-    "soothing",
-    "therapeutic"
+    "coverage",
+    "google",
+    "home",
+    "replacement",
+    "router",
+    "system",
+    "white",
+    "whole",
+    "wifi"
    ]
   },
   {
@@ -111,10 +102,38 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "Sonic Origins Plus - Nintendo Switch",
+   "link": "https://camelcamelcamel.com/product/B0BZFGSY5W?active=price_amazon",
+   "asin": "B0BZFGSY5W",
+   "rank": 6,
+   "label": "Best Price",
+   "words": [
+    "nintendo",
+    "origins",
+    "plus",
+    "sonic",
+    "switch"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Unicorn Overlord - PlayStation 5",
+   "link": "https://camelcamelcamel.com/product/B0CJ4KF5J7?active=price_amazon",
+   "asin": "B0CJ4KF5J7",
+   "rank": 7,
+   "label": "Best Price",
+   "words": [
+    "overlord",
+    "playstation",
+    "unicorn"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "Garmin v\u00edvoactive\u00ae 5, Health & Fitness GPS Smartwatch, 42mm, Black",
    "link": "https://camelcamelcamel.com/product/B0CG6NR413?active=price_amazon",
    "asin": "B0CG6NR413",
-   "rank": 6,
+   "rank": 8,
    "label": "Good Deal",
    "words": [
     "42mm",
@@ -131,7 +150,7 @@
    "title": "Ninja Air Fryer Pro, 5 Qt, 4-in-1, Grey, AF141",
    "link": "https://camelcamelcamel.com/product/B0CSZ7WBYW?active=price_amazon",
    "asin": "B0CSZ7WBYW",
-   "rank": 7,
+   "rank": 9,
    "label": "Best Price",
    "words": [
     "af141",
@@ -145,7 +164,7 @@
    "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Matte Black",
    "link": "https://camelcamelcamel.com/product/B0CZPLV566?active=price_amazon",
    "asin": "B0CZPLV566",
-   "rank": 8,
+   "rank": 10,
    "label": "Good Deal",
    "words": [
     "battery",
@@ -160,18 +179,15 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Sonos Arc Ultra Soundbar with Dolby Atmos - Black",
-   "link": "https://camelcamelcamel.com/product/B0DFK28LBB?active=price_amazon",
-   "asin": "B0DFK28LBB",
-   "rank": 9,
+   "title": "DRAGON QUEST III HD-2D Remake (PS5)",
+   "link": "https://camelcamelcamel.com/product/B0D71JQXR4?active=price_amazon",
+   "asin": "B0D71JQXR4",
+   "rank": 11,
    "label": "Best Price",
    "words": [
-    "atmos",
-    "black",
-    "dolby",
-    "sonos",
-    "soundbar",
-    "ultra"
+    "dragon",
+    "quest",
+    "remake"
    ]
   },
   {
@@ -179,7 +195,7 @@
    "title": "AMD RYZEN 7 9800X3D 8-Core, 16-Thread Desktop Processor",
    "link": "https://camelcamelcamel.com/product/B0DKFMSMYK?active=price_amazon",
    "asin": "B0DKFMSMYK",
-   "rank": 10,
+   "rank": 12,
    "label": "Good Deal",
    "words": [
     "9800x3d",
@@ -195,8 +211,8 @@
    "title": "Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Black",
    "link": "https://camelcamelcamel.com/product/B0F3PQHWTZ?active=price_amazon",
    "asin": "B0F3PQHWTZ",
-   "rank": 11,
-   "label": "Best Price",
+   "rank": 13,
+   "label": "Good Deal",
    "words": [
     "1000xm6",
     "best",
@@ -210,18 +226,19 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "LG 65 inch Class OLED evo AI C6 4K Smart TV (65C6, 2026 Model)",
-   "link": "https://camelcamelcamel.com/product/B0GRK5D3RW?active=price_amazon",
-   "asin": "B0GRK5D3RW",
-   "rank": 12,
+   "title": "Samsung 27\" Odyssey OLED G6 (G61SH) QD-OLED, QHD (1440P) Gaming Monitor",
+   "link": "https://camelcamelcamel.com/product/B0GDSC8K2H?active=price_amazon",
+   "asin": "B0GDSC8K2H",
+   "rank": 14,
    "label": "Best Price",
    "words": [
-    "65c6",
-    "class",
-    "inch",
-    "model",
+    "1440p",
+    "g61sh",
+    "gaming",
+    "monitor",
+    "odyssey",
     "oled",
-    "smart"
+    "samsung"
    ]
   },
   {
@@ -229,8 +246,8 @@
    "title": "Hisense 65\" U7 Mini-LED ULED 4K UHD Best Premium Gaming HDR Smart Google TV (65U7SG, 2026 NEW) - Hi-QLED, Native 165Hz, VRR 330, HDR10+, Dolby Vision IQ\u00b7Atmos, IMAX Enhanced, Anti-Reflection, 2.1.2 Ch",
    "link": "https://camelcamelcamel.com/product/B0GR9BLPJ8?active=price_amazon",
    "asin": "B0GR9BLPJ8",
-   "rank": 13,
-   "label": "Best Price",
+   "rank": 15,
+   "label": "Good Deal",
    "words": [
     "165hz",
     "65u7sg",
@@ -256,37 +273,32 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Samsung 77-Inch Class S90H Series, OLED, 4K, Smart TV, 2026 Model",
-   "link": "https://camelcamelcamel.com/product/B0GPY2T4L2?active=price_amazon",
-   "asin": "B0GPY2T4L2",
-   "rank": 14,
-   "label": "Good Deal",
-   "words": [
-    "class",
-    "inch",
-    "model",
-    "oled",
-    "s90h",
-    "samsung",
-    "series",
-    "smart"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "SANDISK 1TB Extreme Portable SSD, Up to 2000MB/s Transfer Speeds-New Model",
-   "link": "https://camelcamelcamel.com/product/B0GMWYYRQL?active=price_amazon",
-   "asin": "B0GMWYYRQL",
-   "rank": 15,
+   "title": "Hisense 75\" U7 Mini-LED ULED 4K UHD Best Premium Gaming HDR Smart Google TV (75U7SG, 2026 NEW) - Hi-QLED, Native 165Hz, VRR 330, HDR10+, Dolby Vision IQ\u00b7Atmos, IMAX Enhanced, Anti-Reflection, 2.1.2 Ch",
+   "link": "https://camelcamelcamel.com/product/B0GR9NR9XV?active=price_amazon",
+   "asin": "B0GR9NR9XV",
+   "rank": 16,
    "label": "Best Price",
    "words": [
-    "2000mb",
-    "extreme",
-    "model",
-    "portable",
-    "sandisk",
-    "speeds",
-    "transfer"
+    "165hz",
+    "75u7sg",
+    "anti",
+    "atmos",
+    "best",
+    "dolby",
+    "enhanced",
+    "gaming",
+    "google",
+    "hdr10",
+    "hisense",
+    "imax",
+    "mini",
+    "native",
+    "premium",
+    "qled",
+    "reflection",
+    "smart",
+    "uled",
+    "vision"
    ]
   },
   {
@@ -294,7 +306,7 @@
    "title": "Google Fitbit Air - Screenless Activity Tracker, Obsidian",
    "link": "https://camelcamelcamel.com/product/B0GTMTZF3V?active=price_amazon",
    "asin": "B0GTMTZF3V",
-   "rank": 16,
+   "rank": 17,
    "label": "Good Deal",
    "words": [
     "activity",
@@ -307,18 +319,18 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "roborock 2026 New Qrevo 2 Pro Robot Vacuum and Mop, 20,000Pa Suction",
-   "link": "https://camelcamelcamel.com/product/B0GXF7ZQPY?active=price_amazon",
-   "asin": "B0GXF7ZQPY",
-   "rank": 17,
+   "title": "JBL Tune 530BT (2026) \u2013 Wireless On-Ear Bluetooth Headphones (Blue)",
+   "link": "https://camelcamelcamel.com/product/B0GHY652MM?active=price_amazon",
+   "asin": "B0GHY652MM",
+   "rank": 18,
    "label": "Best Price",
    "words": [
-    "000pa",
-    "qrevo",
-    "roborock",
-    "robot",
-    "suction",
-    "vacuum"
+    "530bt",
+    "blue",
+    "bluetooth",
+    "headphones",
+    "tune",
+    "wireless"
    ]
   },
   {
@@ -326,7 +338,7 @@
    "title": "XBOX Series X | X25 Special Edition Gaming Console | 1TB SSD",
    "link": "https://camelcamelcamel.com/product/B0HFM9NTC1?active=price_amazon",
    "asin": "B0HFM9NTC1",
-   "rank": 18,
+   "rank": 19,
    "label": "Best Price",
    "words": [
     "console",
@@ -342,7 +354,7 @@
    "title": "Nintendo Switch 2 + Mario Kart World Bundle (includes 3-month NSO Individual Membership)",
    "link": "https://camelcamelcamel.com/product/B0HGHB3V16?active=price_amazon",
    "asin": "B0HGHB3V16",
-   "rank": 19,
+   "rank": 20,
    "label": "Best Price",
    "words": [
     "bundle",
@@ -355,30 +367,6 @@
     "nintendo",
     "switch",
     "world"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "Amazon Fire TV Stick 4K (newest model), simple 4K streaming, new Fire TV Remote, all your apps in one place, free & live TV, find shows faster with Alexa+",
-   "link": "https://camelcamelcamel.com/product/B0G4XRP464?active=price_amazon",
-   "asin": "B0G4XRP464",
-   "rank": 20,
-   "label": "Best Price",
-   "words": [
-    "alexa",
-    "apps",
-    "faster",
-    "find",
-    "fire",
-    "live",
-    "model",
-    "newest",
-    "place",
-    "remote",
-    "shows",
-    "simple",
-    "stick",
-    "streaming"
    ]
   },
   {
