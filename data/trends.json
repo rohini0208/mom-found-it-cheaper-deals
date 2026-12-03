@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:20+00:00",
+ "updated": "2026-12-03T12:52+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -65,28 +65,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Google Fitbit Inspire 3 - Midnight Zen/Black - Small and Large Bands",
-   "link": "https://camelcamelcamel.com/product/B0B5F9SZW7?active=price_amazon",
-   "asin": "B0B5F9SZW7",
-   "rank": 4,
-   "label": "Good Deal",
-   "words": [
-    "bands",
-    "black",
-    "fitbit",
-    "google",
-    "inspire",
-    "large",
-    "midnight",
-    "small"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Sonic Origins Plus - Nintendo Switch",
    "link": "https://camelcamelcamel.com/product/B0BZFGSY5W?active=price_amazon",
    "asin": "B0BZFGSY5W",
-   "rank": 5,
+   "rank": 4,
    "label": "Best Price",
    "words": [
     "nintendo",
@@ -101,7 +83,7 @@
    "title": "Final Fantasy VII Rebirth - Exclusive Amazon Edition (PS5)",
    "link": "https://camelcamelcamel.com/product/B0CGXZQ4CD?active=price_amazon",
    "asin": "B0CGXZQ4CD",
-   "rank": 6,
+   "rank": 5,
    "label": "Best Price",
    "words": [
     "edition",
@@ -116,7 +98,7 @@
    "title": "Unicorn Overlord - PlayStation 5",
    "link": "https://camelcamelcamel.com/product/B0CJ4KF5J7?active=price_amazon",
    "asin": "B0CJ4KF5J7",
-   "rank": 7,
+   "rank": 6,
    "label": "Best Price",
    "words": [
     "overlord",
@@ -129,7 +111,7 @@
    "title": "Garmin v\u00edvoactive\u00ae 5, Health & Fitness GPS Smartwatch, 42mm, Black",
    "link": "https://camelcamelcamel.com/product/B0CG6NR413?active=price_amazon",
    "asin": "B0CG6NR413",
-   "rank": 8,
+   "rank": 7,
    "label": "Good Deal",
    "words": [
     "42mm",
@@ -146,7 +128,7 @@
    "title": "Ninja Air Fryer Pro, 5 Qt, 4-in-1, Grey, AF141",
    "link": "https://camelcamelcamel.com/product/B0CSZ7WBYW?active=price_amazon",
    "asin": "B0CSZ7WBYW",
-   "rank": 9,
+   "rank": 8,
    "label": "Best Price",
    "words": [
     "af141",
@@ -160,7 +142,7 @@
    "title": "Gothic 1 Remake: Collector's Edition - Xbox Series X",
    "link": "https://camelcamelcamel.com/product/B0D2P9DTBL?active=price_amazon",
    "asin": "B0D2P9DTBL",
-   "rank": 10,
+   "rank": 9,
    "label": "Best Price",
    "words": [
     "collector",
@@ -176,7 +158,7 @@
    "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Matte Black",
    "link": "https://camelcamelcamel.com/product/B0CZPLV566?active=price_amazon",
    "asin": "B0CZPLV566",
-   "rank": 11,
+   "rank": 10,
    "label": "Good Deal",
    "words": [
     "battery",
@@ -191,18 +173,42 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "AMD RYZEN 7 9800X3D 8-Core, 16-Thread Desktop Processor",
-   "link": "https://camelcamelcamel.com/product/B0DKFMSMYK?active=price_amazon",
-   "asin": "B0DKFMSMYK",
-   "rank": 12,
-   "label": "Good Deal",
+   "title": "DRAGON QUEST III HD-2D Remake (PS5)",
+   "link": "https://camelcamelcamel.com/product/B0D71JQXR4?active=price_amazon",
+   "asin": "B0D71JQXR4",
+   "rank": 11,
+   "label": "Best Price",
    "words": [
-    "9800x3d",
-    "core",
-    "desktop",
-    "processor",
-    "ryzen",
-    "thread"
+    "dragon",
+    "quest",
+    "remake"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Asmodee The Lord of The Rings: Duel for Middle-Earth Board Game - Epic Strategy Game of Power and Conquest for Kids and Adults, Ages 10+, 2 Players, 30 Minute Playtime",
+   "link": "https://camelcamelcamel.com/product/B0DFF3V1Q7?active=price_amazon",
+   "asin": "B0DFF3V1Q7",
+   "rank": 12,
+   "label": "Best Price",
+   "words": [
+    "adults",
+    "ages",
+    "asmodee",
+    "board",
+    "conquest",
+    "duel",
+    "earth",
+    "epic",
+    "game",
+    "lord",
+    "middle",
+    "minute",
+    "players",
+    "playtime",
+    "power",
+    "rings",
+    "strategy"
    ]
   },
   {
@@ -226,10 +232,39 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "Alienware 34 240Hz QD-OLED Curved Gaming Monitor - AW3425DW - 34.2-inch WQHD (3440 x 1440) 0.03ms Display, 1800R Curve, AMD FreeSync Premium Pro, VESA AdaptiveSync, DisplayHDR TrueBlack 400",
+   "link": "https://camelcamelcamel.com/product/B0F6724X5N?active=price_amazon",
+   "asin": "B0F6724X5N",
+   "rank": 14,
+   "label": "Best Price",
+   "words": [
+    "03ms",
+    "1800r",
+    "240hz",
+    "adaptivesync",
+    "alienware",
+    "aw3425dw",
+    "curve",
+    "curved",
+    "display",
+    "displayhdr",
+    "freesync",
+    "gaming",
+    "inch",
+    "monitor",
+    "oled",
+    "premium",
+    "trueblack",
+    "vesa",
+    "wqhd"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Black",
    "link": "https://camelcamelcamel.com/product/B0F3PQHWTZ?active=price_amazon",
    "asin": "B0F3PQHWTZ",
-   "rank": 14,
+   "rank": 15,
    "label": "Good Deal",
    "words": [
     "1000xm6",
@@ -244,10 +279,25 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "EXIT: The Game - Adventures on Catan | Escape Game",
+   "link": "https://camelcamelcamel.com/product/B0DSCN12B7?active=price_amazon",
+   "asin": "B0DSCN12B7",
+   "rank": 16,
+   "label": "Best Price",
+   "words": [
+    "adventures",
+    "catan",
+    "escape",
+    "exit",
+    "game"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "Apple iPad Pro 13-inch (M5): Ultra Retina XDR Display, 256GB, Landscape 12MP Front Camera/12MP Back Camera, LiDAR Scanner, Wi-Fi 7 with Apple N1, Face ID, All-Day Battery Life \u2014 Space Black",
    "link": "https://camelcamelcamel.com/product/B0FWD1MS82?active=price_amazon",
    "asin": "B0FWD1MS82",
-   "rank": 15,
+   "rank": 17,
    "label": "Best Price",
    "words": [
     "12mp",
@@ -273,35 +323,15 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Samsung 27\" Odyssey OLED G6 (G61SH) QD-OLED, QHD (1440P) Gaming Monitor",
-   "link": "https://camelcamelcamel.com/product/B0GDSC8K2H?active=price_amazon",
-   "asin": "B0GDSC8K2H",
-   "rank": 16,
+   "title": "Pok\u00e9mon Pokopia - Nintendo Switch 2",
+   "link": "https://camelcamelcamel.com/product/B0G1VH7HZ1?active=price_amazon",
+   "asin": "B0G1VH7HZ1",
+   "rank": 18,
    "label": "Best Price",
    "words": [
-    "1440p",
-    "g61sh",
-    "gaming",
-    "monitor",
-    "odyssey",
-    "oled",
-    "samsung"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "Google Fitbit Air - Screenless Activity Tracker, Obsidian",
-   "link": "https://camelcamelcamel.com/product/B0GTMTZF3V?active=price_amazon",
-   "asin": "B0GTMTZF3V",
-   "rank": 17,
-   "label": "Good Deal",
-   "words": [
-    "activity",
-    "fitbit",
-    "google",
-    "obsidian",
-    "screenless",
-    "tracker"
+    "nintendo",
+    "pokopia",
+    "switch"
    ]
   },
   {
@@ -309,7 +339,7 @@
    "title": "JBL Tune 530BT (2026) \u2013 Wireless On-Ear Bluetooth Headphones (Blue)",
    "link": "https://camelcamelcamel.com/product/B0GHY652MM?active=price_amazon",
    "asin": "B0GHY652MM",
-   "rank": 18,
+   "rank": 19,
    "label": "Best Price",
    "words": [
     "530bt",
@@ -318,22 +348,6 @@
     "headphones",
     "tune",
     "wireless"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "XBOX Series X | X25 Special Edition Gaming Console | 1TB SSD",
-   "link": "https://camelcamelcamel.com/product/B0HFM9NTC1?active=price_amazon",
-   "asin": "B0HFM9NTC1",
-   "rank": 19,
-   "label": "Best Price",
-   "words": [
-    "console",
-    "edition",
-    "gaming",
-    "series",
-    "special",
-    "xbox"
    ]
   },
   {
@@ -359,8 +373,8 @@
   {
    "source": "Amazon Best Sellers",
    "title": "Hanes Men's Hoodie - EcoSmart Fleece Hooded Sweatshirt for Men & Women - Midweight Fleece - Big & Tall Available",
-   "link": "https://www.amazon.com/dp/B00JUM3Y16",
-   "asin": "B00JUM3Y16",
+   "link": "https://www.amazon.com/dp/B01L8JJY08",
+   "asin": "B01L8JJY08",
    "rank": 1,
    "words": [
     "available",
@@ -376,10 +390,44 @@
   },
   {
    "source": "Amazon Best Sellers",
-   "title": "HEYDUDE Men's Wally Amazon Exclusive Styles Slip On Loafer | Easy On Shoe | Breathable Textile Upper, Elastic Laces, Cus",
-   "link": "https://www.amazon.com/dp/B0F2KC136G",
-   "asin": "B0F2KC136G",
+   "title": "Hanes Men's Sweatshirt, EcoSmart Fleece Crewneck Sweatshirt, Big & Tall Available, 1 or 2-Pack",
+   "link": "https://www.amazon.com/dp/B01L8JJLLK",
+   "asin": "B01L8JJLLK",
    "rank": 2,
+   "words": [
+    "available",
+    "crewneck",
+    "ecosmart",
+    "fleece",
+    "hanes",
+    "sweatshirt",
+    "tall"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
+   "title": "Legendary Whitetails Mens Flannel Long Sleeve Button Down 100% Cotton Shirt",
+   "link": "https://www.amazon.com/dp/B01KTUMBOI",
+   "asin": "B01KTUMBOI",
+   "rank": 3,
+   "words": [
+    "button",
+    "cotton",
+    "down",
+    "flannel",
+    "legendary",
+    "long",
+    "shirt",
+    "sleeve",
+    "whitetails"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
+   "title": "HEYDUDE Men's Wally Amazon Exclusive Styles Slip On Loafer | Easy On Shoe | Breathable Textile Upper, Elastic Laces, Cus",
+   "link": "https://www.amazon.com/dp/B0F2K28XJ1",
+   "asin": "B0F2K28XJ1",
+   "rank": 4,
    "words": [
     "breathable",
     "easy",
@@ -398,70 +446,31 @@
   },
   {
    "source": "Amazon Best Sellers",
-   "title": "Hanes Men's Sweatshirt, EcoSmart Fleece Crewneck Sweatshirt, Big & Tall Available, 1 or 2-Pack",
-   "link": "https://www.amazon.com/dp/B01L8JJLLK",
-   "asin": "B01L8JJLLK",
-   "rank": 3,
-   "words": [
-    "available",
-    "crewneck",
-    "ecosmart",
-    "fleece",
-    "hanes",
-    "sweatshirt",
-    "tall"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
-   "title": "Hanes Men's Zip-up Hoodie, Ecosmart Fleece Full-zip Hoodie for Men, Hooded Sweatshirt",
-   "link": "https://www.amazon.com/dp/B00JUM4DKC",
-   "asin": "B00JUM4DKC",
-   "rank": 4,
-   "words": [
-    "ecosmart",
-    "fleece",
-    "full",
-    "hanes",
-    "hooded",
-    "hoodie",
-    "sweatshirt"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
-   "title": "Legendary Whitetails Mens Flannel Long Sleeve Button Down 100% Cotton Shirt",
-   "link": "https://www.amazon.com/dp/B01KTUMBOI",
-   "asin": "B01KTUMBOI",
+   "title": "Gildan Men's Crew T-Shirts, Multipack, Style G1100",
+   "link": "https://www.amazon.com/dp/B0787P86ZZ",
+   "asin": "B0787P86ZZ",
    "rank": 5,
    "words": [
-    "button",
-    "cotton",
-    "down",
-    "flannel",
-    "legendary",
-    "long",
-    "shirt",
-    "sleeve",
-    "whitetails"
+    "crew",
+    "g1100",
+    "gildan",
+    "multipack",
+    "shirts",
+    "style"
    ]
   },
   {
    "source": "Amazon Best Sellers",
-   "title": "Kendra Scott Elisa Pendant Necklace for Women, Fashion Jewelry, 14k Gold-Plated",
-   "link": "https://www.amazon.com/dp/B00RYURH8M",
-   "asin": "B00RYURH8M",
+   "title": "Carhartt Men's Iconic K288 Logo Sweatshirt",
+   "link": "https://www.amazon.com/dp/B002G9UD8C",
+   "asin": "B002G9UD8C",
    "rank": 6,
    "words": [
-    "elisa",
-    "fashion",
-    "gold",
-    "jewelry",
-    "kendra",
-    "necklace",
-    "pendant",
-    "plated",
-    "scott"
+    "carhartt",
+    "iconic",
+    "k288",
+    "logo",
+    "sweatshirt"
    ]
   },
   {
@@ -482,18 +491,18 @@
   },
   {
    "source": "Amazon Best Sellers",
-   "title": "XBOX Wireless Gaming Controller | Shock Blue | Textured triggers and bumpers, Hybrid D-pad, XBOX Wireless, Bluetooth, US",
-   "link": "https://www.amazon.com/dp/B0F1J12R6N",
-   "asin": "B0F1J12R6N",
+   "title": "XBOX Wireless Gaming Controller | Carbon Black | Textured triggers and bumpers, Hybrid D-pad, XBOX Wireless, Bluetooth, ",
+   "link": "https://www.amazon.com/dp/B0F1HX3WXX",
+   "asin": "B0F1HX3WXX",
    "rank": 8,
    "words": [
-    "blue",
+    "black",
     "bluetooth",
     "bumpers",
+    "carbon",
     "controller",
     "gaming",
     "hybrid",
-    "shock",
     "textured",
     "triggers",
     "wireless",
@@ -609,38 +618,24 @@
   },
   {
    "source": "Amazon Best Sellers",
-   "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Shy Marshmallow",
-   "link": "https://www.amazon.com/dp/B085DV8T75",
-   "asin": "B085DV8T75",
+   "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Denim | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup Holder F",
+   "link": "https://www.amazon.com/dp/B0BZYCJK89",
+   "asin": "B0BZYCJK89",
    "rank": 15,
    "words": [
     "bottle",
+    "denim",
     "freesip",
-    "marshmallow",
+    "holder",
+    "leakproof",
+    "locked",
     "owala",
+    "spout",
     "stainless",
     "steel",
-    "water"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
-   "title": "bella Fits-Anywhere\u2122 2-Slice Slim Toaster, Long Slot & Extra Wide, Oatmilk",
-   "link": "https://www.amazon.com/dp/B0CYJBB2JQ",
-   "asin": "B0CYJBB2JQ",
-   "rank": 16,
-   "words": [
-    "anywhere",
-    "bella",
-    "extra",
-    "fits",
-    "long",
-    "oatmilk",
-    "slice",
-    "slim",
-    "slot",
-    "toaster",
-    "wide"
+    "swig",
+    "water",
+    "when"
    ]
   },
   {
@@ -648,7 +643,7 @@
    "title": "KITCHENAID Ribbed Soft Silicone Oven Mitt 2-Pack Set, 7.5\"x13\", Milkshake Tan",
    "link": "https://www.amazon.com/dp/B08J8GZXKZ",
    "asin": "B08J8GZXKZ",
-   "rank": 17,
+   "rank": 16,
    "words": [
     "kitchenaid",
     "milkshake",
@@ -664,7 +659,7 @@
    "title": "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Fr",
    "link": "https://www.amazon.com/dp/B0DF472VMZ",
    "asin": "B0DF472VMZ",
-   "rank": 18,
+   "rank": 17,
    "words": [
     "coffee",
     "iced",
@@ -681,126 +676,22 @@
   },
   {
    "source": "Amazon Best Sellers",
-   "title": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation | Live Translation, Heart Rate Sensing, Hearing Aid ",
-   "link": "https://www.amazon.com/dp/B0FQFB8FMG",
-   "asin": "B0FQFB8FMG",
-   "rank": 19,
+   "title": "bella Fits-Anywhere\u2122 2-Slice Slim Toaster, Long Slot & Extra Wide, Oatmilk",
+   "link": "https://www.amazon.com/dp/B0CYJBB2JQ",
+   "asin": "B0CYJBB2JQ",
+   "rank": 18,
    "words": [
-    "active",
-    "airpods",
-    "apple",
-    "cancellation",
-    "earbuds",
-    "hearing",
-    "heart",
-    "live",
-    "noise",
-    "rate",
-    "sensing",
-    "translation",
-    "wireless"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
-   "title": "blink plus plan with monthly auto-renewal",
-   "link": "https://www.amazon.com/dp/B08JHCVHTY",
-   "asin": "B08JHCVHTY",
-   "rank": 20,
-   "words": [
-    "auto",
-    "blink",
-    "monthly",
-    "plan",
-    "plus",
-    "renewal"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
-   "title": "Apple AirTag (2nd Generation): Tracker for Keychain, Wallet, and More; Locator with Sound; Simple One-Tap Setup with iPh",
-   "link": "https://www.amazon.com/dp/B0GJTFXNRX",
-   "asin": "B0GJTFXNRX",
-   "rank": 21,
-   "words": [
-    "airtag",
-    "apple",
-    "generation",
-    "keychain",
-    "locator",
-    "more",
-    "setup",
-    "simple",
-    "sound",
-    "tracker",
-    "wallet"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
-   "title": "Apple iPad 11-inch: A16 chip, 11-inch Model, Liquid Retina Display, 128GB, Wi-Fi 6, 12MP Front/12MP Back Camera, Touch I",
-   "link": "https://www.amazon.com/dp/B0DZ77D5HL",
-   "asin": "B0DZ77D5HL",
-   "rank": 22,
-   "words": [
-    "128gb",
-    "12mp",
-    "apple",
-    "back",
-    "camera",
-    "chip",
-    "display",
-    "front",
-    "inch",
-    "ipad",
-    "liquid",
-    "model",
-    "retina",
-    "touch"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
-   "title": "Amazon Echo Dot (5th gen), Vibrant sounding speaker, Great for bedrooms, dining rooms and offices, Designed for Alexa+, ",
-   "link": "https://www.amazon.com/dp/B09B8V1LZ3",
-   "asin": "B09B8V1LZ3",
-   "rank": 23,
-   "words": [
-    "alexa",
-    "bedrooms",
-    "designed",
-    "dining",
-    "echo",
-    "great",
-    "offices",
-    "rooms",
-    "sounding",
-    "speaker",
-    "vibrant"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
-   "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Metallic Pink | Rich, Bass-Forward Sound Quality, Spatial Audio,",
-   "link": "https://www.amazon.com/dp/B0FHLPS8ZF",
-   "asin": "B0FHLPS8ZF",
-   "rank": 24,
-   "words": [
-    "audio",
-    "bass",
-    "battery",
-    "beats",
-    "forward",
-    "headphones",
-    "hours",
-    "life",
-    "metallic",
-    "pink",
-    "quality",
-    "rich",
-    "solo",
-    "sound",
-    "spatial"
+    "anywhere",
+    "bella",
+    "extra",
+    "fits",
+    "long",
+    "oatmilk",
+    "slice",
+    "slim",
+    "slot",
+    "toaster",
+    "wide"
    ]
   },
   {
@@ -808,7 +699,7 @@
    "title": "medicube Toner Pads Zero Pore Pad 2.0 for Exfoliation and Pore Care | Dual-Textured Facial Pad with 4.5% AHA Lactic Acid",
    "link": "https://www.amazon.com/dp/B09V7Z4TJG",
    "asin": "B09V7Z4TJG",
-   "rank": 25,
+   "rank": 19,
    "words": [
     "acid",
     "care",
@@ -826,10 +717,30 @@
   },
   {
    "source": "Amazon Best Sellers",
+   "title": "eos Shea Better Body Lotion- Vanilla Cashmere, 24-Hour Moisture, 16 fl oz | Natural Shea Butter & Oil, Whipped Vanilla &",
+   "link": "https://www.amazon.com/dp/B08KT2Z93D",
+   "asin": "B08KT2Z93D",
+   "rank": 20,
+   "words": [
+    "better",
+    "body",
+    "butter",
+    "cashmere",
+    "hour",
+    "lotion",
+    "moisture",
+    "natural",
+    "shea",
+    "vanilla",
+    "whipped"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
    "title": "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea) | Overnight Hydrogel Hydrating Face Masks, Glass Ski",
    "link": "https://www.amazon.com/dp/B0B2RM68G2",
    "asin": "B0B2RM68G2",
-   "rank": 26,
+   "rank": 21,
    "words": [
     "biodance",
     "collagen",
@@ -850,7 +761,7 @@
    "title": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen, Plump & Hydrate | Overnight Face Mask for Glass Glow Skin - ",
    "link": "https://www.amazon.com/dp/B0DGTMR754",
    "asin": "B0DGTMR754",
-   "rank": 27,
+   "rank": 22,
    "words": [
     "collagen",
     "face",
@@ -870,31 +781,32 @@
   },
   {
    "source": "Amazon Best Sellers",
-   "title": "LANEIGE Lip Sleeping Mask, Overnight Care for Dry, Flaky Lips, 0.7 oz/20 g | Clinically tested Korean Overnight Lip Mask",
-   "link": "https://www.amazon.com/dp/B07XXPHQZK",
-   "asin": "B07XXPHQZK",
-   "rank": 28,
+   "title": "BIODANCE Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 Count) | Under Eye Patches for Wrinkles, Smile Line Pa",
+   "link": "https://www.amazon.com/dp/B0GD6R7CFJ",
+   "asin": "B0GD6R7CFJ",
+   "rank": 23,
    "words": [
-    "care",
-    "clinically",
-    "flaky",
-    "korean",
-    "laneige",
-    "lips",
-    "mask",
-    "overnight",
-    "sleeping",
-    "tested"
+    "biodance",
+    "collagen",
+    "count",
+    "hydrogel",
+    "line",
+    "patches",
+    "peptide",
+    "smile",
+    "under",
+    "wrinkles"
    ]
   },
   {
    "source": "Amazon Best Sellers",
-   "title": "medicube PDRN Collagen Volume Multi Balm Stick, Firming Face & Body Balm | Volufiline, NAD Stick Balm for the Look of Fi",
+   "title": "medicube Multi Balm Stick PDRN Collagen Volume, Firming Face & Body Blam | Volufiline, NAD Stick Balm for the Look of Fi",
    "link": "https://www.amazon.com/dp/B0GHMZXX8Y",
    "asin": "B0GHMZXX8Y",
-   "rank": 29,
+   "rank": 24,
    "words": [
     "balm",
+    "blam",
     "body",
     "collagen",
     "face",
@@ -910,19 +822,123 @@
   },
   {
    "source": "Amazon Best Sellers",
-   "title": "medicube Collagen Jelly Cream, Moisturizing Cream for Plump Skin, 1.69fl.oz | medicube Collagen Jelly Cream for Skin Bar",
-   "link": "https://www.amazon.com/dp/B0DGPSZVW3",
-   "asin": "B0DGPSZVW3",
+   "title": "blink plus plan with monthly auto-renewal",
+   "link": "https://www.amazon.com/dp/B08JHCVHTY",
+   "asin": "B08JHCVHTY",
+   "rank": 25,
+   "words": [
+    "auto",
+    "blink",
+    "monthly",
+    "plan",
+    "plus",
+    "renewal"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
+   "title": "Apple AirTag (2nd Generation): Tracker for Keychain, Wallet, and More; Locator with Sound; Simple One-Tap Setup with iPh",
+   "link": "https://www.amazon.com/dp/B0GJTFXNRX",
+   "asin": "B0GJTFXNRX",
+   "rank": 26,
+   "words": [
+    "airtag",
+    "apple",
+    "generation",
+    "keychain",
+    "locator",
+    "more",
+    "setup",
+    "simple",
+    "sound",
+    "tracker",
+    "wallet"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
+   "title": "Apple EarPods Headphones with USB-C Plug, Wired Ear Buds with Built-in Remote to Control Music, Phone Calls, and Volume",
+   "link": "https://www.amazon.com/dp/B0DCH8VDXF",
+   "asin": "B0DCH8VDXF",
+   "rank": 27,
+   "words": [
+    "apple",
+    "buds",
+    "built",
+    "calls",
+    "control",
+    "earpods",
+    "headphones",
+    "music",
+    "phone",
+    "plug",
+    "remote",
+    "volume",
+    "wired"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
+   "title": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation | Live Translation, Heart Rate Sensing, Hearing Aid ",
+   "link": "https://www.amazon.com/dp/B0FQFB8FMG",
+   "asin": "B0FQFB8FMG",
+   "rank": 28,
+   "words": [
+    "active",
+    "airpods",
+    "apple",
+    "cancellation",
+    "earbuds",
+    "hearing",
+    "heart",
+    "live",
+    "noise",
+    "rate",
+    "sensing",
+    "translation",
+    "wireless"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
+   "title": "Roku Streaming Stick HD with Voice Remote | Compact HD Streaming Device for TV with Roku Voice Remote & Long-Range Wi-Fi",
+   "link": "https://www.amazon.com/dp/B0DXXYS4BJ",
+   "asin": "B0DXXYS4BJ",
+   "rank": 29,
+   "words": [
+    "compact",
+    "device",
+    "long",
+    "range",
+    "remote",
+    "roku",
+    "stick",
+    "streaming",
+    "voice"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
+   "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Matte Black | Rich, Bass-Forward Sound Quality, Spatial Audio, U",
+   "link": "https://www.amazon.com/dp/B0CZPLV566",
+   "asin": "B0CZPLV566",
    "rank": 30,
    "words": [
-    "69fl",
-    "collagen",
-    "cream",
-    "jelly",
-    "medicube",
-    "moisturizing",
-    "plump",
-    "skin"
+    "audio",
+    "bass",
+    "battery",
+    "beats",
+    "black",
+    "forward",
+    "headphones",
+    "hours",
+    "life",
+    "matte",
+    "quality",
+    "rich",
+    "solo",
+    "sound",
+    "spatial"
    ]
   },
   {
@@ -947,26 +963,10 @@
   },
   {
    "source": "Amazon Best Sellers",
-   "title": "Energizer AA Batteries Alkaline Power, 32 Count Alkaline Double A Battery Pack",
-   "link": "https://www.amazon.com/dp/B09RTVD1GF",
-   "asin": "B09RTVD1GF",
-   "rank": 32,
-   "words": [
-    "alkaline",
-    "batteries",
-    "battery",
-    "count",
-    "double",
-    "energizer",
-    "power"
-   ]
-  },
-  {
-   "source": "Amazon Best Sellers",
    "title": "Bounty Quick-Size Paper Towels, White, 8 Family Triple Rolls = 27 Regular Rolls",
    "link": "https://www.amazon.com/dp/B0DQYP1L95",
    "asin": "B0DQYP1L95",
-   "rank": 33,
+   "rank": 32,
    "words": [
     "bounty",
     "family",
@@ -985,7 +985,7 @@
    "title": "Scott ComfortPlus Toilet Paper, 12 Triple Rolls, 231 Sheets per Roll, Septic-Safe, 1-Ply Toilet Tissue",
    "link": "https://www.amazon.com/dp/B07BGLT25K",
    "asin": "B07BGLT25K",
-   "rank": 34,
+   "rank": 33,
    "words": [
     "comfortplus",
     "paper",
@@ -1002,43 +1002,56 @@
   },
   {
    "source": "Amazon Best Sellers",
-   "title": "Dawn Powerwash Spray, Dish Soap, Dishwashing Liquid, Fresh, 1 Starter Kit + 3 Refills, 4x16 Fl Oz",
-   "link": "https://www.amazon.com/dp/B07YD3KQ5S",
-   "asin": "B07YD3KQ5S",
-   "rank": 35,
+   "title": "Energizer AA Batteries Alkaline Power, 32 Count Alkaline Double A Battery Pack",
+   "link": "https://www.amazon.com/dp/B09RTVD1GF",
+   "asin": "B09RTVD1GF",
+   "rank": 34,
    "words": [
-    "4x16",
-    "dawn",
-    "dish",
-    "dishwashing",
-    "fresh",
-    "liquid",
-    "powerwash",
-    "refills",
-    "soap",
-    "spray",
-    "starter"
+    "alkaline",
+    "batteries",
+    "battery",
+    "count",
+    "double",
+    "energizer",
+    "power"
    ]
   },
   {
    "source": "Amazon Best Sellers",
-   "title": "Amazon Basics 2-Ply Soft Toilet Paper, 30 Rolls (5 Packs of 6), 350 Sheets per Roll, Septic Safe, Equivalent to 185 Regu",
-   "link": "https://www.amazon.com/dp/B095CN96JS",
-   "asin": "B095CN96JS",
+   "title": "Amazon Basics AAA Long-Lasting Alkaline Batteries, 36-Count, 1.5 Volt, Reliable Performance, 10-Year Shelf Life, Emergen",
+   "link": "https://www.amazon.com/dp/B00LH3DMUO",
+   "asin": "B00LH3DMUO",
+   "rank": 35,
+   "words": [
+    "alkaline",
+    "basics",
+    "batteries",
+    "count",
+    "emergen",
+    "lasting",
+    "life",
+    "long",
+    "performance",
+    "reliable",
+    "shelf",
+    "volt",
+    "year"
+   ]
+  },
+  {
+   "source": "Amazon Best Sellers",
+   "title": "Kleenex Ultra Soft Facial Tissues, 8 Cube Boxes, 80 Tissues per Box",
+   "link": "https://www.amazon.com/dp/B0CTD36YKK",
+   "asin": "B0CTD36YKK",
    "rank": 36,
    "words": [
-    "basics",
-    "equivalent",
-    "packs",
-    "paper",
-    "regu",
-    "roll",
-    "rolls",
-    "safe",
-    "septic",
-    "sheets",
+    "boxes",
+    "cube",
+    "facial",
+    "kleenex",
     "soft",
-    "toilet"
+    "tissues",
+    "ultra"
    ]
   }
  ]
