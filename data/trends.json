@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:34+00:00",
+ "updated": "2026-12-03T02:20+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -12,47 +12,10 @@
  "signals": [
   {
    "source": "camelcamelcamel popular",
-   "title": "Google WiFi system, 3-Pack - Router Replacement for Whole Home Coverage (NLS-1304-25),White",
-   "link": "https://camelcamelcamel.com/product/B01MAW2294?active=price_amazon",
-   "asin": "B01MAW2294",
-   "rank": 1,
-   "label": "Good Deal",
-   "words": [
-    "coverage",
-    "google",
-    "home",
-    "replacement",
-    "router",
-    "system",
-    "white",
-    "whole",
-    "wifi"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "Breville BOV900BSS Smart Oven Air Fryer Pro, Brushed Stainless Steel",
-   "link": "https://camelcamelcamel.com/product/B01N5UPTZS?active=price_amazon",
-   "asin": "B01N5UPTZS",
-   "rank": 2,
-   "label": "Best Price",
-   "words": [
-    "bov900bss",
-    "breville",
-    "brushed",
-    "fryer",
-    "oven",
-    "smart",
-    "stainless",
-    "steel"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Breville BES500BSS Bambino Plus Espresso Machine, Brushed Stainless Steel",
    "link": "https://camelcamelcamel.com/product/B07JVD78TT?active=price_amazon",
    "asin": "B07JVD78TT",
-   "rank": 3,
+   "rank": 1,
    "label": "Good Deal",
    "words": [
     "bambino",
@@ -71,7 +34,7 @@
    "title": "Breville BES450BSS Bambino Espresso Machine, Brushed Stainless Steel",
    "link": "https://camelcamelcamel.com/product/B0B1JPPG2L?active=price_amazon",
    "asin": "B0B1JPPG2L",
-   "rank": 4,
+   "rank": 2,
    "label": "Best Price",
    "words": [
     "bambino",
@@ -89,8 +52,8 @@
    "title": "Sennheiser MOMENTUM 4 Wireless Headphones, ANC, 60 Hr Battery, Black",
    "link": "https://camelcamelcamel.com/product/B0B6GHW1SX?active=price_amazon",
    "asin": "B0B6GHW1SX",
-   "rank": 5,
-   "label": "Best Price",
+   "rank": 3,
+   "label": "Good Deal",
    "words": [
     "battery",
     "black",
@@ -102,10 +65,28 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "Google Fitbit Inspire 3 - Midnight Zen/Black - Small and Large Bands",
+   "link": "https://camelcamelcamel.com/product/B0B5F9SZW7?active=price_amazon",
+   "asin": "B0B5F9SZW7",
+   "rank": 4,
+   "label": "Good Deal",
+   "words": [
+    "bands",
+    "black",
+    "fitbit",
+    "google",
+    "inspire",
+    "large",
+    "midnight",
+    "small"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "Sonic Origins Plus - Nintendo Switch",
    "link": "https://camelcamelcamel.com/product/B0BZFGSY5W?active=price_amazon",
    "asin": "B0BZFGSY5W",
-   "rank": 6,
+   "rank": 5,
    "label": "Best Price",
    "words": [
     "nintendo",
@@ -113,6 +94,21 @@
     "plus",
     "sonic",
     "switch"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Final Fantasy VII Rebirth - Exclusive Amazon Edition (PS5)",
+   "link": "https://camelcamelcamel.com/product/B0CGXZQ4CD?active=price_amazon",
+   "asin": "B0CGXZQ4CD",
+   "rank": 6,
+   "label": "Best Price",
+   "words": [
+    "edition",
+    "exclusive",
+    "fantasy",
+    "final",
+    "rebirth"
    ]
   },
   {
@@ -161,10 +157,26 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "Gothic 1 Remake: Collector's Edition - Xbox Series X",
+   "link": "https://camelcamelcamel.com/product/B0D2P9DTBL?active=price_amazon",
+   "asin": "B0D2P9DTBL",
+   "rank": 10,
+   "label": "Best Price",
+   "words": [
+    "collector",
+    "edition",
+    "gothic",
+    "remake",
+    "series",
+    "xbox"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Matte Black",
    "link": "https://camelcamelcamel.com/product/B0CZPLV566?active=price_amazon",
    "asin": "B0CZPLV566",
-   "rank": 10,
+   "rank": 11,
    "label": "Good Deal",
    "words": [
     "battery",
@@ -175,19 +187,6 @@
     "life",
     "matte",
     "solo"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "DRAGON QUEST III HD-2D Remake (PS5)",
-   "link": "https://camelcamelcamel.com/product/B0D71JQXR4?active=price_amazon",
-   "asin": "B0D71JQXR4",
-   "rank": 11,
-   "label": "Best Price",
-   "words": [
-    "dragon",
-    "quest",
-    "remake"
    ]
   },
   {
@@ -208,10 +207,29 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "TCL 85 Inch QM6K Series QLED Mini LED 4K HDR Smart Google TV, 85QM6K, 144Hz",
+   "link": "https://camelcamelcamel.com/product/B0DSR9Q461?active=price_amazon",
+   "asin": "B0DSR9Q461",
+   "rank": 13,
+   "label": "Good Deal",
+   "words": [
+    "144hz",
+    "85qm6k",
+    "google",
+    "inch",
+    "mini",
+    "qled",
+    "qm6k",
+    "series",
+    "smart"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Black",
    "link": "https://camelcamelcamel.com/product/B0F3PQHWTZ?active=price_amazon",
    "asin": "B0F3PQHWTZ",
-   "rank": 13,
+   "rank": 14,
    "label": "Good Deal",
    "words": [
     "1000xm6",
@@ -226,10 +244,39 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "Apple iPad Pro 13-inch (M5): Ultra Retina XDR Display, 256GB, Landscape 12MP Front Camera/12MP Back Camera, LiDAR Scanner, Wi-Fi 7 with Apple N1, Face ID, All-Day Battery Life \u2014 Space Black",
+   "link": "https://camelcamelcamel.com/product/B0FWD1MS82?active=price_amazon",
+   "asin": "B0FWD1MS82",
+   "rank": 15,
+   "label": "Best Price",
+   "words": [
+    "12mp",
+    "256gb",
+    "apple",
+    "back",
+    "battery",
+    "black",
+    "camera",
+    "display",
+    "face",
+    "front",
+    "inch",
+    "ipad",
+    "landscape",
+    "lidar",
+    "life",
+    "retina",
+    "scanner",
+    "space",
+    "ultra"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "Samsung 27\" Odyssey OLED G6 (G61SH) QD-OLED, QHD (1440P) Gaming Monitor",
    "link": "https://camelcamelcamel.com/product/B0GDSC8K2H?active=price_amazon",
    "asin": "B0GDSC8K2H",
-   "rank": 14,
+   "rank": 16,
    "label": "Best Price",
    "words": [
     "1440p",
@@ -239,66 +286,6 @@
     "odyssey",
     "oled",
     "samsung"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "Hisense 65\" U7 Mini-LED ULED 4K UHD Best Premium Gaming HDR Smart Google TV (65U7SG, 2026 NEW) - Hi-QLED, Native 165Hz, VRR 330, HDR10+, Dolby Vision IQ\u00b7Atmos, IMAX Enhanced, Anti-Reflection, 2.1.2 Ch",
-   "link": "https://camelcamelcamel.com/product/B0GR9BLPJ8?active=price_amazon",
-   "asin": "B0GR9BLPJ8",
-   "rank": 15,
-   "label": "Good Deal",
-   "words": [
-    "165hz",
-    "65u7sg",
-    "anti",
-    "atmos",
-    "best",
-    "dolby",
-    "enhanced",
-    "gaming",
-    "google",
-    "hdr10",
-    "hisense",
-    "imax",
-    "mini",
-    "native",
-    "premium",
-    "qled",
-    "reflection",
-    "smart",
-    "uled",
-    "vision"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "Hisense 75\" U7 Mini-LED ULED 4K UHD Best Premium Gaming HDR Smart Google TV (75U7SG, 2026 NEW) - Hi-QLED, Native 165Hz, VRR 330, HDR10+, Dolby Vision IQ\u00b7Atmos, IMAX Enhanced, Anti-Reflection, 2.1.2 Ch",
-   "link": "https://camelcamelcamel.com/product/B0GR9NR9XV?active=price_amazon",
-   "asin": "B0GR9NR9XV",
-   "rank": 16,
-   "label": "Best Price",
-   "words": [
-    "165hz",
-    "75u7sg",
-    "anti",
-    "atmos",
-    "best",
-    "dolby",
-    "enhanced",
-    "gaming",
-    "google",
-    "hdr10",
-    "hisense",
-    "imax",
-    "mini",
-    "native",
-    "premium",
-    "qled",
-    "reflection",
-    "smart",
-    "uled",
-    "vision"
    ]
   },
   {
