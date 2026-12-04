@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:52+00:00",
+ "updated": "2026-12-04T04:19+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -213,21 +213,18 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "TCL 85 Inch QM6K Series QLED Mini LED 4K HDR Smart Google TV, 85QM6K, 144Hz",
-   "link": "https://camelcamelcamel.com/product/B0DSR9Q461?active=price_amazon",
-   "asin": "B0DSR9Q461",
+   "title": "AMD RYZEN 7 9800X3D 8-Core, 16-Thread Desktop Processor",
+   "link": "https://camelcamelcamel.com/product/B0DKFMSMYK?active=price_amazon",
+   "asin": "B0DKFMSMYK",
    "rank": 13,
-   "label": "Good Deal",
+   "label": "Best Price",
    "words": [
-    "144hz",
-    "85qm6k",
-    "google",
-    "inch",
-    "mini",
-    "qled",
-    "qm6k",
-    "series",
-    "smart"
+    "9800x3d",
+    "core",
+    "desktop",
+    "processor",
+    "ryzen",
+    "thread"
    ]
   },
   {
