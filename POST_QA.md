@@ -1,26 +1,17 @@
 # Post QA
 
-## post_1 (Under $15 finds): BLOCKED
-- BLOCKER: claims 33% off without a valid list price: Astercook Kitchen Scissors
-- BLOCKER: claims 46% off without a valid list price: Crayola Brush Tip Acrylic Paint Markers
+## post_1 (Under $25 finds): ok with warnings
 - WARN: name looks cut/junky: '#ad Shop here (prices can change):'
-- WARN: name looks cut/junky: 'Klein Tools RT210 GFCI and Standard AC Outlet Tester — $10.98 (list $13.98, 21% off)'
-- WARN: name looks cut/junky: 'Astercook Kitchen Scissors — $9.99 (list $14.99, 33% off)'
-- WARN: name looks cut/junky: 'Crayola Brush Tip Acrylic Paint Markers — $8.08 (list $15, 46% off)'
-## post_2 (Stocking stuffers under $20): ok with warnings
-- WARN: name looks cut/junky: '#ad Shop here (prices can change):'
-- WARN: name looks cut/junky: 'Fisher-Price Little People My Mario 6-Piece Character Figure Set — $13.19 (list $21.99, 40% off)'
-- WARN: name looks cut/junky: 'Wiha 26197 Mini Precision Screwdriver Set — $19.99 (list $29.98, 33% off)'
-- WARN: name looks cut/junky: 'LEGO Snowman Ornaments 40812 — $9.09 (list $12.99, 30% off)'
-## post_3 (Tech under $100): ok with warnings
-- WARN: name looks cut/junky: '#ad Shop here (prices can change):'
-- WARN: name looks cut/junky: 'Govee Smart Plug Outlet Extender — $28 (list $49.99, 44% off)'
-- WARN: name looks cut/junky: 'Anker eufy eufy Security 2.5K Window Cam E10 — $59.99 (list $79.99, 25% off)'
-- WARN: name looks cut/junky: 'UGREEN Nexode Air 65W USB C GaN Charger for iPhone 18 — $23.99 (list $39.99, 40% off)'
+- WARN: name looks cut/junky: 'Razer DeathAdder Essential Gaming Mouse: 6400 DPI Optical Sensor — $13.79 (list $29.99, 54% off)'
+- WARN: name looks cut/junky: 'Under Armour Storm Fleece Gloves — $15.18 (list $40.00, 62% off)'
+- WARN: name looks cut/junky: 'ValueMax Rotary Tool Kit — $18.99 (list $25.99, 27% off)'
 ## post_single (Mom's pick): ok with warnings
 - WARN: name looks cut/junky: '#ad Shop here (prices can change):'
-## post_q1 (Quick deal: 44% OFF): BLOCKED
-- BLOCKER: claims 44% off without a valid list price: DURACELL Coppertop AAA Alkaline Batterie
+## post_q1 (Quick deal: 44% OFF): ok with warnings
 - WARN: name looks cut/junky: '#ad Shop here (prices can change):'
-## post_q2 (Quick deal: 38% OFF): ok with warnings
+## post_q2 (Quick deal: 15% OFF): ok with warnings
+- WARN: name looks cut/junky: '#ad Shop here (prices can change):'
+## post_q3 (Quick deal: 45% OFF): ok with warnings
+- WARN: name looks cut/junky: '#ad Shop here (prices can change):'
+## post_q4 (Quick deal: 40% OFF): ok with warnings
 - WARN: name looks cut/junky: '#ad Shop here (prices can change):'
