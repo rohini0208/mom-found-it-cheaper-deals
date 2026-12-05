@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-05T07:48+00:00",
+ "updated": "2026-12-05T18:01+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
-  "Shut Up And Take My Money (Reddit)": "error: HTTP Error 429: Too Many Requests",
+  "Shut Up And Take My Money (Reddit)": "error: HTTP Error 404: Not Found",
   "camelcamelcamel popular": 20,
   "camelcamelcamel top price drops": "error: HTTP Error 404: Not Found",
   "YouTube Shorts": "no data (add YT_API_KEY)",
@@ -12,29 +12,10 @@
  "signals": [
   {
    "source": "camelcamelcamel popular",
-   "title": "Breville BES500BSS Bambino Plus Espresso Machine, Brushed Stainless Steel",
-   "link": "https://camelcamelcamel.com/product/B07JVD78TT?active=price_amazon",
-   "asin": "B07JVD78TT",
-   "rank": 1,
-   "label": "Good Deal",
-   "words": [
-    "bambino",
-    "bes500bss",
-    "breville",
-    "brushed",
-    "espresso",
-    "machine",
-    "plus",
-    "stainless",
-    "steel"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Breville BES450BSS Bambino Espresso Machine, Brushed Stainless Steel",
    "link": "https://camelcamelcamel.com/product/B0B1JPPG2L?active=price_amazon",
    "asin": "B0B1JPPG2L",
-   "rank": 2,
+   "rank": 1,
    "label": "Best Price",
    "words": [
     "bambino",
@@ -52,7 +33,7 @@
    "title": "Sennheiser MOMENTUM 4 Wireless Headphones, ANC, 60 Hr Battery, Black",
    "link": "https://camelcamelcamel.com/product/B0B6GHW1SX?active=price_amazon",
    "asin": "B0B6GHW1SX",
-   "rank": 3,
+   "rank": 2,
    "label": "Good Deal",
    "words": [
     "battery",
@@ -68,7 +49,7 @@
    "title": "Sonic Origins Plus - Nintendo Switch",
    "link": "https://camelcamelcamel.com/product/B0BZFGSY5W?active=price_amazon",
    "asin": "B0BZFGSY5W",
-   "rank": 4,
+   "rank": 3,
    "label": "Best Price",
    "words": [
     "nintendo",
@@ -83,7 +64,7 @@
    "title": "Final Fantasy VII Rebirth - Exclusive Amazon Edition (PS5)",
    "link": "https://camelcamelcamel.com/product/B0CGXZQ4CD?active=price_amazon",
    "asin": "B0CGXZQ4CD",
-   "rank": 5,
+   "rank": 4,
    "label": "Best Price",
    "words": [
     "edition",
@@ -98,7 +79,7 @@
    "title": "Unicorn Overlord - PlayStation 5",
    "link": "https://camelcamelcamel.com/product/B0CJ4KF5J7?active=price_amazon",
    "asin": "B0CJ4KF5J7",
-   "rank": 6,
+   "rank": 5,
    "label": "Best Price",
    "words": [
     "overlord",
@@ -111,7 +92,7 @@
    "title": "Garmin v\u00edvoactive\u00ae 5, Health & Fitness GPS Smartwatch, 42mm, Black",
    "link": "https://camelcamelcamel.com/product/B0CG6NR413?active=price_amazon",
    "asin": "B0CG6NR413",
-   "rank": 7,
+   "rank": 6,
    "label": "Good Deal",
    "words": [
     "42mm",
@@ -128,7 +109,7 @@
    "title": "Ninja Air Fryer Pro, 5 Qt, 4-in-1, Grey, AF141",
    "link": "https://camelcamelcamel.com/product/B0CSZ7WBYW?active=price_amazon",
    "asin": "B0CSZ7WBYW",
-   "rank": 8,
+   "rank": 7,
    "label": "Best Price",
    "words": [
     "af141",
@@ -142,7 +123,7 @@
    "title": "Gothic 1 Remake: Collector's Edition - Xbox Series X",
    "link": "https://camelcamelcamel.com/product/B0D2P9DTBL?active=price_amazon",
    "asin": "B0D2P9DTBL",
-   "rank": 9,
+   "rank": 8,
    "label": "Best Price",
    "words": [
     "collector",
@@ -158,7 +139,7 @@
    "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Matte Black",
    "link": "https://camelcamelcamel.com/product/B0CZPLV566?active=price_amazon",
    "asin": "B0CZPLV566",
-   "rank": 10,
+   "rank": 9,
    "label": "Good Deal",
    "words": [
     "battery",
@@ -176,7 +157,7 @@
    "title": "DRAGON QUEST III HD-2D Remake (PS5)",
    "link": "https://camelcamelcamel.com/product/B0D71JQXR4?active=price_amazon",
    "asin": "B0D71JQXR4",
-   "rank": 11,
+   "rank": 10,
    "label": "Best Price",
    "words": [
     "dragon",
@@ -186,37 +167,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Asmodee The Lord of The Rings: Duel for Middle-Earth Board Game - Epic Strategy Game of Power and Conquest for Kids and Adults, Ages 10+, 2 Players, 30 Minute Playtime",
-   "link": "https://camelcamelcamel.com/product/B0DFF3V1Q7?active=price_amazon",
-   "asin": "B0DFF3V1Q7",
-   "rank": 12,
-   "label": "Best Price",
-   "words": [
-    "adults",
-    "ages",
-    "asmodee",
-    "board",
-    "conquest",
-    "duel",
-    "earth",
-    "epic",
-    "game",
-    "lord",
-    "middle",
-    "minute",
-    "players",
-    "playtime",
-    "power",
-    "rings",
-    "strategy"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "AMD RYZEN 7 9800X3D 8-Core, 16-Thread Desktop Processor",
    "link": "https://camelcamelcamel.com/product/B0DKFMSMYK?active=price_amazon",
    "asin": "B0DKFMSMYK",
-   "rank": 13,
+   "rank": 11,
    "label": "Good Deal",
    "words": [
     "9800x3d",
@@ -229,39 +183,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Alienware 34 240Hz QD-OLED Curved Gaming Monitor - AW3425DW - 34.2-inch WQHD (3440 x 1440) 0.03ms Display, 1800R Curve, AMD FreeSync Premium Pro, VESA AdaptiveSync, DisplayHDR TrueBlack 400",
-   "link": "https://camelcamelcamel.com/product/B0F6724X5N?active=price_amazon",
-   "asin": "B0F6724X5N",
-   "rank": 14,
-   "label": "Best Price",
-   "words": [
-    "03ms",
-    "1800r",
-    "240hz",
-    "adaptivesync",
-    "alienware",
-    "aw3425dw",
-    "curve",
-    "curved",
-    "display",
-    "displayhdr",
-    "freesync",
-    "gaming",
-    "inch",
-    "monitor",
-    "oled",
-    "premium",
-    "trueblack",
-    "vesa",
-    "wqhd"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Black",
    "link": "https://camelcamelcamel.com/product/B0F3PQHWTZ?active=price_amazon",
    "asin": "B0F3PQHWTZ",
-   "rank": 15,
+   "rank": 12,
    "label": "Good Deal",
    "words": [
     "1000xm6",
@@ -279,7 +204,7 @@
    "title": "Bose SoundLink Plus Portable Bluetooth Speaker, Wireless Outdoor Speaker, Up to 20 Hours Battery Life, Waterproof and Dustproof, Black",
    "link": "https://camelcamelcamel.com/product/B0F7HVC62G?active=price_amazon",
    "asin": "B0F7HVC62G",
-   "rank": 16,
+   "rank": 13,
    "label": "Best Price",
    "words": [
     "battery",
@@ -303,7 +228,7 @@
    "title": "EXIT: The Game - Adventures on Catan | Escape Game",
    "link": "https://camelcamelcamel.com/product/B0DSCN12B7?active=price_amazon",
    "asin": "B0DSCN12B7",
-   "rank": 17,
+   "rank": 14,
    "label": "Best Price",
    "words": [
     "adventures",
@@ -315,10 +240,28 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "Sony 65 Inch BRAVIA XR8B OLED 4K HDR Smart Google TV (K-65XR8B)",
+   "link": "https://camelcamelcamel.com/product/B0FHXY8DW4?active=price_amazon",
+   "asin": "B0FHXY8DW4",
+   "rank": 15,
+   "label": "Best Price",
+   "words": [
+    "65xr8b",
+    "bravia",
+    "google",
+    "inch",
+    "oled",
+    "smart",
+    "sony",
+    "xr8b"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "Pok\u00e9mon Pokopia - Nintendo Switch 2",
    "link": "https://camelcamelcamel.com/product/B0G1VH7HZ1?active=price_amazon",
    "asin": "B0G1VH7HZ1",
-   "rank": 18,
+   "rank": 16,
    "label": "Best Price",
    "words": [
     "nintendo",
@@ -328,10 +271,28 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "TCL 27P3A 27-inch QHD 260Hz QD-Mini LED Gaming Monitor 1440p HDR1000 (2026)",
+   "link": "https://camelcamelcamel.com/product/B0H34TTLRP?active=price_amazon",
+   "asin": "B0H34TTLRP",
+   "rank": 17,
+   "label": "Best Price",
+   "words": [
+    "1440p",
+    "260hz",
+    "27p3a",
+    "gaming",
+    "hdr1000",
+    "inch",
+    "mini",
+    "monitor"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "JBL Tune 530BT (2026) \u2013 Wireless On-Ear Bluetooth Headphones (Blue)",
    "link": "https://camelcamelcamel.com/product/B0GHY652MM?active=price_amazon",
    "asin": "B0GHY652MM",
-   "rank": 19,
+   "rank": 18,
    "label": "Best Price",
    "words": [
     "530bt",
@@ -340,6 +301,22 @@
     "headphones",
     "tune",
     "wireless"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "XBOX Series X | X25 Special Edition Gaming Console | 1TB SSD",
+   "link": "https://camelcamelcamel.com/product/B0HFM9NTC1?active=price_amazon",
+   "asin": "B0HFM9NTC1",
+   "rank": 19,
+   "label": "Best Price",
+   "words": [
+    "console",
+    "edition",
+    "gaming",
+    "series",
+    "special",
+    "xbox"
    ]
   },
   {
