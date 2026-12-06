@@ -1,5 +1,5 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "posts": [],
  "captions": {},
  "videos": [],
@@ -7,12 +7,12 @@
  "engagement": [
   {
    "type": "poll",
-   "text": "Where do you shop most?",
+   "text": "What's your Black Friday budget this year?",
    "options": [
-    "Amazon",
-    "Walmart",
-    "Target",
-    "Costco"
+    "Under $50",
+    "$50-150",
+    "$150-300",
+    "No limit, help me"
    ]
   },
   {
@@ -24,5 +24,10 @@
    "text": "#ad New here? Every deal on https://momfounditcheaper.com/ is checked against Amazon before it's posted. Save the page and tell me what you want found cheaper. As an Amazon Associate I earn from qualifying purchases."
   }
  ],
- "tier_posts": []
+ "tier_posts": [
+  {
+   "tier": "Under $10",
+   "text": "#ad Under $10 finds today (each one checked against Amazon before posting; prices can change):\n1. Astercook Kitchen Scissors \u2014 $9.99\n2. OREO Rudolph Red Creme Chocolate Sandwich Holiday Cookies \u2014 $3.97\n3. Reusable Beeswax Wraps For Foods \u2014 $9.99\n\nAll of them, with links: https://momfounditcheaper.com/#under-10\nAs an Amazon Associate I earn from qualifying purchases."
+  }
+ ]
 }
