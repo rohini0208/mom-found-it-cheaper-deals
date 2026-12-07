@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T17:54+00:00",
+ "updated": "2026-12-07T00:15+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -111,25 +111,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Final Fantasy VII Rebirth - Exclusive Amazon Edition (PS5)",
-   "link": "https://camelcamelcamel.com/product/B0CGXZQ4CD?active=price_amazon",
-   "asin": "B0CGXZQ4CD",
-   "rank": 7,
-   "label": "Best Price",
-   "words": [
-    "edition",
-    "exclusive",
-    "fantasy",
-    "final",
-    "rebirth"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Garmin v\u00edvoactive\u00ae 5, Health & Fitness GPS Smartwatch, 42mm, Black",
    "link": "https://camelcamelcamel.com/product/B0CG6NR413?active=price_amazon",
    "asin": "B0CG6NR413",
-   "rank": 8,
+   "rank": 7,
    "label": "Good Deal",
    "words": [
     "42mm",
@@ -146,7 +131,7 @@
    "title": "Ninja Air Fryer Pro, 5 Qt, 4-in-1, Grey, AF141",
    "link": "https://camelcamelcamel.com/product/B0CSZ7WBYW?active=price_amazon",
    "asin": "B0CSZ7WBYW",
-   "rank": 9,
+   "rank": 8,
    "label": "Best Price",
    "words": [
     "af141",
@@ -160,7 +145,7 @@
    "title": "AMD RYZEN 7 9800X3D 8-Core, 16-Thread Desktop Processor",
    "link": "https://camelcamelcamel.com/product/B0DKFMSMYK?active=price_amazon",
    "asin": "B0DKFMSMYK",
-   "rank": 10,
+   "rank": 9,
    "label": "Good Deal",
    "words": [
     "9800x3d",
@@ -176,7 +161,7 @@
    "title": "Klein Tools 32516HD KNECT 16-in-1 Impact-Rated Hybrid Screwdriver",
    "link": "https://camelcamelcamel.com/product/B0DK2H7G5G?active=price_amazon",
    "asin": "B0DK2H7G5G",
-   "rank": 11,
+   "rank": 10,
    "label": "Best Price",
    "words": [
     "32516hd",
@@ -194,7 +179,7 @@
    "title": "Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Black",
    "link": "https://camelcamelcamel.com/product/B0F3PQHWTZ?active=price_amazon",
    "asin": "B0F3PQHWTZ",
-   "rank": 12,
+   "rank": 11,
    "label": "Best Price",
    "words": [
     "1000xm6",
@@ -204,6 +189,23 @@
     "headphones",
     "noise",
     "sony",
+    "wireless"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation",
+   "link": "https://camelcamelcamel.com/product/B0FQFB8FMG?active=price_amazon",
+   "asin": "B0FQFB8FMG",
+   "rank": 12,
+   "label": "Best Price",
+   "words": [
+    "active",
+    "airpods",
+    "apple",
+    "cancellation",
+    "earbuds",
+    "noise",
     "wireless"
    ]
   },
@@ -329,18 +331,17 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "XBOX Series X | X25 Special Edition Gaming Console | 1TB SSD",
-   "link": "https://camelcamelcamel.com/product/B0HFM9NTC1?active=price_amazon",
-   "asin": "B0HFM9NTC1",
+   "title": "Apple Watch Series 12 GPS 42mm Smartwatch",
+   "link": "https://camelcamelcamel.com/product/B0HJ9YNRW7?active=price_amazon",
+   "asin": "B0HJ9YNRW7",
    "rank": 19,
    "label": "Best Price",
    "words": [
-    "console",
-    "edition",
-    "gaming",
+    "42mm",
+    "apple",
     "series",
-    "special",
-    "xbox"
+    "smartwatch",
+    "watch"
    ]
   },
   {
