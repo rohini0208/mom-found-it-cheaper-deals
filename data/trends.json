@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:15+00:00",
+ "updated": "2026-12-07T08:24+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -331,17 +331,18 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Apple Watch Series 12 GPS 42mm Smartwatch",
-   "link": "https://camelcamelcamel.com/product/B0HJ9YNRW7?active=price_amazon",
-   "asin": "B0HJ9YNRW7",
+   "title": "XBOX Series X | X25 Special Edition Gaming Console | 1TB SSD",
+   "link": "https://camelcamelcamel.com/product/B0HFM9NTC1?active=price_amazon",
+   "asin": "B0HFM9NTC1",
    "rank": 19,
    "label": "Best Price",
    "words": [
-    "42mm",
-    "apple",
+    "console",
+    "edition",
+    "gaming",
     "series",
-    "smartwatch",
-    "watch"
+    "special",
+    "xbox"
    ]
   },
   {
