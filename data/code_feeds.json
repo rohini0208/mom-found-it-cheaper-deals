@@ -1,7 +1,7 @@
 {
  "Hip2Save": {
-  "items": 36,
-  "with_code_or_coupon": 26
+  "items": 40,
+  "with_code_or_coupon": 19
  },
  "Fabulessly Frugal": {
   "items": 100,
@@ -9,11 +9,11 @@
  },
  "Koupon Karen": {
   "items": 50,
-  "with_code_or_coupon": 37
+  "with_code_or_coupon": 38
  },
  "The Freebie Guy": {
   "items": 40,
-  "with_code_or_coupon": 14
+  "with_code_or_coupon": 10
  },
  "Passionate Penny Pincher": {
   "items": 60,
@@ -21,7 +21,7 @@
  },
  "9to5Toys": {
   "items": 50,
-  "with_code_or_coupon": 1
+  "with_code_or_coupon": 2
  },
- "_matched_deals": 16
+ "_matched_deals": 13
 }
