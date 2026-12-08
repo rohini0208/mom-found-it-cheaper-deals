@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:54+00:00",
+ "updated": "2026-12-08T10:57+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -32,10 +32,26 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "DEWALT 12-inch Double Bevel Miter Saw (DWS780)",
+   "link": "https://camelcamelcamel.com/product/B00540JS7C?active=price_amazon",
+   "asin": "B00540JS7C",
+   "rank": 2,
+   "label": "Good Deal",
+   "words": [
+    "bevel",
+    "dewalt",
+    "double",
+    "dws780",
+    "inch",
+    "miter"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "TRENDnet SFP Dual Wavelength Single-Mode LC Module 1310/1550,Version v4.0R, Compatible with Standard SFP Slots, Up to 40 Km (24.9 Miles), Lifetime Protection, TEG-MGBS40D3",
    "link": "https://camelcamelcamel.com/TRENDnet-Wavelength-Single-Mode-Compatible-TEG-MGBS40D3/product/B00960M1J8?active=price_amazon",
    "asin": "B00960M1J8",
-   "rank": 2,
+   "rank": 3,
    "label": "Best Price",
    "words": [
     "compatible",
@@ -56,10 +72,29 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "Breville BES500BSS Bambino Plus Espresso Machine, Brushed Stainless Steel",
+   "link": "https://camelcamelcamel.com/product/B07JVD78TT?active=price_amazon",
+   "asin": "B07JVD78TT",
+   "rank": 4,
+   "label": "Good Deal",
+   "words": [
+    "bambino",
+    "bes500bss",
+    "breville",
+    "brushed",
+    "espresso",
+    "machine",
+    "plus",
+    "stainless",
+    "steel"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "Kipling Women's Tally Minibag, Lightweight Crossbody Mini Bag, Nylon Phone Bag",
    "link": "https://camelcamelcamel.com/product/B083CF44VC?active=price_amazon",
    "asin": "B083CF44VC",
-   "rank": 3,
+   "rank": 5,
    "label": "Best Price",
    "words": [
     "crossbody",
@@ -77,7 +112,7 @@
    "title": "Lush Decor Rosalie Shower Curtain, 72\" x 72\", Blue",
    "link": "https://camelcamelcamel.com/product/B08LY7VHLZ?active=price_amazon",
    "asin": "B08LY7VHLZ",
-   "rank": 4,
+   "rank": 6,
    "label": "Best Price",
    "words": [
     "blue",
@@ -90,10 +125,22 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "Shangri-La Frontier 1",
+   "link": "https://camelcamelcamel.com/product/1646514823?active=price_amazon",
+   "asin": "1646514823",
+   "rank": 7,
+   "label": "Best Price",
+   "words": [
+    "frontier",
+    "shangri"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "Breville BES450BSS Bambino Espresso Machine, Brushed Stainless Steel",
    "link": "https://camelcamelcamel.com/product/B0B1JPPG2L?active=price_amazon",
    "asin": "B0B1JPPG2L",
-   "rank": 5,
+   "rank": 8,
    "label": "Best Price",
    "words": [
     "bambino",
@@ -108,31 +155,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Lush Decor Boho Pom Pom Tassel Linen Textured Window Curtain Panel, Single 52\" W x 95\" L Off White -",
-   "link": "https://camelcamelcamel.com/product/B09K2M1L2T?active=price_amazon",
-   "asin": "B09K2M1L2T",
-   "rank": 6,
-   "label": "Best Price",
-   "words": [
-    "boho",
-    "curtain",
-    "decor",
-    "linen",
-    "lush",
-    "panel",
-    "single",
-    "tassel",
-    "textured",
-    "white",
-    "window"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Sennheiser MOMENTUM 4 Wireless Headphones, ANC, 60 Hr Battery, Black",
    "link": "https://camelcamelcamel.com/product/B0B6GHW1SX?active=price_amazon",
    "asin": "B0B6GHW1SX",
-   "rank": 7,
+   "rank": 9,
    "label": "Good Deal",
    "words": [
     "battery",
@@ -148,7 +174,7 @@
    "title": "Craftsman 262-Piece Mechanic Tool Set with 3-Drawer VERSASTACK Box, SAE and Metric Socket Set, Car and Motorcycle Tool Kit with Combination Wrenches and Spark Plug Sockets, 90-Tooth (CMMT45309)",
    "link": "https://camelcamelcamel.com/product/B0CNKXHGZT?active=price_amazon",
    "asin": "B0CNKXHGZT",
-   "rank": 8,
+   "rank": 10,
    "label": "Best Price",
    "words": [
     "cmmt45309",
@@ -170,18 +196,20 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "AMD RYZEN 7 9800X3D 8-Core, 16-Thread Desktop Processor",
-   "link": "https://camelcamelcamel.com/product/B0DKFMSMYK?active=price_amazon",
-   "asin": "B0DKFMSMYK",
-   "rank": 9,
-   "label": "Good Deal",
+   "title": "Klein Tools 32516HD KNECT 16-in-1 Impact-Rated Hybrid Screwdriver",
+   "link": "https://camelcamelcamel.com/product/B0DK2H7G5G?active=price_amazon",
+   "asin": "B0DK2H7G5G",
+   "rank": 11,
+   "label": "Best Price",
    "words": [
-    "9800x3d",
-    "core",
-    "desktop",
-    "processor",
-    "ryzen",
-    "thread"
+    "32516hd",
+    "hybrid",
+    "impact",
+    "klein",
+    "knect",
+    "rated",
+    "screwdriver",
+    "tools"
    ]
   },
   {
@@ -189,7 +217,7 @@
    "title": "Amazon Echo Show 15, Full HD 15.6\" kitchen hub for home organization, with built-in Fire TV, Designed for Alexa+",
    "link": "https://camelcamelcamel.com/product/B0C5DPSW5Y?active=price_amazon",
    "asin": "B0C5DPSW5Y",
-   "rank": 10,
+   "rank": 12,
    "label": "Best Price",
    "words": [
     "alexa",
@@ -209,7 +237,7 @@
    "title": "Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Black",
    "link": "https://camelcamelcamel.com/product/B0F3PQHWTZ?active=price_amazon",
    "asin": "B0F3PQHWTZ",
-   "rank": 11,
+   "rank": 13,
    "label": "Good Deal",
    "words": [
     "1000xm6",
@@ -227,7 +255,7 @@
    "title": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation",
    "link": "https://camelcamelcamel.com/product/B0FQFB8FMG?active=price_amazon",
    "asin": "B0FQFB8FMG",
-   "rank": 12,
+   "rank": 14,
    "label": "Best Price",
    "words": [
     "active",
@@ -244,7 +272,7 @@
    "title": "Amazon Echo Dot Max (newest model), Alexa speaker with room-filling sound and nearly 2x bass, Great for living rooms and medium-sized spaces, Designed for Alexa+, Graphite",
    "link": "https://camelcamelcamel.com/product/B0D6SX8VLQ?active=price_amazon",
    "asin": "B0D6SX8VLQ",
-   "rank": 13,
+   "rank": 15,
    "label": "Best Price",
    "words": [
     "alexa",
@@ -272,7 +300,7 @@
    "title": "Amazon Echo Show 11 (newest model), Vibrant Full-HD 11\" display with more viewing area and spatial audio, Designed for Alexa+, Graphite",
    "link": "https://camelcamelcamel.com/product/B0DC91H3JK?active=price_amazon",
    "asin": "B0DC91H3JK",
-   "rank": 14,
+   "rank": 16,
    "label": "Good Deal",
    "words": [
     "alexa",
@@ -297,7 +325,7 @@
    "title": "Amazon Echo Show 8 (newest model), Vibrant HD 8.7\" display with spatial audio, Designed for Alexa+, Graphite",
    "link": "https://camelcamelcamel.com/product/B0DC8ZMR1P?active=price_amazon",
    "asin": "B0DC8ZMR1P",
-   "rank": 15,
+   "rank": 17,
    "label": "Best Price",
    "words": [
     "alexa",
@@ -318,7 +346,7 @@
    "title": "Pok\u00e9mon Pokopia - Nintendo Switch 2",
    "link": "https://camelcamelcamel.com/product/B0G1VH7HZ1?active=price_amazon",
    "asin": "B0G1VH7HZ1",
-   "rank": 16,
+   "rank": 18,
    "label": "Best Price",
    "words": [
     "nintendo",
@@ -331,7 +359,7 @@
    "title": "LEGO Star Wars Gingerbread AT-AT Walker 40806",
    "link": "https://camelcamelcamel.com/product/B0G2STSGW3?active=price_amazon",
    "asin": "B0G2STSGW3",
-   "rank": 17,
+   "rank": 19,
    "label": "Best Price",
    "words": [
     "gingerbread",
@@ -339,37 +367,6 @@
     "star",
     "walker",
     "wars"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "Google Fitbit Air - Screenless Activity Tracker, Obsidian",
-   "link": "https://camelcamelcamel.com/product/B0GTMTZF3V?active=price_amazon",
-   "asin": "B0GTMTZF3V",
-   "rank": 18,
-   "label": "Good Deal",
-   "words": [
-    "activity",
-    "fitbit",
-    "google",
-    "obsidian",
-    "screenless",
-    "tracker"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "Apple Watch Series 12 GPS 42mm Smartwatch",
-   "link": "https://camelcamelcamel.com/product/B0HJ9YNRW7?active=price_amazon",
-   "asin": "B0HJ9YNRW7",
-   "rank": 19,
-   "label": "Best Price",
-   "words": [
-    "42mm",
-    "apple",
-    "series",
-    "smartwatch",
-    "watch"
    ]
   },
   {
