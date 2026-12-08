@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:57+00:00",
+ "updated": "2026-12-08T23:34+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -72,29 +72,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Breville BES500BSS Bambino Plus Espresso Machine, Brushed Stainless Steel",
-   "link": "https://camelcamelcamel.com/product/B07JVD78TT?active=price_amazon",
-   "asin": "B07JVD78TT",
-   "rank": 4,
-   "label": "Good Deal",
-   "words": [
-    "bambino",
-    "bes500bss",
-    "breville",
-    "brushed",
-    "espresso",
-    "machine",
-    "plus",
-    "stainless",
-    "steel"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Kipling Women's Tally Minibag, Lightweight Crossbody Mini Bag, Nylon Phone Bag",
    "link": "https://camelcamelcamel.com/product/B083CF44VC?active=price_amazon",
    "asin": "B083CF44VC",
-   "rank": 5,
+   "rank": 4,
    "label": "Best Price",
    "words": [
     "crossbody",
@@ -112,7 +93,7 @@
    "title": "Lush Decor Rosalie Shower Curtain, 72\" x 72\", Blue",
    "link": "https://camelcamelcamel.com/product/B08LY7VHLZ?active=price_amazon",
    "asin": "B08LY7VHLZ",
-   "rank": 6,
+   "rank": 5,
    "label": "Best Price",
    "words": [
     "blue",
@@ -128,7 +109,7 @@
    "title": "Shangri-La Frontier 1",
    "link": "https://camelcamelcamel.com/product/1646514823?active=price_amazon",
    "asin": "1646514823",
-   "rank": 7,
+   "rank": 6,
    "label": "Best Price",
    "words": [
     "frontier",
@@ -140,7 +121,7 @@
    "title": "Breville BES450BSS Bambino Espresso Machine, Brushed Stainless Steel",
    "link": "https://camelcamelcamel.com/product/B0B1JPPG2L?active=price_amazon",
    "asin": "B0B1JPPG2L",
-   "rank": 8,
+   "rank": 7,
    "label": "Best Price",
    "words": [
     "bambino",
@@ -158,7 +139,7 @@
    "title": "Sennheiser MOMENTUM 4 Wireless Headphones, ANC, 60 Hr Battery, Black",
    "link": "https://camelcamelcamel.com/product/B0B6GHW1SX?active=price_amazon",
    "asin": "B0B6GHW1SX",
-   "rank": 9,
+   "rank": 8,
    "label": "Good Deal",
    "words": [
     "battery",
@@ -171,65 +152,19 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Craftsman 262-Piece Mechanic Tool Set with 3-Drawer VERSASTACK Box, SAE and Metric Socket Set, Car and Motorcycle Tool Kit with Combination Wrenches and Spark Plug Sockets, 90-Tooth (CMMT45309)",
-   "link": "https://camelcamelcamel.com/product/B0CNKXHGZT?active=price_amazon",
-   "asin": "B0CNKXHGZT",
-   "rank": 10,
+   "title": "Apple Magic Mouse - White Multi-Touch Surface \u200b\u200b\u200b\u200b\u200b\u200b\u200b",
+   "link": "https://camelcamelcamel.com/product/B0DL72PK1P?active=price_amazon",
+   "asin": "B0DL72PK1P",
+   "rank": 9,
    "label": "Best Price",
    "words": [
-    "cmmt45309",
-    "combination",
-    "craftsman",
-    "drawer",
-    "mechanic",
-    "metric",
-    "motorcycle",
-    "plug",
-    "socket",
-    "sockets",
-    "spark",
-    "tool",
-    "tooth",
-    "versastack",
-    "wrenches"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "Klein Tools 32516HD KNECT 16-in-1 Impact-Rated Hybrid Screwdriver",
-   "link": "https://camelcamelcamel.com/product/B0DK2H7G5G?active=price_amazon",
-   "asin": "B0DK2H7G5G",
-   "rank": 11,
-   "label": "Best Price",
-   "words": [
-    "32516hd",
-    "hybrid",
-    "impact",
-    "klein",
-    "knect",
-    "rated",
-    "screwdriver",
-    "tools"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "Amazon Echo Show 15, Full HD 15.6\" kitchen hub for home organization, with built-in Fire TV, Designed for Alexa+",
-   "link": "https://camelcamelcamel.com/product/B0C5DPSW5Y?active=price_amazon",
-   "asin": "B0C5DPSW5Y",
-   "rank": 12,
-   "label": "Best Price",
-   "words": [
-    "alexa",
-    "built",
-    "designed",
-    "echo",
-    "fire",
-    "full",
-    "home",
-    "kitchen",
-    "organization",
-    "show"
+    "apple",
+    "magic",
+    "mouse",
+    "multi",
+    "surface",
+    "touch",
+    "white"
    ]
   },
   {
@@ -237,7 +172,7 @@
    "title": "Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Black",
    "link": "https://camelcamelcamel.com/product/B0F3PQHWTZ?active=price_amazon",
    "asin": "B0F3PQHWTZ",
-   "rank": 13,
+   "rank": 10,
    "label": "Good Deal",
    "words": [
     "1000xm6",
@@ -255,7 +190,7 @@
    "title": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation",
    "link": "https://camelcamelcamel.com/product/B0FQFB8FMG?active=price_amazon",
    "asin": "B0FQFB8FMG",
-   "rank": 14,
+   "rank": 11,
    "label": "Best Price",
    "words": [
     "active",
@@ -272,7 +207,7 @@
    "title": "Amazon Echo Dot Max (newest model), Alexa speaker with room-filling sound and nearly 2x bass, Great for living rooms and medium-sized spaces, Designed for Alexa+, Graphite",
    "link": "https://camelcamelcamel.com/product/B0D6SX8VLQ?active=price_amazon",
    "asin": "B0D6SX8VLQ",
-   "rank": 15,
+   "rank": 12,
    "label": "Best Price",
    "words": [
     "alexa",
@@ -297,35 +232,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Amazon Echo Show 11 (newest model), Vibrant Full-HD 11\" display with more viewing area and spatial audio, Designed for Alexa+, Graphite",
-   "link": "https://camelcamelcamel.com/product/B0DC91H3JK?active=price_amazon",
-   "asin": "B0DC91H3JK",
-   "rank": 16,
-   "label": "Good Deal",
-   "words": [
-    "alexa",
-    "area",
-    "audio",
-    "designed",
-    "display",
-    "echo",
-    "full",
-    "graphite",
-    "model",
-    "more",
-    "newest",
-    "show",
-    "spatial",
-    "vibrant",
-    "viewing"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Amazon Echo Show 8 (newest model), Vibrant HD 8.7\" display with spatial audio, Designed for Alexa+, Graphite",
    "link": "https://camelcamelcamel.com/product/B0DC8ZMR1P?active=price_amazon",
    "asin": "B0DC8ZMR1P",
-   "rank": 17,
+   "rank": 13,
    "label": "Best Price",
    "words": [
     "alexa",
@@ -346,7 +256,7 @@
    "title": "Pok\u00e9mon Pokopia - Nintendo Switch 2",
    "link": "https://camelcamelcamel.com/product/B0G1VH7HZ1?active=price_amazon",
    "asin": "B0G1VH7HZ1",
-   "rank": 18,
+   "rank": 14,
    "label": "Best Price",
    "words": [
     "nintendo",
@@ -359,7 +269,7 @@
    "title": "LEGO Star Wars Gingerbread AT-AT Walker 40806",
    "link": "https://camelcamelcamel.com/product/B0G2STSGW3?active=price_amazon",
    "asin": "B0G2STSGW3",
-   "rank": 19,
+   "rank": 15,
    "label": "Best Price",
    "words": [
     "gingerbread",
@@ -371,10 +281,44 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "Sony WF-1000XM6 The Best Noise Cancelling Wireless Earbuds, Black",
+   "link": "https://camelcamelcamel.com/product/B0G6HLWS6Q?active=price_amazon",
+   "asin": "B0G6HLWS6Q",
+   "rank": 16,
+   "label": "Best Price",
+   "words": [
+    "1000xm6",
+    "best",
+    "black",
+    "cancelling",
+    "earbuds",
+    "noise",
+    "sony",
+    "wireless"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "XBOX Series X | X25 Special Edition Gaming Console | 1TB SSD",
+   "link": "https://camelcamelcamel.com/product/B0HFM9NTC1?active=price_amazon",
+   "asin": "B0HFM9NTC1",
+   "rank": 17,
+   "label": "Best Price",
+   "words": [
+    "console",
+    "edition",
+    "gaming",
+    "series",
+    "special",
+    "xbox"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "Apple AirPods 5 Wireless Earbuds with Active Noise Cancellation",
    "link": "https://camelcamelcamel.com/product/B0HJB69GJL?active=price_amazon",
    "asin": "B0HJB69GJL",
-   "rank": 20,
+   "rank": 18,
    "label": "Best Price",
    "words": [
     "active",
@@ -382,6 +326,39 @@
     "apple",
     "cancellation",
     "earbuds",
+    "noise",
+    "wireless"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Apple Watch Series 12 GPS 42mm Smartwatch",
+   "link": "https://camelcamelcamel.com/product/B0HJBCX8VS?active=price_amazon",
+   "asin": "B0HJBCX8VS",
+   "rank": 19,
+   "label": "Best Price",
+   "words": [
+    "42mm",
+    "apple",
+    "series",
+    "smartwatch",
+    "watch"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Apple AirPods 5 with Active Noise Cancellation and Wireless Charging Case",
+   "link": "https://camelcamelcamel.com/product/B0HJB76H2V?active=price_amazon",
+   "asin": "B0HJB76H2V",
+   "rank": 20,
+   "label": "Best Price",
+   "words": [
+    "active",
+    "airpods",
+    "apple",
+    "cancellation",
+    "case",
+    "charging",
     "noise",
     "wireless"
    ]
