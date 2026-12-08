@@ -6,7 +6,7 @@ Reply with the numbers to approve, e.g. `post 1, q2; video 3; eng poll`. Nothing
 ## Videos (0)
 
 ## Price-tier posts for the Page (0)
-## Pinterest pins (0) — folder pins/2026-12-07/ (pins.csv has title, description, link)
+## Pinterest pins (0) — folder pins/2026-12-08/ (pins.csv has title, description, link)
 
 ## Engagement drafts (Page)
 - **Poll:** Best stocking stuffer price?  Options: Under $5 / $5-10 / $10-20 / Price doesn't matter if it's cute
