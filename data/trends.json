@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:34+00:00",
+ "updated": "2026-12-09T11:25+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -169,10 +169,26 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "AMD RYZEN 7 9800X3D 8-Core, 16-Thread Desktop Processor",
+   "link": "https://camelcamelcamel.com/product/B0DKFMSMYK?active=price_amazon",
+   "asin": "B0DKFMSMYK",
+   "rank": 10,
+   "label": "Good Deal",
+   "words": [
+    "9800x3d",
+    "core",
+    "desktop",
+    "processor",
+    "ryzen",
+    "thread"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Black",
    "link": "https://camelcamelcamel.com/product/B0F3PQHWTZ?active=price_amazon",
    "asin": "B0F3PQHWTZ",
-   "rank": 10,
+   "rank": 11,
    "label": "Good Deal",
    "words": [
     "1000xm6",
@@ -182,23 +198,6 @@
     "headphones",
     "noise",
     "sony",
-    "wireless"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation",
-   "link": "https://camelcamelcamel.com/product/B0FQFB8FMG?active=price_amazon",
-   "asin": "B0FQFB8FMG",
-   "rank": 11,
-   "label": "Best Price",
-   "words": [
-    "active",
-    "airpods",
-    "apple",
-    "cancellation",
-    "earbuds",
-    "noise",
     "wireless"
    ]
   },
@@ -285,7 +284,7 @@
    "link": "https://camelcamelcamel.com/product/B0G6HLWS6Q?active=price_amazon",
    "asin": "B0G6HLWS6Q",
    "rank": 16,
-   "label": "Best Price",
+   "label": "Good Deal",
    "words": [
     "1000xm6",
     "best",
@@ -299,10 +298,26 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "Google Pixel 11 Pro XL - Unlocked Smartphone, Gemini - 256 GB - Obsidian",
+   "link": "https://camelcamelcamel.com/product/B0H8387SYN?active=price_amazon",
+   "asin": "B0H8387SYN",
+   "rank": 17,
+   "label": "Best Price",
+   "words": [
+    "gemini",
+    "google",
+    "obsidian",
+    "pixel",
+    "smartphone",
+    "unlocked"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "XBOX Series X | X25 Special Edition Gaming Console | 1TB SSD",
    "link": "https://camelcamelcamel.com/product/B0HFM9NTC1?active=price_amazon",
    "asin": "B0HFM9NTC1",
-   "rank": 17,
+   "rank": 18,
    "label": "Best Price",
    "words": [
     "console",
@@ -311,23 +326,6 @@
     "series",
     "special",
     "xbox"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "Apple AirPods 5 Wireless Earbuds with Active Noise Cancellation",
-   "link": "https://camelcamelcamel.com/product/B0HJB69GJL?active=price_amazon",
-   "asin": "B0HJB69GJL",
-   "rank": 18,
-   "label": "Best Price",
-   "words": [
-    "active",
-    "airpods",
-    "apple",
-    "cancellation",
-    "earbuds",
-    "noise",
-    "wireless"
    ]
   },
   {
