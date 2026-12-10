@@ -1,5 +1,5 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-10",
  "posts": [],
  "captions": {},
  "videos": [],
@@ -7,17 +7,17 @@
  "engagement": [
   {
    "type": "poll",
-   "text": "Best stocking stuffer price?",
+   "text": "Which would you grab first?",
    "options": [
-    "Under $5",
-    "$5-10",
-    "$10-20",
-    "Price doesn't matter if it's cute"
+    "Kitchen gadget",
+    "Kids' toy",
+    "Cozy home find",
+    "Beauty steal"
    ]
   },
   {
    "type": "ask",
-   "text": "Gift shopping this week? Say 'toddler', 'grade school' or 'teen' and I'll post three finds under $20 for that group."
+   "text": "Moms: what's the one thing you overpaid for last year? I'll find a better price."
   },
   {
    "type": "pin",
