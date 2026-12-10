@@ -1,15 +1,365 @@
 {
- "updated": "2026-12-10T03:03+00:00",
+ "updated": "2026-12-10T18:14+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
   "Shut Up And Take My Money (Reddit)": "error: HTTP Error 429: Too Many Requests",
-  "camelcamelcamel popular": "error: HTTP Error 403: Forbidden",
-  "camelcamelcamel top price drops": "error: HTTP Error 403: Forbidden",
+  "camelcamelcamel popular": 20,
+  "camelcamelcamel top price drops": "error: HTTP Error 404: Not Found",
   "YouTube Shorts": "no data (add YT_API_KEY)",
   "Amazon Movers & Shakers": 36
  },
  "signals": [
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Pentel GraphGear 1000 Mechanical Pencil, (0.5mm) Point Size, Black Barrel, 1 Each (PG1015A)",
+   "link": "https://camelcamelcamel.com/product/B000GAU2RU?active=price_amazon",
+   "asin": "B000GAU2RU",
+   "rank": 1,
+   "label": "Best Price",
+   "words": [
+    "barrel",
+    "black",
+    "each",
+    "graphgear",
+    "mechanical",
+    "pencil",
+    "pentel",
+    "pg1015a",
+    "point",
+    "size"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Breville BOV900BSS Smart Oven Air Fryer Pro, Brushed Stainless Steel",
+   "link": "https://camelcamelcamel.com/product/B01N5UPTZS?active=price_amazon",
+   "asin": "B01N5UPTZS",
+   "rank": 2,
+   "label": "Best Price",
+   "words": [
+    "bov900bss",
+    "breville",
+    "brushed",
+    "fryer",
+    "oven",
+    "smart",
+    "stainless",
+    "steel"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "TRENDnet SFP Dual Wavelength Single-Mode LC Module 1310/1550,Version v4.0R, Compatible with Standard SFP Slots, Up to 40 Km (24.9 Miles), Lifetime Protection, TEG-MGBS40D3",
+   "link": "https://camelcamelcamel.com/TRENDnet-Wavelength-Single-Mode-Compatible-TEG-MGBS40D3/product/B00960M1J8?active=price_amazon",
+   "asin": "B00960M1J8",
+   "rank": 3,
+   "label": "Best Price",
+   "words": [
+    "compatible",
+    "dual",
+    "lifetime",
+    "mgbs40d3",
+    "miles",
+    "mode",
+    "module",
+    "protection",
+    "single",
+    "slots",
+    "standard",
+    "trendnet",
+    "version",
+    "wavelength"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Canon EF 70-200mm f4L is II USM,Light Grey",
+   "link": "https://camelcamelcamel.com/product/B07DLGHGW2?active=price_amazon",
+   "asin": "B07DLGHGW2",
+   "rank": 4,
+   "label": "Best Price",
+   "words": [
+    "200mm",
+    "canon",
+    "grey",
+    "light"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Ring Floodlight Cam Wired Plus (2nd Gen), Home or business security, White",
+   "link": "https://camelcamelcamel.com/product/B08F6GPQQ7?active=price_amazon",
+   "asin": "B08F6GPQQ7",
+   "rank": 5,
+   "label": "Best Price",
+   "words": [
+    "business",
+    "floodlight",
+    "home",
+    "plus",
+    "ring",
+    "security",
+    "white",
+    "wired"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Lush Decor Rosalie Shower Curtain, 72\" x 72\", Blue",
+   "link": "https://camelcamelcamel.com/product/B08LY7VHLZ?active=price_amazon",
+   "asin": "B08LY7VHLZ",
+   "rank": 6,
+   "label": "Best Price",
+   "words": [
+    "blue",
+    "curtain",
+    "decor",
+    "lush",
+    "rosalie",
+    "shower"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Breville BES450BSS Bambino Espresso Machine, Brushed Stainless Steel",
+   "link": "https://camelcamelcamel.com/product/B0B1JPPG2L?active=price_amazon",
+   "asin": "B0B1JPPG2L",
+   "rank": 7,
+   "label": "Best Price",
+   "words": [
+    "bambino",
+    "bes450bss",
+    "breville",
+    "brushed",
+    "espresso",
+    "machine",
+    "stainless",
+    "steel"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Sennheiser MOMENTUM 4 Wireless Headphones, ANC, 60 Hr Battery, Black",
+   "link": "https://camelcamelcamel.com/product/B0B6GHW1SX?active=price_amazon",
+   "asin": "B0B6GHW1SX",
+   "rank": 8,
+   "label": "Good Deal",
+   "words": [
+    "battery",
+    "black",
+    "headphones",
+    "momentum",
+    "sennheiser",
+    "wireless"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Breville BES881BSS Barista Touch Impress, Brushed Stainless Steel",
+   "link": "https://camelcamelcamel.com/product/B0C1T4W797?active=price_amazon",
+   "asin": "B0C1T4W797",
+   "rank": 9,
+   "label": "Best Price",
+   "words": [
+    "barista",
+    "bes881bss",
+    "breville",
+    "brushed",
+    "impress",
+    "stainless",
+    "steel",
+    "touch"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "BMHOLU Wireless Earbuds with Large Charging Case and Phone Charging Function, IPX5 Waterproof, Hi-Fi Stereo Sound",
+   "link": "https://camelcamelcamel.com/product/B0CP531CRY?active=price_amazon",
+   "asin": "B0CP531CRY",
+   "rank": 10,
+   "label": "Best Price",
+   "words": [
+    "bmholu",
+    "case",
+    "charging",
+    "earbuds",
+    "function",
+    "ipx5",
+    "large",
+    "phone",
+    "sound",
+    "stereo",
+    "waterproof",
+    "wireless"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "AMD RYZEN 7 9800X3D 8-Core, 16-Thread Desktop Processor",
+   "link": "https://camelcamelcamel.com/product/B0DKFMSMYK?active=price_amazon",
+   "asin": "B0DKFMSMYK",
+   "rank": 11,
+   "label": "Good Deal",
+   "words": [
+    "9800x3d",
+    "core",
+    "desktop",
+    "processor",
+    "ryzen",
+    "thread"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Black",
+   "link": "https://camelcamelcamel.com/product/B0F3PQHWTZ?active=price_amazon",
+   "asin": "B0F3PQHWTZ",
+   "rank": 12,
+   "label": "Good Deal",
+   "words": [
+    "1000xm6",
+    "best",
+    "black",
+    "cancelling",
+    "headphones",
+    "noise",
+    "sony",
+    "wireless"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Pok\u00e9mon Pokopia - Nintendo Switch 2",
+   "link": "https://camelcamelcamel.com/product/B0G1VH7HZ1?active=price_amazon",
+   "asin": "B0G1VH7HZ1",
+   "rank": 13,
+   "label": "Best Price",
+   "words": [
+    "nintendo",
+    "pokopia",
+    "switch"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "LG 77 inch Class OLED evo AI C6H 4K Smart TV 2026",
+   "link": "https://camelcamelcamel.com/product/B0GS3TBTH3?active=price_amazon",
+   "asin": "B0GS3TBTH3",
+   "rank": 14,
+   "label": "Best Price",
+   "words": [
+    "class",
+    "inch",
+    "oled",
+    "smart"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "LG 39GX950B-B 39-inch Ultragear evo 5K2K OLED 165Hz Curved Gaming Monitor",
+   "link": "https://camelcamelcamel.com/product/B0GVPBVRPP?active=price_amazon",
+   "asin": "B0GVPBVRPP",
+   "rank": 15,
+   "label": "Best Price",
+   "words": [
+    "165hz",
+    "39gx950b",
+    "5k2k",
+    "curved",
+    "gaming",
+    "inch",
+    "monitor",
+    "oled",
+    "ultragear"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Apple AirPods 5 Wireless Earbuds with Active Noise Cancellation",
+   "link": "https://camelcamelcamel.com/product/B0HJB69GJL?active=price_amazon",
+   "asin": "B0HJB69GJL",
+   "rank": 16,
+   "label": "Best Price",
+   "words": [
+    "active",
+    "airpods",
+    "apple",
+    "cancellation",
+    "earbuds",
+    "noise",
+    "wireless"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Apple Watch Series 12 GPS 42mm Smartwatch",
+   "link": "https://camelcamelcamel.com/product/B0HJBCX8VS?active=price_amazon",
+   "asin": "B0HJBCX8VS",
+   "rank": 17,
+   "label": "Best Price",
+   "words": [
+    "42mm",
+    "apple",
+    "series",
+    "smartwatch",
+    "watch"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Apple AirPods 5 with Active Noise Cancellation and Wireless Charging Case",
+   "link": "https://camelcamelcamel.com/product/B0HJB76H2V?active=price_amazon",
+   "asin": "B0HJB76H2V",
+   "rank": 18,
+   "label": "Best Price",
+   "words": [
+    "active",
+    "airpods",
+    "apple",
+    "cancellation",
+    "case",
+    "charging",
+    "noise",
+    "wireless"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "TurboTax Deluxe 2026 Federal & State Tax Software, Win11 / Mac15 Download",
+   "link": "https://camelcamelcamel.com/product/B0HLRP11DY?active=price_amazon",
+   "asin": "B0HLRP11DY",
+   "rank": 19,
+   "label": "Best Price",
+   "words": [
+    "deluxe",
+    "download",
+    "federal",
+    "mac15",
+    "software",
+    "state",
+    "turbotax",
+    "win11"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "TurboTax Premier 2026, Federal & State Tax Software, Win11 / Mac15 Download",
+   "link": "https://camelcamelcamel.com/product/B0HLRSYG7J?active=price_amazon",
+   "asin": "B0HLRSYG7J",
+   "rank": 20,
+   "label": "Best Price",
+   "words": [
+    "download",
+    "federal",
+    "mac15",
+    "premier",
+    "software",
+    "state",
+    "turbotax",
+    "win11"
+   ]
+  },
   {
    "source": "Amazon Best Sellers",
    "title": "Hanes Men's Hoodie - EcoSmart Fleece Hooded Sweatshirt for Men & Women - Midweight Fleece - Big & Tall Available",
