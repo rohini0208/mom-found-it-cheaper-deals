@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "posts": [],
  "captions": {},
  "videos": [],
@@ -7,12 +7,12 @@
  "engagement": [
   {
    "type": "poll",
-   "text": "Which would you grab first?",
+   "text": "Best stocking stuffer price?",
    "options": [
-    "Kitchen gadget",
-    "Kids' toy",
-    "Cozy home find",
-    "Beauty steal"
+    "Under $5",
+    "$5-10",
+    "$10-20",
+    "Price doesn't matter if it's cute"
    ]
   },
   {
