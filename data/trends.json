@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T09:16+00:00",
+ "updated": "2026-12-12T02:35+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -32,10 +32,29 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "Satco S3285 120V Candelabra Base 25-Watt B9.5 Light Bulb, Frosted",
+   "link": "https://camelcamelcamel.com/Satco-S3285-Candelabra-25-Watt-Frosted/product/B002ZPM4C0?active=price_amazon",
+   "asin": "B002ZPM4C0",
+   "rank": 2,
+   "label": "Best Price",
+   "words": [
+    "120v",
+    "base",
+    "bulb",
+    "candelabra",
+    "frosted",
+    "light",
+    "s3285",
+    "satco",
+    "watt"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "Breville BOV900BSS Smart Oven Air Fryer Pro, Brushed Stainless Steel",
    "link": "https://camelcamelcamel.com/product/B01N5UPTZS?active=price_amazon",
    "asin": "B01N5UPTZS",
-   "rank": 2,
+   "rank": 3,
    "label": "Best Price",
    "words": [
     "bov900bss",
@@ -53,7 +72,7 @@
    "title": "TRENDnet SFP Dual Wavelength Single-Mode LC Module 1310/1550,Version v4.0R, Compatible with Standard SFP Slots, Up to 40 Km (24.9 Miles), Lifetime Protection, TEG-MGBS40D3",
    "link": "https://camelcamelcamel.com/TRENDnet-Wavelength-Single-Mode-Compatible-TEG-MGBS40D3/product/B00960M1J8?active=price_amazon",
    "asin": "B00960M1J8",
-   "rank": 3,
+   "rank": 4,
    "label": "Best Price",
    "words": [
     "compatible",
@@ -74,42 +93,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Canon EF 70-200mm f4L is II USM,Light Grey",
-   "link": "https://camelcamelcamel.com/product/B07DLGHGW2?active=price_amazon",
-   "asin": "B07DLGHGW2",
-   "rank": 4,
-   "label": "Best Price",
-   "words": [
-    "200mm",
-    "canon",
-    "grey",
-    "light"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "Ring Floodlight Cam Wired Plus (2nd Gen), Home or business security, White",
-   "link": "https://camelcamelcamel.com/product/B08F6GPQQ7?active=price_amazon",
-   "asin": "B08F6GPQQ7",
-   "rank": 5,
-   "label": "Best Price",
-   "words": [
-    "business",
-    "floodlight",
-    "home",
-    "plus",
-    "ring",
-    "security",
-    "white",
-    "wired"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Lush Decor Rosalie Shower Curtain, 72\" x 72\", Blue",
    "link": "https://camelcamelcamel.com/product/B08LY7VHLZ?active=price_amazon",
    "asin": "B08LY7VHLZ",
-   "rank": 6,
+   "rank": 5,
    "label": "Best Price",
    "words": [
     "blue",
@@ -125,7 +112,7 @@
    "title": "Breville BES450BSS Bambino Espresso Machine, Brushed Stainless Steel",
    "link": "https://camelcamelcamel.com/product/B0B1JPPG2L?active=price_amazon",
    "asin": "B0B1JPPG2L",
-   "rank": 7,
+   "rank": 6,
    "label": "Best Price",
    "words": [
     "bambino",
@@ -143,7 +130,7 @@
    "title": "Sennheiser MOMENTUM 4 Wireless Headphones, ANC, 60 Hr Battery, Black",
    "link": "https://camelcamelcamel.com/product/B0B6GHW1SX?active=price_amazon",
    "asin": "B0B6GHW1SX",
-   "rank": 8,
+   "rank": 7,
    "label": "Good Deal",
    "words": [
     "battery",
@@ -159,7 +146,7 @@
    "title": "Breville BES881BSS Barista Touch Impress, Brushed Stainless Steel",
    "link": "https://camelcamelcamel.com/product/B0C1T4W797?active=price_amazon",
    "asin": "B0C1T4W797",
-   "rank": 9,
+   "rank": 8,
    "label": "Best Price",
    "words": [
     "barista",
@@ -174,32 +161,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "BMHOLU Wireless Earbuds with Large Charging Case and Phone Charging Function, IPX5 Waterproof, Hi-Fi Stereo Sound",
-   "link": "https://camelcamelcamel.com/product/B0CP531CRY?active=price_amazon",
-   "asin": "B0CP531CRY",
-   "rank": 10,
-   "label": "Best Price",
-   "words": [
-    "bmholu",
-    "case",
-    "charging",
-    "earbuds",
-    "function",
-    "ipx5",
-    "large",
-    "phone",
-    "sound",
-    "stereo",
-    "waterproof",
-    "wireless"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Sonos Arc Ultra Soundbar with Dolby Atmos - Black",
    "link": "https://camelcamelcamel.com/product/B0DFK28LBB?active=price_amazon",
    "asin": "B0DFK28LBB",
-   "rank": 11,
+   "rank": 9,
    "label": "Best Price",
    "words": [
     "atmos",
@@ -208,6 +173,43 @@
     "sonos",
     "soundbar",
     "ultra"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Amazon Kindle Paperwhite 16GB (2024 model) \u2013 7\" glare-free display and weeks of battery life \u2013 Black",
+   "link": "https://camelcamelcamel.com/product/B0CFPJYX7P?active=price_amazon",
+   "asin": "B0CFPJYX7P",
+   "rank": 10,
+   "label": "Good Deal",
+   "words": [
+    "16gb",
+    "battery",
+    "black",
+    "display",
+    "glare",
+    "kindle",
+    "life",
+    "model",
+    "paperwhite",
+    "weeks"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Apple Magic Mouse - White Multi-Touch Surface \u200b\u200b\u200b\u200b\u200b\u200b\u200b",
+   "link": "https://camelcamelcamel.com/product/B0DL72PK1P?active=price_amazon",
+   "asin": "B0DL72PK1P",
+   "rank": 11,
+   "label": "Best Price",
+   "words": [
+    "apple",
+    "magic",
+    "mouse",
+    "multi",
+    "surface",
+    "touch",
+    "white"
    ]
   },
   {
@@ -232,7 +234,7 @@
    "link": "https://camelcamelcamel.com/product/B0F3PQHWTZ?active=price_amazon",
    "asin": "B0F3PQHWTZ",
    "rank": 13,
-   "label": "Good Deal",
+   "label": "Best Price",
    "words": [
     "1000xm6",
     "best",
@@ -246,53 +248,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Blink Outdoor 4 \u2013 Wireless smart security camera, two-year battery life, 1080p HD day and infrared night live view, two-way talk. Sync Module Core included \u2013 1 camera system",
-   "link": "https://camelcamelcamel.com/product/B0DHLSZXQD?active=price_amazon",
-   "asin": "B0DHLSZXQD",
+   "title": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation",
+   "link": "https://camelcamelcamel.com/product/B0FQFB8FMG?active=price_amazon",
+   "asin": "B0FQFB8FMG",
    "rank": 14,
-   "label": "Best Price",
-   "words": [
-    "1080p",
-    "battery",
-    "blink",
-    "camera",
-    "core",
-    "included",
-    "infrared",
-    "life",
-    "live",
-    "module",
-    "night",
-    "outdoor",
-    "security",
-    "smart",
-    "sync",
-    "system",
-    "talk",
-    "view",
-    "wireless",
-    "year"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "Pok\u00e9mon Pokopia - Nintendo Switch 2",
-   "link": "https://camelcamelcamel.com/product/B0G1VH7HZ1?active=price_amazon",
-   "asin": "B0G1VH7HZ1",
-   "rank": 15,
-   "label": "Best Price",
-   "words": [
-    "nintendo",
-    "pokopia",
-    "switch"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "Apple AirPods 5 Wireless Earbuds with Active Noise Cancellation",
-   "link": "https://camelcamelcamel.com/product/B0HJB69GJL?active=price_amazon",
-   "asin": "B0HJB69GJL",
-   "rank": 16,
    "label": "Best Price",
    "words": [
     "active",
@@ -306,11 +265,58 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "Logitech MX Master 4 Ergonomic Wireless Mouse with Haptics - Graphite",
+   "link": "https://camelcamelcamel.com/product/B0FC5SJNQX?active=price_amazon",
+   "asin": "B0FC5SJNQX",
+   "rank": 15,
+   "label": "Best Price",
+   "words": [
+    "ergonomic",
+    "graphite",
+    "haptics",
+    "logitech",
+    "master",
+    "mouse",
+    "wireless"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Pok\u00e9mon Pokopia - Nintendo Switch 2",
+   "link": "https://camelcamelcamel.com/product/B0G1VH7HZ1?active=price_amazon",
+   "asin": "B0G1VH7HZ1",
+   "rank": 16,
+   "label": "Best Price",
+   "words": [
+    "nintendo",
+    "pokopia",
+    "switch"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Sony WH-1000XM4C (M4 2nd Gen) Wireless Noise Cancelling Headphones, Black",
+   "link": "https://camelcamelcamel.com/product/B0HFB8N519?active=price_amazon",
+   "asin": "B0HFB8N519",
+   "rank": 17,
+   "label": "Best Price",
+   "words": [
+    "1000xm4c",
+    "black",
+    "cancelling",
+    "headphones",
+    "noise",
+    "sony",
+    "wireless"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "Apple Watch Series 12 GPS 42mm Smartwatch",
    "link": "https://camelcamelcamel.com/product/B0HJBCX8VS?active=price_amazon",
    "asin": "B0HJBCX8VS",
-   "rank": 17,
-   "label": "Best Price",
+   "rank": 18,
+   "label": "Good Deal",
    "words": [
     "42mm",
     "apple",
@@ -324,7 +330,7 @@
    "title": "Apple AirPods 5 with Active Noise Cancellation and Wireless Charging Case",
    "link": "https://camelcamelcamel.com/product/B0HJB76H2V?active=price_amazon",
    "asin": "B0HJB76H2V",
-   "rank": 18,
+   "rank": 19,
    "label": "Best Price",
    "words": [
     "active",
@@ -335,24 +341,6 @@
     "charging",
     "noise",
     "wireless"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "TurboTax Deluxe 2026 Federal & State Tax Software, Win11 / Mac15 Download",
-   "link": "https://camelcamelcamel.com/product/B0HLRP11DY?active=price_amazon",
-   "asin": "B0HLRP11DY",
-   "rank": 19,
-   "label": "Best Price",
-   "words": [
-    "deluxe",
-    "download",
-    "federal",
-    "mac15",
-    "software",
-    "state",
-    "turbotax",
-    "win11"
    ]
   },
   {
