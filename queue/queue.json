@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "posts": [],
  "captions": {},
  "videos": [],
@@ -7,17 +7,17 @@
  "engagement": [
   {
    "type": "poll",
-   "text": "Best stocking stuffer price?",
+   "text": "Where do you shop most?",
    "options": [
-    "Under $5",
-    "$5-10",
-    "$10-20",
-    "Price doesn't matter if it's cute"
+    "Amazon",
+    "Walmart",
+    "Target",
+    "Costco"
    ]
   },
   {
    "type": "ask",
-   "text": "Moms: what's the one thing you overpaid for last year? I'll find a better price."
+   "text": "Drop one thing you're hunting for this week and I'll go find it cheaper. \ud83d\udc47"
   },
   {
    "type": "pin",
