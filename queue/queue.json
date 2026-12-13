@@ -1,5 +1,5 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "posts": [],
  "captions": {},
  "videos": [],
@@ -17,12 +17,17 @@
   },
   {
    "type": "ask",
-   "text": "Drop one thing you're hunting for this week and I'll go find it cheaper. \ud83d\udc47"
+   "text": "Moms: what's the one thing you overpaid for last year? I'll find a better price."
   },
   {
    "type": "pin",
    "text": "#ad New here? Every deal on https://momfounditcheaper.com/ is checked against Amazon before it's posted. Save the page and tell me what you want found cheaper. As an Amazon Associate I earn from qualifying purchases."
   }
  ],
- "tier_posts": []
+ "tier_posts": [
+  {
+   "tier": "Under $10",
+   "text": "#ad Under $10 finds today (each one checked against Amazon before posting; prices can change):\n1. Astercook Kitchen Scissors \u2014 $9.99\n2. Ocean Spray\u00ae Craisins\u00ae Original Dried Cranberries \u2014 $5.62\n3. Zep Air and Fabric Odor Eliminator 32 oz \u2014 $2.00\n\nAll of them, with links: https://momfounditcheaper.com/#under-10\nAs an Amazon Associate I earn from qualifying purchases."
+  }
+ ]
 }
