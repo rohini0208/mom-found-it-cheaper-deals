@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T00:56+00:00",
+ "updated": "2026-12-14T19:18+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -12,52 +12,10 @@
  "signals": [
   {
    "source": "camelcamelcamel popular",
-   "title": "Pentel GraphGear 1000 Mechanical Pencil, (0.5mm) Point Size, Black Barrel, 1 Each (PG1015A)",
-   "link": "https://camelcamelcamel.com/product/B000GAU2RU?active=price_amazon",
-   "asin": "B000GAU2RU",
-   "rank": 1,
-   "label": "Best Price",
-   "words": [
-    "barrel",
-    "black",
-    "each",
-    "graphgear",
-    "mechanical",
-    "pencil",
-    "pentel",
-    "pg1015a",
-    "point",
-    "size"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "Hasbro Gaming Elefun and Friends Elefun Preschool Game With Butterflies and Music, Kids Games Ages 3 and Up, Board Games for Kids (Amazon Exclusive)",
-   "link": "https://camelcamelcamel.com/product/B01ALHAEV6?active=price_amazon",
-   "asin": "B01ALHAEV6",
-   "rank": 2,
-   "label": "Best Price",
-   "words": [
-    "ages",
-    "board",
-    "butterflies",
-    "elefun",
-    "exclusive",
-    "friends",
-    "game",
-    "games",
-    "gaming",
-    "hasbro",
-    "music",
-    "preschool"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Breville BOV900BSS Smart Oven Air Fryer Pro, Brushed Stainless Steel",
    "link": "https://camelcamelcamel.com/product/B01N5UPTZS?active=price_amazon",
    "asin": "B01N5UPTZS",
-   "rank": 3,
+   "rank": 1,
    "label": "Best Price",
    "words": [
     "bov900bss",
@@ -75,7 +33,7 @@
    "title": "Sennheiser MOMENTUM 4 Wireless Headphones, ANC, 60 Hr Battery, Black",
    "link": "https://camelcamelcamel.com/product/B0B6GHW1SX?active=price_amazon",
    "asin": "B0B6GHW1SX",
-   "rank": 4,
+   "rank": 2,
    "label": "Good Deal",
    "words": [
     "battery",
@@ -91,7 +49,7 @@
    "title": "Marshall Acton III Bluetooth Home Speaker - Black",
    "link": "https://camelcamelcamel.com/product/B0BC27MM5Z?active=price_amazon",
    "asin": "B0BC27MM5Z",
-   "rank": 5,
+   "rank": 3,
    "label": "Best Price",
    "words": [
     "acton",
@@ -104,27 +62,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Zojirushi Nw QAC18 10 Cup Induction Rice Cooker and Warmer (Black)",
-   "link": "https://camelcamelcamel.com/product/B0BXVBSRPV?active=price_amazon",
-   "asin": "B0BXVBSRPV",
-   "rank": 6,
-   "label": "Good Deal",
-   "words": [
-    "black",
-    "cooker",
-    "induction",
-    "qac18",
-    "rice",
-    "warmer",
-    "zojirushi"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Breville BES881BSS Barista Touch Impress, Brushed Stainless Steel",
    "link": "https://camelcamelcamel.com/product/B0C1T4W797?active=price_amazon",
    "asin": "B0C1T4W797",
-   "rank": 7,
+   "rank": 4,
    "label": "Best Price",
    "words": [
     "barista",
@@ -139,18 +80,73 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Marshall Acton III Bluetooth Home Speaker - Cream",
-   "link": "https://camelcamelcamel.com/product/B0BBYF2SXX?active=price_amazon",
-   "asin": "B0BBYF2SXX",
+   "title": "Beats Studio Buds+ Earbuds, 36H Battery, Noise Cancelling - Black/Gold",
+   "link": "https://camelcamelcamel.com/product/B0C2W1KLSS?active=price_amazon",
+   "asin": "B0C2W1KLSS",
+   "rank": 5,
+   "label": "Best Price",
+   "words": [
+    "battery",
+    "beats",
+    "black",
+    "buds",
+    "cancelling",
+    "earbuds",
+    "gold",
+    "noise",
+    "studio"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Super Mario Bros. Wonder - Nintendo Switch (US Version)",
+   "link": "https://camelcamelcamel.com/product/B0C8VHZR14?active=price_amazon",
+   "asin": "B0C8VHZR14",
+   "rank": 6,
+   "label": "Best Price",
+   "words": [
+    "bros",
+    "mario",
+    "nintendo",
+    "super",
+    "switch",
+    "version",
+    "wonder"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Slate Blue",
+   "link": "https://camelcamelcamel.com/product/B0CZPHPJLN?active=price_amazon",
+   "asin": "B0CZPHPJLN",
+   "rank": 7,
+   "label": "Good Deal",
+   "words": [
+    "battery",
+    "beats",
+    "blue",
+    "headphones",
+    "hours",
+    "life",
+    "slate",
+    "solo"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Ultimate Ears WONDERBOOM 4 Portable Waterproof Speaker - Black",
+   "link": "https://camelcamelcamel.com/product/B0BRXJ9WTD?active=price_amazon",
+   "asin": "B0BRXJ9WTD",
    "rank": 8,
    "label": "Best Price",
    "words": [
-    "acton",
-    "bluetooth",
-    "cream",
-    "home",
-    "marshall",
-    "speaker"
+    "black",
+    "ears",
+    "portable",
+    "speaker",
+    "ultimate",
+    "waterproof",
+    "wonderboom"
    ]
   },
   {
@@ -180,10 +176,34 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "Bose SoundLink Flex Bluetooth Speaker (2nd Gen) - Portable Outdoor Speaker with Hi-Fi Audio, Waterproof and Dustproof, USB-C, Up to 12 Hours Battery Life, Black",
+   "link": "https://camelcamelcamel.com/product/B0D6WD2QSQ?active=price_amazon",
+   "asin": "B0D6WD2QSQ",
+   "rank": 10,
+   "label": "Best Price",
+   "words": [
+    "audio",
+    "battery",
+    "black",
+    "bluetooth",
+    "bose",
+    "dustproof",
+    "flex",
+    "hours",
+    "life",
+    "outdoor",
+    "portable",
+    "soundlink",
+    "speaker",
+    "waterproof"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "Sonos Arc Ultra Soundbar with Dolby Atmos - Black",
    "link": "https://camelcamelcamel.com/product/B0DFK28LBB?active=price_amazon",
    "asin": "B0DFK28LBB",
-   "rank": 10,
+   "rank": 11,
    "label": "Best Price",
    "words": [
     "atmos",
@@ -199,7 +219,7 @@
    "title": "Amazon Kindle Paperwhite 16GB (2024 model) \u2013 7\" glare-free display and weeks of battery life \u2013 Black",
    "link": "https://camelcamelcamel.com/product/B0CFPJYX7P?active=price_amazon",
    "asin": "B0CFPJYX7P",
-   "rank": 11,
+   "rank": 12,
    "label": "Good Deal",
    "words": [
     "16gb",
@@ -212,22 +232,6 @@
     "model",
     "paperwhite",
     "weeks"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "AMD RYZEN 7 9800X3D 8-Core, 16-Thread Desktop Processor",
-   "link": "https://camelcamelcamel.com/product/B0DKFMSMYK?active=price_amazon",
-   "asin": "B0DKFMSMYK",
-   "rank": 12,
-   "label": "Good Deal",
-   "words": [
-    "9800x3d",
-    "core",
-    "desktop",
-    "processor",
-    "ryzen",
-    "thread"
    ]
   },
   {
@@ -295,31 +299,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Amazon Echo Show 8 (newest model), Vibrant HD 8.7\" display with spatial audio, Designed for Alexa+, Graphite",
-   "link": "https://camelcamelcamel.com/product/B0DC8ZMR1P?active=price_amazon",
-   "asin": "B0DC8ZMR1P",
-   "rank": 16,
-   "label": "Best Price",
-   "words": [
-    "alexa",
-    "audio",
-    "designed",
-    "display",
-    "echo",
-    "graphite",
-    "model",
-    "newest",
-    "show",
-    "spatial",
-    "vibrant"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Pok\u00e9mon Pokopia - Nintendo Switch 2",
    "link": "https://camelcamelcamel.com/product/B0G1VH7HZ1?active=price_amazon",
    "asin": "B0G1VH7HZ1",
-   "rank": 17,
+   "rank": 16,
    "label": "Best Price",
    "words": [
     "nintendo",
@@ -332,7 +315,7 @@
    "title": "XBOX Series X | X25 Special Edition Gaming Console | 1TB SSD",
    "link": "https://camelcamelcamel.com/product/B0HFM9NTC1?active=price_amazon",
    "asin": "B0HFM9NTC1",
-   "rank": 18,
+   "rank": 17,
    "label": "Best Price",
    "words": [
     "console",
@@ -348,7 +331,7 @@
    "title": "Sony WH-1000XM4C (M4 2nd Gen) Wireless Noise Cancelling Headphones, Black",
    "link": "https://camelcamelcamel.com/product/B0HFB8N519?active=price_amazon",
    "asin": "B0HFB8N519",
-   "rank": 19,
+   "rank": 18,
    "label": "Best Price",
    "words": [
     "1000xm4c",
@@ -362,20 +345,45 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "TurboTax Deluxe 2026 Federal & State Tax Software, Win11 / Mac15 Download",
-   "link": "https://camelcamelcamel.com/product/B0HLRP11DY?active=price_amazon",
-   "asin": "B0HLRP11DY",
+   "title": "Apple AirPods 5 Wireless Earbuds with Active Noise Cancellation",
+   "link": "https://camelcamelcamel.com/product/B0HJB69GJL?active=price_amazon",
+   "asin": "B0HJB69GJL",
+   "rank": 19,
+   "label": "Best Price",
+   "words": [
+    "active",
+    "airpods",
+    "apple",
+    "cancellation",
+    "earbuds",
+    "noise",
+    "wireless"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Amazon Echo Dot (newest model), Compact smart speaker with brilliant sound and smart home hub, Great for apartments, bedrooms, home offices, Designed for Alexa+, Graphite",
+   "link": "https://camelcamelcamel.com/product/B0FXN2JWST?active=price_amazon",
+   "asin": "B0FXN2JWST",
    "rank": 20,
    "label": "Best Price",
    "words": [
-    "deluxe",
-    "download",
-    "federal",
-    "mac15",
-    "software",
-    "state",
-    "turbotax",
-    "win11"
+    "alexa",
+    "apartments",
+    "bedrooms",
+    "brilliant",
+    "compact",
+    "designed",
+    "echo",
+    "graphite",
+    "great",
+    "home",
+    "model",
+    "newest",
+    "offices",
+    "smart",
+    "sound",
+    "speaker"
    ]
   },
   {
