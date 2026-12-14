@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:37+00:00",
+ "updated": "2026-12-14T00:56+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -32,20 +32,24 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Nourison Home Essentials Indoor/Outdoor Runner Rug, Ivory Beige, 18'",
-   "link": "https://camelcamelcamel.com/Nourison-Traditional-Persian-10-Feet-100-Percent/product/B004YJ80VY?active=price_amazon",
-   "asin": "B004YJ80VY",
+   "title": "Hasbro Gaming Elefun and Friends Elefun Preschool Game With Butterflies and Music, Kids Games Ages 3 and Up, Board Games for Kids (Amazon Exclusive)",
+   "link": "https://camelcamelcamel.com/product/B01ALHAEV6?active=price_amazon",
+   "asin": "B01ALHAEV6",
    "rank": 2,
    "label": "Best Price",
    "words": [
-    "beige",
-    "essentials",
-    "home",
-    "indoor",
-    "ivory",
-    "nourison",
-    "outdoor",
-    "runner"
+    "ages",
+    "board",
+    "butterflies",
+    "elefun",
+    "exclusive",
+    "friends",
+    "game",
+    "games",
+    "gaming",
+    "hasbro",
+    "music",
+    "preschool"
    ]
   },
   {
@@ -100,10 +104,27 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "Zojirushi Nw QAC18 10 Cup Induction Rice Cooker and Warmer (Black)",
+   "link": "https://camelcamelcamel.com/product/B0BXVBSRPV?active=price_amazon",
+   "asin": "B0BXVBSRPV",
+   "rank": 6,
+   "label": "Good Deal",
+   "words": [
+    "black",
+    "cooker",
+    "induction",
+    "qac18",
+    "rice",
+    "warmer",
+    "zojirushi"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "Breville BES881BSS Barista Touch Impress, Brushed Stainless Steel",
    "link": "https://camelcamelcamel.com/product/B0C1T4W797?active=price_amazon",
    "asin": "B0C1T4W797",
-   "rank": 6,
+   "rank": 7,
    "label": "Best Price",
    "words": [
     "barista",
@@ -121,7 +142,7 @@
    "title": "Marshall Acton III Bluetooth Home Speaker - Cream",
    "link": "https://camelcamelcamel.com/product/B0BBYF2SXX?active=price_amazon",
    "asin": "B0BBYF2SXX",
-   "rank": 7,
+   "rank": 8,
    "label": "Best Price",
    "words": [
     "acton",
@@ -134,19 +155,27 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "LEGO Harry Potter Hogwarts Castle: The Great Hall 76435",
-   "link": "https://camelcamelcamel.com/product/B0CRVWM2M9?active=price_amazon",
-   "asin": "B0CRVWM2M9",
-   "rank": 8,
-   "label": "Good Deal",
+   "title": "Bose QuietComfort Earbuds - True Wireless Bluetooth Earbuds with Active Noise Cancellation and Mic, USB-C Charging, IPX4 Rating, Up to 8.5 Hours of Playtime, Black",
+   "link": "https://camelcamelcamel.com/product/B0D8BZDPXB?active=price_amazon",
+   "asin": "B0D8BZDPXB",
+   "rank": 9,
+   "label": "Best Price",
    "words": [
-    "castle",
-    "great",
-    "hall",
-    "harry",
-    "hogwarts",
-    "lego",
-    "potter"
+    "active",
+    "black",
+    "bluetooth",
+    "bose",
+    "cancellation",
+    "charging",
+    "earbuds",
+    "hours",
+    "ipx4",
+    "noise",
+    "playtime",
+    "quietcomfort",
+    "rating",
+    "true",
+    "wireless"
    ]
   },
   {
@@ -154,7 +183,7 @@
    "title": "Sonos Arc Ultra Soundbar with Dolby Atmos - Black",
    "link": "https://camelcamelcamel.com/product/B0DFK28LBB?active=price_amazon",
    "asin": "B0DFK28LBB",
-   "rank": 9,
+   "rank": 10,
    "label": "Best Price",
    "words": [
     "atmos",
@@ -170,7 +199,7 @@
    "title": "Amazon Kindle Paperwhite 16GB (2024 model) \u2013 7\" glare-free display and weeks of battery life \u2013 Black",
    "link": "https://camelcamelcamel.com/product/B0CFPJYX7P?active=price_amazon",
    "asin": "B0CFPJYX7P",
-   "rank": 10,
+   "rank": 11,
    "label": "Good Deal",
    "words": [
     "16gb",
@@ -190,7 +219,7 @@
    "title": "AMD RYZEN 7 9800X3D 8-Core, 16-Thread Desktop Processor",
    "link": "https://camelcamelcamel.com/product/B0DKFMSMYK?active=price_amazon",
    "asin": "B0DKFMSMYK",
-   "rank": 11,
+   "rank": 12,
    "label": "Good Deal",
    "words": [
     "9800x3d",
@@ -206,7 +235,7 @@
    "title": "Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Black",
    "link": "https://camelcamelcamel.com/product/B0F3PQHWTZ?active=price_amazon",
    "asin": "B0F3PQHWTZ",
-   "rank": 12,
+   "rank": 13,
    "label": "Best Price",
    "words": [
     "1000xm6",
@@ -224,7 +253,7 @@
    "title": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation",
    "link": "https://camelcamelcamel.com/product/B0FQFB8FMG?active=price_amazon",
    "asin": "B0FQFB8FMG",
-   "rank": 13,
+   "rank": 14,
    "label": "Best Price",
    "words": [
     "active",
@@ -238,10 +267,59 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "Amazon Echo Dot Max (newest model), Alexa speaker with room-filling sound and nearly 2x bass, Great for living rooms and medium-sized spaces, Designed for Alexa+, Graphite",
+   "link": "https://camelcamelcamel.com/product/B0D6SX8VLQ?active=price_amazon",
+   "asin": "B0D6SX8VLQ",
+   "rank": 15,
+   "label": "Best Price",
+   "words": [
+    "alexa",
+    "bass",
+    "designed",
+    "echo",
+    "filling",
+    "graphite",
+    "great",
+    "living",
+    "medium",
+    "model",
+    "nearly",
+    "newest",
+    "room",
+    "rooms",
+    "sized",
+    "sound",
+    "spaces",
+    "speaker"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Amazon Echo Show 8 (newest model), Vibrant HD 8.7\" display with spatial audio, Designed for Alexa+, Graphite",
+   "link": "https://camelcamelcamel.com/product/B0DC8ZMR1P?active=price_amazon",
+   "asin": "B0DC8ZMR1P",
+   "rank": 16,
+   "label": "Best Price",
+   "words": [
+    "alexa",
+    "audio",
+    "designed",
+    "display",
+    "echo",
+    "graphite",
+    "model",
+    "newest",
+    "show",
+    "spatial",
+    "vibrant"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "Pok\u00e9mon Pokopia - Nintendo Switch 2",
    "link": "https://camelcamelcamel.com/product/B0G1VH7HZ1?active=price_amazon",
    "asin": "B0G1VH7HZ1",
-   "rank": 14,
+   "rank": 17,
    "label": "Best Price",
    "words": [
     "nintendo",
@@ -251,25 +329,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Apple 2026 Mac mini desktop computer M6 chip",
-   "link": "https://camelcamelcamel.com/product/B0HGGC82BG?active=price_amazon",
-   "asin": "B0HGGC82BG",
-   "rank": 15,
-   "label": "Best Price",
-   "words": [
-    "apple",
-    "chip",
-    "computer",
-    "desktop",
-    "mini"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "XBOX Series X | X25 Special Edition Gaming Console | 1TB SSD",
    "link": "https://camelcamelcamel.com/product/B0HFM9NTC1?active=price_amazon",
    "asin": "B0HFM9NTC1",
-   "rank": 16,
+   "rank": 18,
    "label": "Best Price",
    "words": [
     "console",
@@ -285,7 +348,7 @@
    "title": "Sony WH-1000XM4C (M4 2nd Gen) Wireless Noise Cancelling Headphones, Black",
    "link": "https://camelcamelcamel.com/product/B0HFB8N519?active=price_amazon",
    "asin": "B0HFB8N519",
-   "rank": 17,
+   "rank": 19,
    "label": "Best Price",
    "words": [
     "1000xm4c",
@@ -299,49 +362,16 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Apple Watch Series 12 GPS 42mm Smartwatch",
-   "link": "https://camelcamelcamel.com/product/B0HJBCX8VS?active=price_amazon",
-   "asin": "B0HJBCX8VS",
-   "rank": 18,
-   "label": "Good Deal",
-   "words": [
-    "42mm",
-    "apple",
-    "series",
-    "smartwatch",
-    "watch"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "TurboTax Deluxe 2026 Federal & State Tax Software, Win11 / Mac15 Download",
    "link": "https://camelcamelcamel.com/product/B0HLRP11DY?active=price_amazon",
    "asin": "B0HLRP11DY",
-   "rank": 19,
+   "rank": 20,
    "label": "Best Price",
    "words": [
     "deluxe",
     "download",
     "federal",
     "mac15",
-    "software",
-    "state",
-    "turbotax",
-    "win11"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "TurboTax Premier 2026, Federal & State Tax Software, Win11 / Mac15 Download",
-   "link": "https://camelcamelcamel.com/product/B0HLRSYG7J?active=price_amazon",
-   "asin": "B0HLRSYG7J",
-   "rank": 20,
-   "label": "Best Price",
-   "words": [
-    "download",
-    "federal",
-    "mac15",
-    "premier",
     "software",
     "state",
     "turbotax",
