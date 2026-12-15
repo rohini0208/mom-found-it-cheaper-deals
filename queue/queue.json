@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "posts": [],
  "captions": {},
  "videos": [],
@@ -7,22 +7,27 @@
  "engagement": [
   {
    "type": "poll",
-   "text": "What's your Black Friday budget this year?",
+   "text": "Which would you grab first?",
    "options": [
-    "Under $50",
-    "$50-150",
-    "$150-300",
-    "No limit, help me"
+    "Kitchen gadget",
+    "Kids' toy",
+    "Cozy home find",
+    "Beauty steal"
    ]
   },
   {
    "type": "ask",
-   "text": "Gift shopping this week? Say 'toddler', 'grade school' or 'teen' and I'll post three finds under $20 for that group."
+   "text": "Deal or dud? Comment DEAL if you'd buy today's top find, DUD if you'd pass."
   },
   {
    "type": "pin",
    "text": "#ad New here? Every deal on https://momfounditcheaper.com/ is checked against Amazon before it's posted. Save the page and tell me what you want found cheaper. As an Amazon Associate I earn from qualifying purchases."
   }
  ],
- "tier_posts": []
+ "tier_posts": [
+  {
+   "tier": "Under $20",
+   "text": "#ad Under $20 finds today (each one checked against Amazon before posting; prices can change):\n1. Play Nine The Card Game of Golf \u2014 $15.99 (was $19.99)\n2. Campbell\u2019s Chunky Soup \u2014 $11.05\n3. Klein Tools GFCI and Standard AC Outlet Tester \u2014 $10.98 (was $13.98)\n\nAll of them, with links: https://momfounditcheaper.com/#under-20\nAs an Amazon Associate I earn from qualifying purchases."
+  }
+ ]
 }
