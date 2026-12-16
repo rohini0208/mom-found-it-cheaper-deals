@@ -6,14 +6,14 @@ Reply with the numbers to approve, e.g. `post 1, q2; video 3; eng poll`. Nothing
 ## Videos (0)
 
 ## Price-tier posts for the Page (1)
-### Under $20
+### Under $10
 ```
-#ad Under $20 finds today (each one checked against Amazon before posting; prices can change):
-1. Play Nine The Card Game of Golf — $15.99 (was $19.99)
-2. Campbell’s Chunky Soup — $11.05
-3. Klein Tools GFCI and Standard AC Outlet Tester — $10.98 (was $13.98)
+#ad Under $10 finds today (each one checked against Amazon before posting; prices can change):
+1. ARTIKA Sewing Kit for Adults and Kids — $5.00 (was $9.99)
+2. Burt's Bees Tips and Toes Kit Gift Set — $7.94
+3. Swiss Miss Milk Chocolate Flavor Hot Cocoa Mix — $6.68
 
-All of them, with links: https://momfounditcheaper.com/#under-20
+All of them, with links: https://momfounditcheaper.com/#under-10
 As an Amazon Associate I earn from qualifying purchases.
 ```
 
