@@ -1,4 +1,4 @@
-# Approval queue — 2026-12-15
+# Approval queue — 2026-12-16
 
 Reply with the numbers to approve, e.g. `post 1, q2; video 3; eng poll`. Nothing is posted until you say so.
 
@@ -17,11 +17,11 @@ All of them, with links: https://momfounditcheaper.com/#under-20
 As an Amazon Associate I earn from qualifying purchases.
 ```
 
-## Pinterest pins (0) — folder pins/2026-12-15/ (pins.csv has title, description, link)
+## Pinterest pins (0) — folder pins/2026-12-16/ (pins.csv has title, description, link)
 
 ## Engagement drafts (Page)
-- **Poll:** Which would you grab first?  Options: Kitchen gadget / Kids' toy / Cozy home find / Beauty steal
-- **Ask:** Deal or dud? Comment DEAL if you'd buy today's top find, DUD if you'd pass.
+- **Poll:** What's your Black Friday budget this year?  Options: Under $50 / $50-150 / $150-300 / No limit, help me
+- **Ask:** Moms: what's the one thing you overpaid for last year? I'll find a better price.
 - **Pin:** #ad New here? Every deal on https://momfounditcheaper.com/ is checked against Amazon before it's posted. Save the page and tell me what you want found cheaper. As an Amazon Associate I earn from qualifying purchases.
 
 ## Checklist before posting
