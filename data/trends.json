@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:28+00:00",
+ "updated": "2026-12-17T01:48+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -30,11 +30,28 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "TP-Link TL-SX105, 5 Port 10G/Multi-Gig Unmanaged Ethernet Switch",
+   "link": "https://camelcamelcamel.com/product/B09CYNHL4S?active=price_amazon",
+   "asin": "B09CYNHL4S",
+   "rank": 2,
+   "label": "Good Deal",
+   "words": [
+    "ethernet",
+    "link",
+    "multi",
+    "port",
+    "switch",
+    "sx105",
+    "unmanaged"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "Sennheiser Momentum 4 Wireless Headphones, ANC, 60 Hr Battery, Black",
    "link": "https://camelcamelcamel.com/product/B0B6GHW1SX?active=price_amazon",
    "asin": "B0B6GHW1SX",
-   "rank": 2,
-   "label": "Good Deal",
+   "rank": 3,
+   "label": "Best Price",
    "words": [
     "battery",
     "black",
@@ -49,7 +66,7 @@
    "title": "Marshall Acton III Bluetooth Home Speaker - Black",
    "link": "https://camelcamelcamel.com/product/B0BC27MM5Z?active=price_amazon",
    "asin": "B0BC27MM5Z",
-   "rank": 3,
+   "rank": 4,
    "label": "Best Price",
    "words": [
     "acton",
@@ -65,7 +82,7 @@
    "title": "Sony WH-CH720N Wireless Noise Cancelling Over-Ear Headphones, Black",
    "link": "https://camelcamelcamel.com/product/B0BS1QCFHX?active=price_amazon",
    "asin": "B0BS1QCFHX",
-   "rank": 4,
+   "rank": 5,
    "label": "Best Price",
    "words": [
     "black",
@@ -83,7 +100,7 @@
    "title": "Beats Studio Buds+ Earbuds, 36H Battery, Noise Cancelling - Black/Gold",
    "link": "https://camelcamelcamel.com/product/B0C2W1KLSS?active=price_amazon",
    "asin": "B0C2W1KLSS",
-   "rank": 5,
+   "rank": 6,
    "label": "Best Price",
    "words": [
     "battery",
@@ -102,7 +119,7 @@
    "title": "DEWALT 20V MAX Drill and Impact Driver (DCK277D2)",
    "link": "https://camelcamelcamel.com/product/B0C3PQHGR7?active=price_amazon",
    "asin": "B0C3PQHGR7",
-   "rank": 6,
+   "rank": 7,
    "label": "Best Price",
    "words": [
     "dck277d2",
@@ -114,10 +131,28 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Slate Blue",
+   "link": "https://camelcamelcamel.com/product/B0CZPHPJLN?active=price_amazon",
+   "asin": "B0CZPHPJLN",
+   "rank": 8,
+   "label": "Good Deal",
+   "words": [
+    "battery",
+    "beats",
+    "blue",
+    "headphones",
+    "hours",
+    "life",
+    "slate",
+    "solo"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "Bose QuietComfort Earbuds - True Wireless Bluetooth Earbuds with Active Noise Cancellation and Mic, USB-C Charging, IPX4 Rating, Up to 8.5 Hours of Playtime, Black",
    "link": "https://camelcamelcamel.com/product/B0D8BZDPXB?active=price_amazon",
    "asin": "B0D8BZDPXB",
-   "rank": 7,
+   "rank": 9,
    "label": "Best Price",
    "words": [
     "active",
@@ -139,34 +174,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Bose SoundLink Flex Bluetooth Speaker (2nd Gen) - Portable Outdoor Speaker with Hi-Fi Audio, Waterproof and Dustproof, USB-C, Up to 12 Hours Battery Life, Black",
-   "link": "https://camelcamelcamel.com/product/B0D6WD2QSQ?active=price_amazon",
-   "asin": "B0D6WD2QSQ",
-   "rank": 8,
-   "label": "Best Price",
-   "words": [
-    "audio",
-    "battery",
-    "black",
-    "bluetooth",
-    "bose",
-    "dustproof",
-    "flex",
-    "hours",
-    "life",
-    "outdoor",
-    "portable",
-    "soundlink",
-    "speaker",
-    "waterproof"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Sonos Arc Ultra Soundbar with Dolby Atmos - Black",
    "link": "https://camelcamelcamel.com/product/B0DFK28LBB?active=price_amazon",
    "asin": "B0DFK28LBB",
-   "rank": 9,
+   "rank": 10,
    "label": "Best Price",
    "words": [
     "atmos",
@@ -182,7 +193,7 @@
    "title": "Amazon Kindle Paperwhite 16GB (2024 model) \u2013 7\" glare-free display and weeks of battery life \u2013 Black",
    "link": "https://camelcamelcamel.com/product/B0CFPJYX7P?active=price_amazon",
    "asin": "B0CFPJYX7P",
-   "rank": 10,
+   "rank": 11,
    "label": "Good Deal",
    "words": [
     "16gb",
@@ -202,7 +213,7 @@
    "title": "AMD RYZEN 7 9800X3D 8-Core, 16-Thread Desktop Processor",
    "link": "https://camelcamelcamel.com/product/B0DKFMSMYK?active=price_amazon",
    "asin": "B0DKFMSMYK",
-   "rank": 11,
+   "rank": 12,
    "label": "Good Deal",
    "words": [
     "9800x3d",
@@ -218,7 +229,7 @@
    "title": "Hisense 75\" U8 Series ULED Mini-LED 4K UHD Smart Google TV (75U8QG) - QLED, Native 165Hz, VRR 288, Up to LD5600, 5000 Nits, HDR10+, Dolby Vision IQ \u00b7 Atmos, IMAX Enhanced, 4.1.2 Ch Audio",
    "link": "https://camelcamelcamel.com/product/B0F1DV1Z1X?active=price_amazon",
    "asin": "B0F1DV1Z1X",
-   "rank": 12,
+   "rank": 13,
    "label": "Best Price",
    "words": [
     "165hz",
@@ -247,7 +258,7 @@
    "title": "Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Black",
    "link": "https://camelcamelcamel.com/product/B0F3PQHWTZ?active=price_amazon",
    "asin": "B0F3PQHWTZ",
-   "rank": 13,
+   "rank": 14,
    "label": "Good Deal",
    "words": [
     "1000xm6",
@@ -265,7 +276,7 @@
    "title": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation",
    "link": "https://camelcamelcamel.com/product/B0FQFB8FMG?active=price_amazon",
    "asin": "B0FQFB8FMG",
-   "rank": 14,
+   "rank": 15,
    "label": "Best Price",
    "words": [
     "active",
@@ -282,7 +293,7 @@
    "title": "Amazon Echo Dot Max (newest model), Alexa speaker with room-filling sound and nearly 2x bass, Great for living rooms and medium-sized spaces, Designed for Alexa+, Graphite",
    "link": "https://camelcamelcamel.com/product/B0D6SX8VLQ?active=price_amazon",
    "asin": "B0D6SX8VLQ",
-   "rank": 15,
+   "rank": 16,
    "label": "Best Price",
    "words": [
     "alexa",
@@ -310,7 +321,7 @@
    "title": "WYZE Auto-Lock Bolt v2, Wi-Fi Fingerprint Smart Deadbolt",
    "link": "https://camelcamelcamel.com/product/B0FD3WMV2T?active=price_amazon",
    "asin": "B0FD3WMV2T",
-   "rank": 16,
+   "rank": 17,
    "label": "Best Price",
    "words": [
     "auto",
@@ -324,20 +335,20 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "SteelSeries Arctis Nova Pro Omni Gaming Headset - Midnight Blue",
-   "link": "https://camelcamelcamel.com/product/B0GS77JQLF?active=price_amazon",
-   "asin": "B0GS77JQLF",
-   "rank": 17,
+   "title": "Denon AVR-X3900H 9.4 Channel AV Receiver, HEOS Multiroom Audio Streaming",
+   "link": "https://camelcamelcamel.com/product/B0GTWV9H18?active=price_amazon",
+   "asin": "B0GTWV9H18",
+   "rank": 18,
    "label": "Best Price",
    "words": [
-    "arctis",
-    "blue",
-    "gaming",
-    "headset",
-    "midnight",
-    "nova",
-    "omni",
-    "steelseries"
+    "audio",
+    "channel",
+    "denon",
+    "heos",
+    "multiroom",
+    "receiver",
+    "streaming",
+    "x3900h"
    ]
   },
   {
@@ -345,7 +356,7 @@
    "title": "XBOX Series X | X25 Special Edition Gaming Console | 1TB SSD",
    "link": "https://camelcamelcamel.com/product/B0HFM9NTC1?active=price_amazon",
    "asin": "B0HFM9NTC1",
-   "rank": 18,
+   "rank": 19,
    "label": "Best Price",
    "words": [
     "console",
@@ -361,23 +372,6 @@
    "title": "Apple AirPods 5 Wireless Earbuds with Active Noise Cancellation",
    "link": "https://camelcamelcamel.com/product/B0HJB69GJL?active=price_amazon",
    "asin": "B0HJB69GJL",
-   "rank": 19,
-   "label": "Best Price",
-   "words": [
-    "active",
-    "airpods",
-    "apple",
-    "cancellation",
-    "earbuds",
-    "noise",
-    "wireless"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "Apple AirPods 5 with Active Noise Cancellation and Wireless Charging Case",
-   "link": "https://camelcamelcamel.com/product/B0HJB76H2V?active=price_amazon",
-   "asin": "B0HJB76H2V",
    "rank": 20,
    "label": "Best Price",
    "words": [
@@ -385,8 +379,7 @@
     "airpods",
     "apple",
     "cancellation",
-    "case",
-    "charging",
+    "earbuds",
     "noise",
     "wireless"
    ]
