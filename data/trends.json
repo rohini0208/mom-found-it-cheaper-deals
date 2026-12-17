@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:48+00:00",
+ "updated": "2026-12-17T09:53+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -131,28 +131,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Slate Blue",
-   "link": "https://camelcamelcamel.com/product/B0CZPHPJLN?active=price_amazon",
-   "asin": "B0CZPHPJLN",
-   "rank": 8,
-   "label": "Good Deal",
-   "words": [
-    "battery",
-    "beats",
-    "blue",
-    "headphones",
-    "hours",
-    "life",
-    "slate",
-    "solo"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Bose QuietComfort Earbuds - True Wireless Bluetooth Earbuds with Active Noise Cancellation and Mic, USB-C Charging, IPX4 Rating, Up to 8.5 Hours of Playtime, Black",
    "link": "https://camelcamelcamel.com/product/B0D8BZDPXB?active=price_amazon",
    "asin": "B0D8BZDPXB",
-   "rank": 9,
+   "rank": 8,
    "label": "Best Price",
    "words": [
     "active",
@@ -170,6 +152,30 @@
     "rating",
     "true",
     "wireless"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Bose SoundLink Flex Bluetooth Speaker (2nd Gen) - Portable Outdoor Speaker with Hi-Fi Audio, Waterproof and Dustproof, USB-C, Up to 12 Hours Battery Life, Black",
+   "link": "https://camelcamelcamel.com/product/B0D6WD2QSQ?active=price_amazon",
+   "asin": "B0D6WD2QSQ",
+   "rank": 9,
+   "label": "Best Price",
+   "words": [
+    "audio",
+    "battery",
+    "black",
+    "bluetooth",
+    "bose",
+    "dustproof",
+    "flex",
+    "hours",
+    "life",
+    "outdoor",
+    "portable",
+    "soundlink",
+    "speaker",
+    "waterproof"
    ]
   },
   {
