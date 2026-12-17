@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:53+00:00",
+ "updated": "2026-12-17T17:56+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -30,19 +30,26 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "TP-Link TL-SX105, 5 Port 10G/Multi-Gig Unmanaged Ethernet Switch",
-   "link": "https://camelcamelcamel.com/product/B09CYNHL4S?active=price_amazon",
-   "asin": "B09CYNHL4S",
+   "title": "ASUS ProArt Display PA32UCX-PK 32\u201d 4K HDR PC Monitor, 99% DCI-P3 99.5% Adobe RGB, DeltaE<1, 10-bit, IPS, Thunderbolt 3 USB-C HDMI, 1200nits, w/X-rite Calibrator, Compatible with Laptop & Mac Monitor",
+   "link": "https://camelcamelcamel.com/product/B088MKPYD4?active=price_amazon",
+   "asin": "B088MKPYD4",
    "rank": 2,
-   "label": "Good Deal",
+   "label": "Best Price",
    "words": [
-    "ethernet",
-    "link",
-    "multi",
-    "port",
-    "switch",
-    "sx105",
-    "unmanaged"
+    "1200nits",
+    "adobe",
+    "asus",
+    "calibrator",
+    "compatible",
+    "deltae",
+    "display",
+    "hdmi",
+    "laptop",
+    "monitor",
+    "pa32ucx",
+    "proart",
+    "rite",
+    "thunderbolt"
    ]
   },
   {
@@ -79,28 +86,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Sony WH-CH720N Wireless Noise Cancelling Over-Ear Headphones, Black",
-   "link": "https://camelcamelcamel.com/product/B0BS1QCFHX?active=price_amazon",
-   "asin": "B0BS1QCFHX",
-   "rank": 5,
-   "label": "Best Price",
-   "words": [
-    "black",
-    "cancelling",
-    "ch720n",
-    "headphones",
-    "noise",
-    "over",
-    "sony",
-    "wireless"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Beats Studio Buds+ Earbuds, 36H Battery, Noise Cancelling - Black/Gold",
    "link": "https://camelcamelcamel.com/product/B0C2W1KLSS?active=price_amazon",
    "asin": "B0C2W1KLSS",
-   "rank": 6,
+   "rank": 5,
    "label": "Best Price",
    "words": [
     "battery",
@@ -116,17 +105,39 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "DEWALT 20V MAX Drill and Impact Driver (DCK277D2)",
-   "link": "https://camelcamelcamel.com/product/B0C3PQHGR7?active=price_amazon",
-   "asin": "B0C3PQHGR7",
-   "rank": 7,
+   "title": "Tapo MagCam 2K+ Security Camera Wireless Outdoor, Battery Powered, C425",
+   "link": "https://camelcamelcamel.com/product/B0CHSK6M21?active=price_amazon",
+   "asin": "B0CHSK6M21",
+   "rank": 6,
    "label": "Best Price",
    "words": [
-    "dck277d2",
-    "dewalt",
-    "drill",
-    "driver",
-    "impact"
+    "battery",
+    "c425",
+    "camera",
+    "magcam",
+    "outdoor",
+    "powered",
+    "security",
+    "tapo",
+    "wireless"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Slate Blue",
+   "link": "https://camelcamelcamel.com/product/B0CZPHPJLN?active=price_amazon",
+   "asin": "B0CZPHPJLN",
+   "rank": 7,
+   "label": "Good Deal",
+   "words": [
+    "battery",
+    "beats",
+    "blue",
+    "headphones",
+    "hours",
+    "life",
+    "slate",
+    "solo"
    ]
   },
   {
@@ -180,26 +191,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Sonos Arc Ultra Soundbar with Dolby Atmos - Black",
-   "link": "https://camelcamelcamel.com/product/B0DFK28LBB?active=price_amazon",
-   "asin": "B0DFK28LBB",
-   "rank": 10,
-   "label": "Best Price",
-   "words": [
-    "atmos",
-    "black",
-    "dolby",
-    "sonos",
-    "soundbar",
-    "ultra"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Amazon Kindle Paperwhite 16GB (2024 model) \u2013 7\" glare-free display and weeks of battery life \u2013 Black",
    "link": "https://camelcamelcamel.com/product/B0CFPJYX7P?active=price_amazon",
    "asin": "B0CFPJYX7P",
-   "rank": 11,
+   "rank": 10,
    "label": "Good Deal",
    "words": [
     "16gb",
@@ -216,26 +211,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "AMD RYZEN 7 9800X3D 8-Core, 16-Thread Desktop Processor",
-   "link": "https://camelcamelcamel.com/product/B0DKFMSMYK?active=price_amazon",
-   "asin": "B0DKFMSMYK",
-   "rank": 12,
-   "label": "Good Deal",
-   "words": [
-    "9800x3d",
-    "core",
-    "desktop",
-    "processor",
-    "ryzen",
-    "thread"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Hisense 75\" U8 Series ULED Mini-LED 4K UHD Smart Google TV (75U8QG) - QLED, Native 165Hz, VRR 288, Up to LD5600, 5000 Nits, HDR10+, Dolby Vision IQ \u00b7 Atmos, IMAX Enhanced, 4.1.2 Ch Audio",
    "link": "https://camelcamelcamel.com/product/B0F1DV1Z1X?active=price_amazon",
    "asin": "B0F1DV1Z1X",
-   "rank": 13,
+   "rank": 11,
    "label": "Best Price",
    "words": [
     "165hz",
@@ -264,7 +243,7 @@
    "title": "Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Black",
    "link": "https://camelcamelcamel.com/product/B0F3PQHWTZ?active=price_amazon",
    "asin": "B0F3PQHWTZ",
-   "rank": 14,
+   "rank": 12,
    "label": "Good Deal",
    "words": [
     "1000xm6",
@@ -279,10 +258,29 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "Tapo 4K Outdoor Pan/Tilt Wireless Security Camera, Solar Charging, C660 KIT",
+   "link": "https://camelcamelcamel.com/product/B0F5LPQZPT?active=price_amazon",
+   "asin": "B0F5LPQZPT",
+   "rank": 13,
+   "label": "Best Price",
+   "words": [
+    "c660",
+    "camera",
+    "charging",
+    "outdoor",
+    "security",
+    "solar",
+    "tapo",
+    "tilt",
+    "wireless"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation",
    "link": "https://camelcamelcamel.com/product/B0FQFB8FMG?active=price_amazon",
    "asin": "B0FQFB8FMG",
-   "rank": 15,
+   "rank": 14,
    "label": "Best Price",
    "words": [
     "active",
@@ -299,7 +297,7 @@
    "title": "Amazon Echo Dot Max (newest model), Alexa speaker with room-filling sound and nearly 2x bass, Great for living rooms and medium-sized spaces, Designed for Alexa+, Graphite",
    "link": "https://camelcamelcamel.com/product/B0D6SX8VLQ?active=price_amazon",
    "asin": "B0D6SX8VLQ",
-   "rank": 16,
+   "rank": 15,
    "label": "Best Price",
    "words": [
     "alexa",
@@ -327,7 +325,7 @@
    "title": "WYZE Auto-Lock Bolt v2, Wi-Fi Fingerprint Smart Deadbolt",
    "link": "https://camelcamelcamel.com/product/B0FD3WMV2T?active=price_amazon",
    "asin": "B0FD3WMV2T",
-   "rank": 17,
+   "rank": 16,
    "label": "Best Price",
    "words": [
     "auto",
@@ -341,20 +339,36 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Denon AVR-X3900H 9.4 Channel AV Receiver, HEOS Multiroom Audio Streaming",
-   "link": "https://camelcamelcamel.com/product/B0GTWV9H18?active=price_amazon",
-   "asin": "B0GTWV9H18",
-   "rank": 18,
+   "title": "SteelSeries Arctis Nova Pro Omni Gaming Headset - Midnight Blue",
+   "link": "https://camelcamelcamel.com/product/B0GS77JQLF?active=price_amazon",
+   "asin": "B0GS77JQLF",
+   "rank": 17,
    "label": "Best Price",
    "words": [
-    "audio",
-    "channel",
-    "denon",
-    "heos",
-    "multiroom",
-    "receiver",
-    "streaming",
-    "x3900h"
+    "arctis",
+    "blue",
+    "gaming",
+    "headset",
+    "midnight",
+    "nova",
+    "omni",
+    "steelseries"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "ROG NUC 16 Gaming Mini PC, AI Desktop | Ultra 9 290HX Plus, RTX 5080 GPU",
+   "link": "https://camelcamelcamel.com/product/B0HB1PVWDK?active=price_amazon",
+   "asin": "B0HB1PVWDK",
+   "rank": 18,
+   "label": "Good Deal",
+   "words": [
+    "290hx",
+    "desktop",
+    "gaming",
+    "mini",
+    "plus",
+    "ultra"
    ]
   },
   {
