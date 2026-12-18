@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:48+00:00",
+ "updated": "2026-12-18T19:46+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -30,34 +30,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "ASUS ProArt Display PA32UCX-PK 32\u201d 4K HDR PC Monitor, 99% DCI-P3 99.5% Adobe RGB, DeltaE<1, 10-bit, IPS, Thunderbolt 3 USB-C HDMI, 1200nits, w/X-rite Calibrator, Compatible with Laptop & Mac Monitor",
-   "link": "https://camelcamelcamel.com/product/B088MKPYD4?active=price_amazon",
-   "asin": "B088MKPYD4",
-   "rank": 2,
-   "label": "Best Price",
-   "words": [
-    "1200nits",
-    "adobe",
-    "asus",
-    "calibrator",
-    "compatible",
-    "deltae",
-    "display",
-    "hdmi",
-    "laptop",
-    "monitor",
-    "pa32ucx",
-    "proart",
-    "rite",
-    "thunderbolt"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Sennheiser Momentum 4 Wireless Headphones, ANC, 60 Hr Battery, Black",
    "link": "https://camelcamelcamel.com/product/B0B6GHW1SX?active=price_amazon",
    "asin": "B0B6GHW1SX",
-   "rank": 3,
+   "rank": 2,
    "label": "Best Price",
    "words": [
     "battery",
@@ -73,7 +49,7 @@
    "title": "Marshall Acton III Bluetooth Home Speaker - Black",
    "link": "https://camelcamelcamel.com/product/B0BC27MM5Z?active=price_amazon",
    "asin": "B0BC27MM5Z",
-   "rank": 4,
+   "rank": 3,
    "label": "Best Price",
    "words": [
     "acton",
@@ -89,7 +65,7 @@
    "title": "Beats Studio Buds+ Earbuds, 36H Battery, Noise Cancelling - Black/Gold",
    "link": "https://camelcamelcamel.com/product/B0C2W1KLSS?active=price_amazon",
    "asin": "B0C2W1KLSS",
-   "rank": 5,
+   "rank": 4,
    "label": "Best Price",
    "words": [
     "battery",
@@ -108,7 +84,7 @@
    "title": "Wyze Offical: Window Mount for Wyze Cam OG, v3, v3 Pro, v4",
    "link": "https://camelcamelcamel.com/product/B0CB76X1MG?active=price_amazon",
    "asin": "B0CB76X1MG",
-   "rank": 6,
+   "rank": 5,
    "label": "Best Price",
    "words": [
     "mount",
@@ -122,7 +98,7 @@
    "title": "Tapo MagCam 2K+ Security Camera Wireless Outdoor, Battery Powered, C425",
    "link": "https://camelcamelcamel.com/product/B0CHSK6M21?active=price_amazon",
    "asin": "B0CHSK6M21",
-   "rank": 7,
+   "rank": 6,
    "label": "Best Price",
    "words": [
     "battery",
@@ -141,7 +117,7 @@
    "title": "Bose QuietComfort Earbuds - True Wireless Bluetooth Earbuds with Active Noise Cancellation and Mic, USB-C Charging, IPX4 Rating, Up to 8.5 Hours of Playtime, Black",
    "link": "https://camelcamelcamel.com/product/B0D8BZDPXB?active=price_amazon",
    "asin": "B0D8BZDPXB",
-   "rank": 8,
+   "rank": 7,
    "label": "Best Price",
    "words": [
     "active",
@@ -166,7 +142,7 @@
    "title": "Bose SoundLink Flex Bluetooth Speaker (2nd Gen) - Portable Outdoor Speaker with Hi-Fi Audio, Waterproof and Dustproof, USB-C, Up to 12 Hours Battery Life, Black",
    "link": "https://camelcamelcamel.com/product/B0D6WD2QSQ?active=price_amazon",
    "asin": "B0D6WD2QSQ",
-   "rank": 9,
+   "rank": 8,
    "label": "Best Price",
    "words": [
     "audio",
@@ -190,7 +166,7 @@
    "title": "Amazon Kindle Paperwhite 16GB (2024 model) \u2013 7\" glare-free display and weeks of battery life \u2013 Black",
    "link": "https://camelcamelcamel.com/product/B0CFPJYX7P?active=price_amazon",
    "asin": "B0CFPJYX7P",
-   "rank": 10,
+   "rank": 9,
    "label": "Good Deal",
    "words": [
     "16gb",
@@ -203,6 +179,25 @@
     "model",
     "paperwhite",
     "weeks"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Tapo Smart Door Lock for Front Door, Deadbolt, Fingerprint Keyless Entry",
+   "link": "https://camelcamelcamel.com/product/B0DKQQ6Z7Q?active=price_amazon",
+   "asin": "B0DKQQ6Z7Q",
+   "rank": 10,
+   "label": "Good Deal",
+   "words": [
+    "deadbolt",
+    "door",
+    "entry",
+    "fingerprint",
+    "front",
+    "keyless",
+    "lock",
+    "smart",
+    "tapo"
    ]
   },
   {
@@ -335,18 +330,20 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Apple AirPods Max 2 Wireless Over-Ear Headphones \u2013 Midnight",
-   "link": "https://camelcamelcamel.com/product/B0GSS4SGZR?active=price_amazon",
-   "asin": "B0GSS4SGZR",
+   "title": "AOC 27\" Gaming Monitor QHD 240Hz QD OLED NVIDIA G-SYNC Compatible Q27GAZDV",
+   "link": "https://camelcamelcamel.com/product/B0GT2JP76J?active=price_amazon",
+   "asin": "B0GT2JP76J",
    "rank": 17,
    "label": "Best Price",
    "words": [
-    "airpods",
-    "apple",
-    "headphones",
-    "midnight",
-    "over",
-    "wireless"
+    "240hz",
+    "compatible",
+    "gaming",
+    "monitor",
+    "nvidia",
+    "oled",
+    "q27gazdv",
+    "sync"
    ]
   },
   {
