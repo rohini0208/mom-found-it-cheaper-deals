@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:25+00:00",
+ "updated": "2026-12-18T12:48+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -105,10 +105,24 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "Wyze Offical: Window Mount for Wyze Cam OG, v3, v3 Pro, v4",
+   "link": "https://camelcamelcamel.com/product/B0CB76X1MG?active=price_amazon",
+   "asin": "B0CB76X1MG",
+   "rank": 6,
+   "label": "Best Price",
+   "words": [
+    "mount",
+    "offical",
+    "window",
+    "wyze"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "Tapo MagCam 2K+ Security Camera Wireless Outdoor, Battery Powered, C425",
    "link": "https://camelcamelcamel.com/product/B0CHSK6M21?active=price_amazon",
    "asin": "B0CHSK6M21",
-   "rank": 6,
+   "rank": 7,
    "label": "Best Price",
    "words": [
     "battery",
@@ -120,24 +134,6 @@
     "security",
     "tapo",
     "wireless"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Slate Blue",
-   "link": "https://camelcamelcamel.com/product/B0CZPHPJLN?active=price_amazon",
-   "asin": "B0CZPHPJLN",
-   "rank": 7,
-   "label": "Good Deal",
-   "words": [
-    "battery",
-    "beats",
-    "blue",
-    "headphones",
-    "hours",
-    "life",
-    "slate",
-    "solo"
    ]
   },
   {
@@ -339,20 +335,18 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "SteelSeries Arctis Nova Pro Omni Gaming Headset - Midnight Blue",
-   "link": "https://camelcamelcamel.com/product/B0GS77JQLF?active=price_amazon",
-   "asin": "B0GS77JQLF",
+   "title": "Apple AirPods Max 2 Wireless Over-Ear Headphones \u2013 Midnight",
+   "link": "https://camelcamelcamel.com/product/B0GSS4SGZR?active=price_amazon",
+   "asin": "B0GSS4SGZR",
    "rank": 17,
    "label": "Best Price",
    "words": [
-    "arctis",
-    "blue",
-    "gaming",
-    "headset",
+    "airpods",
+    "apple",
+    "headphones",
     "midnight",
-    "nova",
-    "omni",
-    "steelseries"
+    "over",
+    "wireless"
    ]
   },
   {
