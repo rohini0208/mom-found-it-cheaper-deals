@@ -1,7 +1,7 @@
 {
  "Hip2Save": {
-  "items": 49,
-  "with_code_or_coupon": 24
+  "items": 48,
+  "with_code_or_coupon": 20
  },
  "Fabulessly Frugal": {
   "items": 100,
@@ -23,5 +23,5 @@
   "items": 50,
   "with_code_or_coupon": 6
  },
- "_matched_deals": 13
+ "_matched_deals": 15
 }

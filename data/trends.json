@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T15:01+00:00",
+ "updated": "2026-12-19T19:08+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -263,28 +263,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "WYZE Bulb Cam - 2K Outdoor Security Camera, E26 Socket, 2.4GHz WiFi ONLY",
-   "link": "https://camelcamelcamel.com/product/B0DPKWGZ1D?active=price_amazon",
-   "asin": "B0DPKWGZ1D",
-   "rank": 14,
-   "label": "Best Price",
-   "words": [
-    "4ghz",
-    "bulb",
-    "camera",
-    "outdoor",
-    "security",
-    "socket",
-    "wifi",
-    "wyze"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation",
    "link": "https://camelcamelcamel.com/product/B0FQFB8FMG?active=price_amazon",
    "asin": "B0FQFB8FMG",
-   "rank": 15,
+   "rank": 14,
    "label": "Best Price",
    "words": [
     "active",
@@ -301,7 +283,7 @@
    "title": "Amazon Echo Dot Max (newest model), Alexa speaker with room-filling sound and nearly 2x bass, Great for living rooms and medium-sized spaces, Designed for Alexa+, Graphite",
    "link": "https://camelcamelcamel.com/product/B0D6SX8VLQ?active=price_amazon",
    "asin": "B0D6SX8VLQ",
-   "rank": 16,
+   "rank": 15,
    "label": "Best Price",
    "words": [
     "alexa",
@@ -329,7 +311,7 @@
    "title": "WYZE Auto-Lock Bolt v2, Wi-Fi Fingerprint Smart Deadbolt",
    "link": "https://camelcamelcamel.com/product/B0FD3WMV2T?active=price_amazon",
    "asin": "B0FD3WMV2T",
-   "rank": 17,
+   "rank": 16,
    "label": "Best Price",
    "words": [
     "auto",
@@ -339,6 +321,22 @@
     "lock",
     "smart",
     "wyze"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Apple AirPods Max 2 Wireless Over-Ear Headphones \u2013 Midnight",
+   "link": "https://camelcamelcamel.com/product/B0GSS4SGZR?active=price_amazon",
+   "asin": "B0GSS4SGZR",
+   "rank": 17,
+   "label": "Best Price",
+   "words": [
+    "airpods",
+    "apple",
+    "headphones",
+    "midnight",
+    "over",
+    "wireless"
    ]
   },
   {
