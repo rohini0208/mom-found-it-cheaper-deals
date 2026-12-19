@@ -1,4 +1,4 @@
-# Approval queue — 2026-12-18
+# Approval queue — 2026-12-19
 
 Reply with the numbers to approve, e.g. `post 1, q2; video 3; eng poll`. Nothing is posted until you say so.
 
@@ -6,11 +6,11 @@ Reply with the numbers to approve, e.g. `post 1, q2; video 3; eng poll`. Nothing
 ## Videos (0)
 
 ## Price-tier posts for the Page (0)
-## Pinterest pins (0) — folder pins/2026-12-18/ (pins.csv has title, description, link)
+## Pinterest pins (0) — folder pins/2026-12-19/ (pins.csv has title, description, link)
 
 ## Engagement drafts (Page)
-- **Poll:** What's your Black Friday budget this year?  Options: Under $50 / $50-150 / $150-300 / No limit, help me
-- **Ask:** Moms: what's the one thing you overpaid for last year? I'll find a better price.
+- **Poll:** Best stocking stuffer price?  Options: Under $5 / $5-10 / $10-20 / Price doesn't matter if it's cute
+- **Ask:** Drop one thing you're hunting for this week and I'll go find it cheaper. 👇
 - **Pin:** #ad New here? Every deal on https://momfounditcheaper.com/ is checked against Amazon before it's posted. Save the page and tell me what you want found cheaper. As an Amazon Associate I earn from qualifying purchases.
 
 ## Checklist before posting

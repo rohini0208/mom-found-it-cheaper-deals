@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "posts": [],
  "captions": {},
  "videos": [],
@@ -7,17 +7,17 @@
  "engagement": [
   {
    "type": "poll",
-   "text": "What's your Black Friday budget this year?",
+   "text": "Best stocking stuffer price?",
    "options": [
-    "Under $50",
-    "$50-150",
-    "$150-300",
-    "No limit, help me"
+    "Under $5",
+    "$5-10",
+    "$10-20",
+    "Price doesn't matter if it's cute"
    ]
   },
   {
    "type": "ask",
-   "text": "Moms: what's the one thing you overpaid for last year? I'll find a better price."
+   "text": "Drop one thing you're hunting for this week and I'll go find it cheaper. \ud83d\udc47"
   },
   {
    "type": "pin",
