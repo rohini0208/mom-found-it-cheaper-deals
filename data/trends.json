@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:15+00:00",
+ "updated": "2026-12-19T15:01+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -183,21 +183,18 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Tapo Smart Door Lock for Front Door, Deadbolt, Fingerprint Keyless Entry",
-   "link": "https://camelcamelcamel.com/product/B0DKQQ6Z7Q?active=price_amazon",
-   "asin": "B0DKQQ6Z7Q",
+   "title": "AMD RYZEN 7 9800X3D 8-Core, 16-Thread Desktop Processor",
+   "link": "https://camelcamelcamel.com/product/B0DKFMSMYK?active=price_amazon",
+   "asin": "B0DKFMSMYK",
    "rank": 10,
-   "label": "Good Deal",
+   "label": "Best Price",
    "words": [
-    "deadbolt",
-    "door",
-    "entry",
-    "fingerprint",
-    "front",
-    "keyless",
-    "lock",
-    "smart",
-    "tapo"
+    "9800x3d",
+    "core",
+    "desktop",
+    "processor",
+    "ryzen",
+    "thread"
    ]
   },
   {
@@ -266,21 +263,20 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Tapo 4K Outdoor Pan/Tilt Wireless Security Camera, Solar Charging, C660 KIT",
-   "link": "https://camelcamelcamel.com/product/B0F5LPQZPT?active=price_amazon",
-   "asin": "B0F5LPQZPT",
+   "title": "WYZE Bulb Cam - 2K Outdoor Security Camera, E26 Socket, 2.4GHz WiFi ONLY",
+   "link": "https://camelcamelcamel.com/product/B0DPKWGZ1D?active=price_amazon",
+   "asin": "B0DPKWGZ1D",
    "rank": 14,
    "label": "Best Price",
    "words": [
-    "c660",
+    "4ghz",
+    "bulb",
     "camera",
-    "charging",
     "outdoor",
     "security",
-    "solar",
-    "tapo",
-    "tilt",
-    "wireless"
+    "socket",
+    "wifi",
+    "wyze"
    ]
   },
   {
