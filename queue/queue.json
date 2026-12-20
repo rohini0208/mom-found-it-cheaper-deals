@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "posts": [],
  "captions": {},
  "videos": [],
@@ -7,22 +7,27 @@
  "engagement": [
   {
    "type": "poll",
-   "text": "Best stocking stuffer price?",
+   "text": "Where do you shop most?",
    "options": [
-    "Under $5",
-    "$5-10",
-    "$10-20",
-    "Price doesn't matter if it's cute"
+    "Amazon",
+    "Walmart",
+    "Target",
+    "Costco"
    ]
   },
   {
    "type": "ask",
-   "text": "Drop one thing you're hunting for this week and I'll go find it cheaper. \ud83d\udc47"
+   "text": "Deal or dud? Comment DEAL if you'd buy today's top find, DUD if you'd pass."
   },
   {
    "type": "pin",
    "text": "#ad New here? Every deal on https://momfounditcheaper.com/ is checked against Amazon before it's posted. Save the page and tell me what you want found cheaper. As an Amazon Associate I earn from qualifying purchases."
   }
  ],
- "tier_posts": []
+ "tier_posts": [
+  {
+   "tier": "Under $10",
+   "text": "#ad Under $10 finds today (each one checked against Amazon before posting; prices can change):\n1. ARTIKA Sewing Kit for Adults and Kids \u2014 $5.00 (was $9.99)\n2. OREO Rudolph Red Creme Chocolate Sandwich Holiday Cookies \u2014 $3.97\n3. Burt's Bees Tips and Toes Kit Gift Set \u2014 $7.94\n\nAll of them, with links: https://momfounditcheaper.com/#under-10\nAs an Amazon Associate I earn from qualifying purchases."
+  }
+ ]
 }
