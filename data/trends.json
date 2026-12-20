@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:02+00:00",
+ "updated": "2026-12-20T12:19+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -81,24 +81,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Wyze Offical: Window Mount for Wyze Cam OG, v3, v3 Pro, v4",
-   "link": "https://camelcamelcamel.com/product/B0CB76X1MG?active=price_amazon",
-   "asin": "B0CB76X1MG",
-   "rank": 5,
-   "label": "Best Price",
-   "words": [
-    "mount",
-    "offical",
-    "window",
-    "wyze"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Tapo MagCam 2K+ Security Camera Wireless Outdoor, Battery Powered, C425",
    "link": "https://camelcamelcamel.com/product/B0CHSK6M21?active=price_amazon",
    "asin": "B0CHSK6M21",
-   "rank": 6,
+   "rank": 5,
    "label": "Best Price",
    "words": [
     "battery",
@@ -110,6 +96,23 @@
     "security",
     "tapo",
     "wireless"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Ultimate Ears WONDERBOOM 4 Portable Waterproof Speaker - Black",
+   "link": "https://camelcamelcamel.com/product/B0BRXJ9WTD?active=price_amazon",
+   "asin": "B0BRXJ9WTD",
+   "rank": 6,
+   "label": "Best Price",
+   "words": [
+    "black",
+    "ears",
+    "portable",
+    "speaker",
+    "ultimate",
+    "waterproof",
+    "wonderboom"
    ]
   },
   {
@@ -163,10 +166,26 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "Sonos Arc Ultra Soundbar with Dolby Atmos - Black",
+   "link": "https://camelcamelcamel.com/product/B0DFK28LBB?active=price_amazon",
+   "asin": "B0DFK28LBB",
+   "rank": 9,
+   "label": "Best Price",
+   "words": [
+    "atmos",
+    "black",
+    "dolby",
+    "sonos",
+    "soundbar",
+    "ultra"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "Amazon Kindle Paperwhite 16GB (2024 model) \u2013 7\" glare-free display and weeks of battery life \u2013 Black",
    "link": "https://camelcamelcamel.com/product/B0CFPJYX7P?active=price_amazon",
    "asin": "B0CFPJYX7P",
-   "rank": 9,
+   "rank": 10,
    "label": "Good Deal",
    "words": [
     "16gb",
@@ -186,7 +205,7 @@
    "title": "AMD RYZEN 7 9800X3D 8-Core, 16-Thread Desktop Processor",
    "link": "https://camelcamelcamel.com/product/B0DKFMSMYK?active=price_amazon",
    "asin": "B0DKFMSMYK",
-   "rank": 10,
+   "rank": 11,
    "label": "Best Price",
    "words": [
     "9800x3d",
@@ -202,7 +221,7 @@
    "title": "CAP 1200lb Hex Dumbbell Set with 2-Tier Storage Rack, Chrome Grip",
    "link": "https://camelcamelcamel.com/product/B0DNGDR6R6?active=price_amazon",
    "asin": "B0DNGDR6R6",
-   "rank": 11,
+   "rank": 12,
    "label": "Good Deal",
    "words": [
     "1200lb",
@@ -219,7 +238,7 @@
    "title": "Hisense 75\" U8 Series ULED Mini-LED 4K UHD Smart Google TV (75U8QG) - QLED, Native 165Hz, VRR 288, Up to LD5600, 5000 Nits, HDR10+, Dolby Vision IQ \u00b7 Atmos, IMAX Enhanced, 4.1.2 Ch Audio",
    "link": "https://camelcamelcamel.com/product/B0F1DV1Z1X?active=price_amazon",
    "asin": "B0F1DV1Z1X",
-   "rank": 12,
+   "rank": 13,
    "label": "Best Price",
    "words": [
     "165hz",
@@ -248,7 +267,7 @@
    "title": "Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Black",
    "link": "https://camelcamelcamel.com/product/B0F3PQHWTZ?active=price_amazon",
    "asin": "B0F3PQHWTZ",
-   "rank": 13,
+   "rank": 14,
    "label": "Good Deal",
    "words": [
     "1000xm6",
@@ -266,7 +285,7 @@
    "title": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation",
    "link": "https://camelcamelcamel.com/product/B0FQFB8FMG?active=price_amazon",
    "asin": "B0FQFB8FMG",
-   "rank": 14,
+   "rank": 15,
    "label": "Best Price",
    "words": [
     "active",
@@ -283,7 +302,7 @@
    "title": "Amazon Echo Dot Max (newest model), Alexa speaker with room-filling sound and nearly 2x bass, Great for living rooms and medium-sized spaces, Designed for Alexa+, Graphite",
    "link": "https://camelcamelcamel.com/product/B0D6SX8VLQ?active=price_amazon",
    "asin": "B0D6SX8VLQ",
-   "rank": 15,
+   "rank": 16,
    "label": "Best Price",
    "words": [
     "alexa",
@@ -311,7 +330,7 @@
    "title": "WYZE Auto-Lock Bolt v2, Wi-Fi Fingerprint Smart Deadbolt",
    "link": "https://camelcamelcamel.com/product/B0FD3WMV2T?active=price_amazon",
    "asin": "B0FD3WMV2T",
-   "rank": 16,
+   "rank": 17,
    "label": "Best Price",
    "words": [
     "auto",
@@ -321,22 +340,6 @@
     "lock",
     "smart",
     "wyze"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "Apple AirPods Max 2 Wireless Over-Ear Headphones \u2013 Midnight",
-   "link": "https://camelcamelcamel.com/product/B0GSS4SGZR?active=price_amazon",
-   "asin": "B0GSS4SGZR",
-   "rank": 17,
-   "label": "Best Price",
-   "words": [
-    "airpods",
-    "apple",
-    "headphones",
-    "midnight",
-    "over",
-    "wireless"
    ]
   },
   {
