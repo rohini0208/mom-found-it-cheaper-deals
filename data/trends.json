@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:37+00:00",
+ "updated": "2026-12-21T21:06+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -30,10 +30,25 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "Fractal Design Pop Silent Black Solid",
+   "link": "https://camelcamelcamel.com/product/B08KTMY385?active=price_amazon",
+   "asin": "B08KTMY385",
+   "rank": 2,
+   "label": "Best Price",
+   "words": [
+    "black",
+    "design",
+    "fractal",
+    "silent",
+    "solid"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "Sennheiser Momentum 4 Wireless Headphones, ANC, 60 Hr Battery, Black",
    "link": "https://camelcamelcamel.com/product/B0B6GHW1SX?active=price_amazon",
    "asin": "B0B6GHW1SX",
-   "rank": 2,
+   "rank": 3,
    "label": "Best Price",
    "words": [
     "battery",
@@ -49,7 +64,7 @@
    "title": "Marshall Acton III Bluetooth Home Speaker - Black",
    "link": "https://camelcamelcamel.com/product/B0BC27MM5Z?active=price_amazon",
    "asin": "B0BC27MM5Z",
-   "rank": 3,
+   "rank": 4,
    "label": "Best Price",
    "words": [
     "acton",
@@ -65,7 +80,7 @@
    "title": "Tapo MagCam 2K+ Security Camera Wireless Outdoor, Battery Powered, C425",
    "link": "https://camelcamelcamel.com/product/B0CHSK6M21?active=price_amazon",
    "asin": "B0CHSK6M21",
-   "rank": 4,
+   "rank": 5,
    "label": "Best Price",
    "words": [
     "battery",
@@ -81,19 +96,29 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Ultimate Ears WONDERBOOM 4 Portable Waterproof Speaker - Black",
-   "link": "https://camelcamelcamel.com/product/B0BRXJ9WTD?active=price_amazon",
-   "asin": "B0BRXJ9WTD",
-   "rank": 5,
+   "title": "Bose SoundLink Max Bluetooth Speaker - Portable Wireless Party Speaker, IP67 Waterproof, Rope Handle, Up to 20 Hours of Playtime, USB-C, Built-in 3.5mm AUX Input, Blue Dusk",
+   "link": "https://camelcamelcamel.com/product/B0CVLD42PD?active=price_amazon",
+   "asin": "B0CVLD42PD",
+   "rank": 6,
    "label": "Best Price",
    "words": [
-    "black",
-    "ears",
+    "blue",
+    "bluetooth",
+    "bose",
+    "built",
+    "dusk",
+    "handle",
+    "hours",
+    "input",
+    "ip67",
+    "party",
+    "playtime",
     "portable",
+    "rope",
+    "soundlink",
     "speaker",
-    "ultimate",
     "waterproof",
-    "wonderboom"
+    "wireless"
    ]
   },
   {
@@ -101,7 +126,7 @@
    "title": "Bose QuietComfort Earbuds - True Wireless Bluetooth Earbuds with Active Noise Cancellation and Mic, USB-C Charging, IPX4 Rating, Up to 8.5 Hours of Playtime, Black",
    "link": "https://camelcamelcamel.com/product/B0D8BZDPXB?active=price_amazon",
    "asin": "B0D8BZDPXB",
-   "rank": 6,
+   "rank": 7,
    "label": "Best Price",
    "words": [
     "active",
@@ -126,7 +151,7 @@
    "title": "Bose SoundLink Flex Bluetooth Speaker (2nd Gen) - Portable Outdoor Speaker with Hi-Fi Audio, Waterproof and Dustproof, USB-C, Up to 12 Hours Battery Life, Black",
    "link": "https://camelcamelcamel.com/product/B0D6WD2QSQ?active=price_amazon",
    "asin": "B0D6WD2QSQ",
-   "rank": 7,
+   "rank": 8,
    "label": "Best Price",
    "words": [
     "audio",
@@ -147,53 +172,22 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Sonos Arc Ultra Soundbar with Dolby Atmos - Black",
-   "link": "https://camelcamelcamel.com/product/B0DFK28LBB?active=price_amazon",
-   "asin": "B0DFK28LBB",
-   "rank": 8,
-   "label": "Best Price",
-   "words": [
-    "atmos",
-    "black",
-    "dolby",
-    "sonos",
-    "soundbar",
-    "ultra"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "AMD RYZEN 7 9800X3D 8-Core, 16-Thread Desktop Processor",
-   "link": "https://camelcamelcamel.com/product/B0DKFMSMYK?active=price_amazon",
-   "asin": "B0DKFMSMYK",
+   "title": "Amazon Kindle Paperwhite 16GB (2024 model) \u2013 7\" glare-free display and weeks of battery life \u2013 Black",
+   "link": "https://camelcamelcamel.com/product/B0CFPJYX7P?active=price_amazon",
+   "asin": "B0CFPJYX7P",
    "rank": 9,
-   "label": "Best Price",
-   "words": [
-    "9800x3d",
-    "core",
-    "desktop",
-    "processor",
-    "ryzen",
-    "thread"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "Tapo Smart Door Lock for Front Door, Deadbolt, Fingerprint Keyless Entry",
-   "link": "https://camelcamelcamel.com/product/B0DKQQ6Z7Q?active=price_amazon",
-   "asin": "B0DKQQ6Z7Q",
-   "rank": 10,
    "label": "Good Deal",
    "words": [
-    "deadbolt",
-    "door",
-    "entry",
-    "fingerprint",
-    "front",
-    "keyless",
-    "lock",
-    "smart",
-    "tapo"
+    "16gb",
+    "battery",
+    "black",
+    "display",
+    "glare",
+    "kindle",
+    "life",
+    "model",
+    "paperwhite",
+    "weeks"
    ]
   },
   {
@@ -201,7 +195,7 @@
    "title": "Beats Powerbeats Pro 2 Earbuds, HR Monitor, 45H Battery - Hyper Purple",
    "link": "https://camelcamelcamel.com/product/B0DT25FKCH?active=price_amazon",
    "asin": "B0DT25FKCH",
-   "rank": 11,
+   "rank": 10,
    "label": "Best Price",
    "words": [
     "battery",
@@ -218,7 +212,7 @@
    "title": "CAP 1200lb Hex Dumbbell Set with 2-Tier Storage Rack, Chrome Grip",
    "link": "https://camelcamelcamel.com/product/B0DNGDR6R6?active=price_amazon",
    "asin": "B0DNGDR6R6",
-   "rank": 12,
+   "rank": 11,
    "label": "Good Deal",
    "words": [
     "1200lb",
@@ -235,7 +229,7 @@
    "title": "Hisense 75\" U8 Series ULED Mini-LED 4K UHD Smart Google TV (75U8QG) - QLED, Native 165Hz, VRR 288, Up to LD5600, 5000 Nits, HDR10+, Dolby Vision IQ \u00b7 Atmos, IMAX Enhanced, 4.1.2 Ch Audio",
    "link": "https://camelcamelcamel.com/product/B0F1DV1Z1X?active=price_amazon",
    "asin": "B0F1DV1Z1X",
-   "rank": 13,
+   "rank": 12,
    "label": "Best Price",
    "words": [
     "165hz",
@@ -264,7 +258,7 @@
    "title": "Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Black",
    "link": "https://camelcamelcamel.com/product/B0F3PQHWTZ?active=price_amazon",
    "asin": "B0F3PQHWTZ",
-   "rank": 14,
+   "rank": 13,
    "label": "Good Deal",
    "words": [
     "1000xm6",
@@ -282,7 +276,7 @@
    "title": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation",
    "link": "https://camelcamelcamel.com/product/B0FQFB8FMG?active=price_amazon",
    "asin": "B0FQFB8FMG",
-   "rank": 15,
+   "rank": 14,
    "label": "Best Price",
    "words": [
     "active",
@@ -299,7 +293,7 @@
    "title": "Amazon Echo Dot Max (newest model), Alexa speaker with room-filling sound and nearly 2x bass, Great for living rooms and medium-sized spaces, Designed for Alexa+, Graphite",
    "link": "https://camelcamelcamel.com/product/B0D6SX8VLQ?active=price_amazon",
    "asin": "B0D6SX8VLQ",
-   "rank": 16,
+   "rank": 15,
    "label": "Best Price",
    "words": [
     "alexa",
@@ -327,7 +321,7 @@
    "title": "WYZE Auto-Lock Bolt v2, Wi-Fi Fingerprint Smart Deadbolt",
    "link": "https://camelcamelcamel.com/product/B0FD3WMV2T?active=price_amazon",
    "asin": "B0FD3WMV2T",
-   "rank": 17,
+   "rank": 16,
    "label": "Best Price",
    "words": [
     "auto",
@@ -344,7 +338,7 @@
    "title": "Apple AirPods Max 2 Wireless Over-Ear Headphones \u2013 Midnight",
    "link": "https://camelcamelcamel.com/product/B0GSS4SGZR?active=price_amazon",
    "asin": "B0GSS4SGZR",
-   "rank": 18,
+   "rank": 17,
    "label": "Best Price",
    "words": [
     "airpods",
@@ -360,7 +354,7 @@
    "title": "ROG NUC 16 Gaming Mini PC, AI Desktop | Ultra 9 290HX Plus, RTX 5080 GPU",
    "link": "https://camelcamelcamel.com/product/B0HB1PVWDK?active=price_amazon",
    "asin": "B0HB1PVWDK",
-   "rank": 19,
+   "rank": 18,
    "label": "Good Deal",
    "words": [
     "290hx",
@@ -376,7 +370,7 @@
    "title": "XBOX Series X | X25 Special Edition Gaming Console | 1TB SSD",
    "link": "https://camelcamelcamel.com/product/B0HFM9NTC1?active=price_amazon",
    "asin": "B0HFM9NTC1",
-   "rank": 20,
+   "rank": 19,
    "label": "Best Price",
    "words": [
     "console",
@@ -385,6 +379,23 @@
     "series",
     "special",
     "xbox"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Apple AirPods 5 Wireless Earbuds with Active Noise Cancellation",
+   "link": "https://camelcamelcamel.com/product/B0HJB69GJL?active=price_amazon",
+   "asin": "B0HJB69GJL",
+   "rank": 20,
+   "label": "Best Price",
+   "words": [
+    "active",
+    "airpods",
+    "apple",
+    "cancellation",
+    "earbuds",
+    "noise",
+    "wireless"
    ]
   },
   {
