@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T02:41+00:00",
+ "updated": "2026-12-22T10:16+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -96,28 +96,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Slate Blue",
-   "link": "https://camelcamelcamel.com/product/B0CZPHPJLN?active=price_amazon",
-   "asin": "B0CZPHPJLN",
-   "rank": 6,
-   "label": "Good Deal",
-   "words": [
-    "battery",
-    "beats",
-    "blue",
-    "headphones",
-    "hours",
-    "life",
-    "slate",
-    "solo"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Bose SoundLink Max Bluetooth Speaker - Portable Wireless Party Speaker, IP67 Waterproof, Rope Handle, Up to 20 Hours of Playtime, USB-C, Built-in 3.5mm AUX Input, Blue Dusk",
    "link": "https://camelcamelcamel.com/product/B0CVLD42PD?active=price_amazon",
    "asin": "B0CVLD42PD",
-   "rank": 7,
+   "rank": 6,
    "label": "Best Price",
    "words": [
     "blue",
@@ -144,7 +126,7 @@
    "title": "Bose QuietComfort Earbuds - True Wireless Bluetooth Earbuds with Active Noise Cancellation and Mic, USB-C Charging, IPX4 Rating, Up to 8.5 Hours of Playtime, Black",
    "link": "https://camelcamelcamel.com/product/B0D8BZDPXB?active=price_amazon",
    "asin": "B0D8BZDPXB",
-   "rank": 8,
+   "rank": 7,
    "label": "Best Price",
    "words": [
     "active",
@@ -169,7 +151,7 @@
    "title": "Bose SoundLink Flex Bluetooth Speaker (2nd Gen) - Portable Outdoor Speaker with Hi-Fi Audio, Waterproof and Dustproof, USB-C, Up to 12 Hours Battery Life, Black",
    "link": "https://camelcamelcamel.com/product/B0D6WD2QSQ?active=price_amazon",
    "asin": "B0D6WD2QSQ",
-   "rank": 9,
+   "rank": 8,
    "label": "Best Price",
    "words": [
     "audio",
@@ -186,6 +168,26 @@
     "soundlink",
     "speaker",
     "waterproof"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Amazon Kindle Paperwhite 16GB (2024 model) \u2013 7\" glare-free display and weeks of battery life \u2013 Black",
+   "link": "https://camelcamelcamel.com/product/B0CFPJYX7P?active=price_amazon",
+   "asin": "B0CFPJYX7P",
+   "rank": 9,
+   "label": "Good Deal",
+   "words": [
+    "16gb",
+    "battery",
+    "black",
+    "display",
+    "glare",
+    "kindle",
+    "life",
+    "model",
+    "paperwhite",
+    "weeks"
    ]
   },
   {
@@ -288,25 +290,10 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Hyrule Warriors: Age of Imprisonment (Nintendo Switch 2)",
-   "link": "https://camelcamelcamel.com/product/B0FQY8RGQ6?active=price_amazon",
-   "asin": "B0FQY8RGQ6",
-   "rank": 15,
-   "label": "Best Price",
-   "words": [
-    "hyrule",
-    "imprisonment",
-    "nintendo",
-    "switch",
-    "warriors"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
    "title": "Amazon Echo Dot Max (newest model), Alexa speaker with room-filling sound and nearly 2x bass, Great for living rooms and medium-sized spaces, Designed for Alexa+, Graphite",
    "link": "https://camelcamelcamel.com/product/B0D6SX8VLQ?active=price_amazon",
    "asin": "B0D6SX8VLQ",
-   "rank": 16,
+   "rank": 15,
    "label": "Best Price",
    "words": [
     "alexa",
@@ -334,7 +321,7 @@
    "title": "WYZE Auto-Lock Bolt v2, Wi-Fi Fingerprint Smart Deadbolt",
    "link": "https://camelcamelcamel.com/product/B0FD3WMV2T?active=price_amazon",
    "asin": "B0FD3WMV2T",
-   "rank": 17,
+   "rank": 16,
    "label": "Best Price",
    "words": [
     "auto",
@@ -344,6 +331,22 @@
     "lock",
     "smart",
     "wyze"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
+   "title": "Apple AirPods Max 2 Wireless Over-Ear Headphones \u2013 Midnight",
+   "link": "https://camelcamelcamel.com/product/B0GSS4SGZR?active=price_amazon",
+   "asin": "B0GSS4SGZR",
+   "rank": 17,
+   "label": "",
+   "words": [
+    "airpods",
+    "apple",
+    "headphones",
+    "midnight",
+    "over",
+    "wireless"
    ]
   },
   {
@@ -380,24 +383,18 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Bose Ultra Open Earbuds (2nd Gen) - Open-Ear, Clip-On, Wireless Earbuds, Bluetooth, Wireless Charging, Up to 28 Hrs, Ideal for Traveling, School, Office, Black",
-   "link": "https://camelcamelcamel.com/product/B0HF8PYLWS?active=price_amazon",
-   "asin": "B0HF8PYLWS",
+   "title": "Apple AirPods 5 Wireless Earbuds with Active Noise Cancellation",
+   "link": "https://camelcamelcamel.com/product/B0HJB69GJL?active=price_amazon",
+   "asin": "B0HJB69GJL",
    "rank": 20,
    "label": "Best Price",
    "words": [
-    "black",
-    "bluetooth",
-    "bose",
-    "charging",
-    "clip",
+    "active",
+    "airpods",
+    "apple",
+    "cancellation",
     "earbuds",
-    "ideal",
-    "office",
-    "open",
-    "school",
-    "traveling",
-    "ultra",
+    "noise",
     "wireless"
    ]
   },
