@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:21+00:00",
+ "updated": "2026-12-23T01:25+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -276,7 +276,7 @@
    "link": "https://camelcamelcamel.com/product/B0FQFB8FMG?active=price_amazon",
    "asin": "B0FQFB8FMG",
    "rank": 14,
-   "label": "Best Price",
+   "label": "Good Deal",
    "words": [
     "active",
     "airpods",
@@ -321,7 +321,7 @@
    "link": "https://camelcamelcamel.com/product/B0GSS4SGZR?active=price_amazon",
    "asin": "B0GSS4SGZR",
    "rank": 16,
-   "label": "Best Price",
+   "label": "",
    "words": [
     "airpods",
     "apple",
@@ -349,10 +349,38 @@
   },
   {
    "source": "camelcamelcamel popular",
+   "title": "Bose SoundLink Micro Portable Bluetooth Speaker (2nd Gen), Wireless Outdoor Speaker, Up to 12 Hours Battery Life, Waterproof and Dustproof, Dewdrop Mint - Limited Edition Color",
+   "link": "https://camelcamelcamel.com/product/B0H262GRNS?active=price_amazon",
+   "asin": "B0H262GRNS",
+   "rank": 18,
+   "label": "Best Price",
+   "words": [
+    "battery",
+    "bluetooth",
+    "bose",
+    "color",
+    "dewdrop",
+    "dustproof",
+    "edition",
+    "hours",
+    "life",
+    "limited",
+    "micro",
+    "mint",
+    "outdoor",
+    "portable",
+    "soundlink",
+    "speaker",
+    "waterproof",
+    "wireless"
+   ]
+  },
+  {
+   "source": "camelcamelcamel popular",
    "title": "XBOX Series X | X25 Special Edition Gaming Console | 1TB SSD",
    "link": "https://camelcamelcamel.com/product/B0HFM9NTC1?active=price_amazon",
    "asin": "B0HFM9NTC1",
-   "rank": 18,
+   "rank": 19,
    "label": "Best Price",
    "words": [
     "console",
@@ -368,7 +396,7 @@
    "title": "Bose Ultra Open Earbuds (2nd Gen) - Open-Ear, Clip-On, Wireless Earbuds, Bluetooth, Wireless Charging, Up to 28 Hrs, Ideal for Traveling, School, Office, Black",
    "link": "https://camelcamelcamel.com/product/B0HF8PYLWS?active=price_amazon",
    "asin": "B0HF8PYLWS",
-   "rank": 19,
+   "rank": 20,
    "label": "Best Price",
    "words": [
     "black",
@@ -384,32 +412,6 @@
     "traveling",
     "ultra",
     "wireless"
-   ]
-  },
-  {
-   "source": "camelcamelcamel popular",
-   "title": "Amazon Echo Dot (newest model), Compact smart speaker with brilliant sound and smart home hub, Great for apartments, bedrooms, home offices, Designed for Alexa+, Graphite",
-   "link": "https://camelcamelcamel.com/product/B0FXN2JWST?active=price_amazon",
-   "asin": "B0FXN2JWST",
-   "rank": 20,
-   "label": "Best Price",
-   "words": [
-    "alexa",
-    "apartments",
-    "bedrooms",
-    "brilliant",
-    "compact",
-    "designed",
-    "echo",
-    "graphite",
-    "great",
-    "home",
-    "model",
-    "newest",
-    "offices",
-    "smart",
-    "sound",
-    "speaker"
    ]
   },
   {
