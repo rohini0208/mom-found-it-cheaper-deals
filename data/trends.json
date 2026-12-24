@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:01+00:00",
+ "updated": "2026-12-24T01:30+00:00",
  "status": {
   "TikTok Made Me Buy It (Reddit)": "error: HTTP Error 404: Not Found",
   "Amazon finds (Reddit)": "error: HTTP Error 429: Too Many Requests",
@@ -98,7 +98,7 @@
   },
   {
    "source": "camelcamelcamel popular",
-   "title": "Bose SoundLink Max Bluetooth Speaker - Portable Wireless Party Speaker, IP67 Waterproof, Rope Handle, Up to 20 Hours of Playtime, USB-C, Built-in 3.5mm AUX Input, Blue Dusk",
+   "title": "Bose SoundLink Max Bluetooth Speaker, IP67 Waterproof, Blue Dusk",
    "link": "https://camelcamelcamel.com/product/B0CVLD42PD?active=price_amazon",
    "asin": "B0CVLD42PD",
    "rank": 6,
@@ -107,20 +107,11 @@
     "blue",
     "bluetooth",
     "bose",
-    "built",
     "dusk",
-    "handle",
-    "hours",
-    "input",
     "ip67",
-    "party",
-    "playtime",
-    "portable",
-    "rope",
     "soundlink",
     "speaker",
-    "waterproof",
-    "wireless"
+    "waterproof"
    ]
   },
   {
@@ -304,7 +295,7 @@
    "link": "https://camelcamelcamel.com/product/B0GSS4SGZR?active=price_amazon",
    "asin": "B0GSS4SGZR",
    "rank": 15,
-   "label": "Best Price",
+   "label": "",
    "words": [
     "airpods",
     "apple",
