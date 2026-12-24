@@ -1,4 +1,4 @@
-# Approval queue — 2026-12-23
+# Approval queue — 2026-12-24
 
 Reply with the numbers to approve, e.g. `post 1, q2; video 3; eng poll`. Nothing is posted until you say so.
 
@@ -6,11 +6,11 @@ Reply with the numbers to approve, e.g. `post 1, q2; video 3; eng poll`. Nothing
 ## Videos (0)
 
 ## Price-tier posts for the Page (0)
-## Pinterest pins (0) — folder pins/2026-12-23/ (pins.csv has title, description, link)
+## Pinterest pins (0) — folder pins/2026-12-24/ (pins.csv has title, description, link)
 
 ## Engagement drafts (Page)
-- **Poll:** Which would you grab first?  Options: Kitchen gadget / Kids' toy / Cozy home find / Beauty steal
-- **Ask:** Gift shopping this week? Say 'toddler', 'grade school' or 'teen' and I'll post three finds under $20 for that group.
+- **Poll:** Where do you shop most?  Options: Amazon / Walmart / Target / Costco
+- **Ask:** Deal or dud? Comment DEAL if you'd buy today's top find, DUD if you'd pass.
 - **Pin:** #ad New here? Every deal on https://momfounditcheaper.com/ is checked against Amazon before it's posted. Save the page and tell me what you want found cheaper. As an Amazon Associate I earn from qualifying purchases.
 
 ## Checklist before posting

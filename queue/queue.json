@@ -1,5 +1,5 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "posts": [],
  "captions": {},
  "videos": [],
@@ -7,17 +7,17 @@
  "engagement": [
   {
    "type": "poll",
-   "text": "Which would you grab first?",
+   "text": "Where do you shop most?",
    "options": [
-    "Kitchen gadget",
-    "Kids' toy",
-    "Cozy home find",
-    "Beauty steal"
+    "Amazon",
+    "Walmart",
+    "Target",
+    "Costco"
    ]
   },
   {
    "type": "ask",
-   "text": "Gift shopping this week? Say 'toddler', 'grade school' or 'teen' and I'll post three finds under $20 for that group."
+   "text": "Deal or dud? Comment DEAL if you'd buy today's top find, DUD if you'd pass."
   },
   {
    "type": "pin",
