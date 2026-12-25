@@ -1,5 +1,5 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "posts": [],
  "captions": {},
  "videos": [],
@@ -7,22 +7,27 @@
  "engagement": [
   {
    "type": "poll",
-   "text": "Where do you shop most?",
+   "text": "Which would you grab first?",
    "options": [
-    "Amazon",
-    "Walmart",
-    "Target",
-    "Costco"
+    "Kitchen gadget",
+    "Kids' toy",
+    "Cozy home find",
+    "Beauty steal"
    ]
   },
   {
    "type": "ask",
-   "text": "Deal or dud? Comment DEAL if you'd buy today's top find, DUD if you'd pass."
+   "text": "Drop one thing you're hunting for this week and I'll go find it cheaper. \ud83d\udc47"
   },
   {
    "type": "pin",
    "text": "#ad New here? Every deal on https://momfounditcheaper.com/ is checked against Amazon before it's posted. Save the page and tell me what you want found cheaper. As an Amazon Associate I earn from qualifying purchases."
   }
  ],
- "tier_posts": []
+ "tier_posts": [
+  {
+   "tier": "Under $10",
+   "text": "#ad Under $10 finds today (each one checked against Amazon before posting; prices can change):\n1. Crayola Brush Tip Acrylic Paint Markers \u2014 $8.08\n2. MRS. MEYER'S CLEAN DAY Hand Soap \u2014 $5.29\n3. Swiss Miss Milk Chocolate Flavor Hot Cocoa Mix \u2014 $6.68\n\nAll of them, with links: https://momfounditcheaper.com/#under-10\nAs an Amazon Associate I earn from qualifying purchases."
+  }
+ ]
 }

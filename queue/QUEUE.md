@@ -1,16 +1,27 @@
-# Approval queue — 2026-12-24
+# Approval queue — 2026-12-25
 
 Reply with the numbers to approve, e.g. `post 1, q2; video 3; eng poll`. Nothing is posted until you say so.
 
 ## Posts that passed strict QA (0)
 ## Videos (0)
 
-## Price-tier posts for the Page (0)
-## Pinterest pins (0) — folder pins/2026-12-24/ (pins.csv has title, description, link)
+## Price-tier posts for the Page (1)
+### Under $10
+```
+#ad Under $10 finds today (each one checked against Amazon before posting; prices can change):
+1. Crayola Brush Tip Acrylic Paint Markers — $8.08
+2. MRS. MEYER'S CLEAN DAY Hand Soap — $5.29
+3. Swiss Miss Milk Chocolate Flavor Hot Cocoa Mix — $6.68
+
+All of them, with links: https://momfounditcheaper.com/#under-10
+As an Amazon Associate I earn from qualifying purchases.
+```
+
+## Pinterest pins (0) — folder pins/2026-12-25/ (pins.csv has title, description, link)
 
 ## Engagement drafts (Page)
-- **Poll:** Where do you shop most?  Options: Amazon / Walmart / Target / Costco
-- **Ask:** Deal or dud? Comment DEAL if you'd buy today's top find, DUD if you'd pass.
+- **Poll:** Which would you grab first?  Options: Kitchen gadget / Kids' toy / Cozy home find / Beauty steal
+- **Ask:** Drop one thing you're hunting for this week and I'll go find it cheaper. 👇
 - **Pin:** #ad New here? Every deal on https://momfounditcheaper.com/ is checked against Amazon before it's posted. Save the page and tell me what you want found cheaper. As an Amazon Associate I earn from qualifying purchases.
 
 ## Checklist before posting
