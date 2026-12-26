@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "posts": [],
  "captions": {},
  "videos": [],
@@ -17,17 +17,12 @@
   },
   {
    "type": "ask",
-   "text": "Drop one thing you're hunting for this week and I'll go find it cheaper. \ud83d\udc47"
+   "text": "Moms: what's the one thing you overpaid for last year? I'll find a better price."
   },
   {
    "type": "pin",
    "text": "#ad New here? Every deal on https://momfounditcheaper.com/ is checked against Amazon before it's posted. Save the page and tell me what you want found cheaper. As an Amazon Associate I earn from qualifying purchases."
   }
  ],
- "tier_posts": [
-  {
-   "tier": "Under $10",
-   "text": "#ad Under $10 finds today (each one checked against Amazon before posting; prices can change):\n1. Crayola Brush Tip Acrylic Paint Markers \u2014 $8.08\n2. MRS. MEYER'S CLEAN DAY Hand Soap \u2014 $5.29\n3. Swiss Miss Milk Chocolate Flavor Hot Cocoa Mix \u2014 $6.68\n\nAll of them, with links: https://momfounditcheaper.com/#under-10\nAs an Amazon Associate I earn from qualifying purchases."
-  }
- ]
+ "tier_posts": []
 }
